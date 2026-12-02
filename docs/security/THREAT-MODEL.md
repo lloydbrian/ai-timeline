@@ -2,8 +2,8 @@
 
 | Field | Value |
 |---|---|
-| reviewed_on | YYYY-MM-DD |
-| reviewed_by | — |
+| reviewed_on | 2026-12-02 |
+| reviewed_by | lloydbrian |
 | method | STRIDE |
 | scope | Phase 1: the repository, its data, its scripts and its CI. Extended at each phase (decision D24). |
 
