@@ -1,0 +1,1036 @@
+{
+  "schemaVersion": 1,
+  "about": "The chains produced by the reference lineage-hero.js from seed-graph.json, in its order. Never edited.",
+  "lineageHeroSha256": "8fe2c7837fc33f2593a851fa9380254f3c6516b8a487a2f16a9c16c7c7a8bda5",
+  "dataSha256": "1c3c54b1192756c2eac019562650b3da386b3475b786df7bea4a34d28d0183d7",
+  "count": 44,
+  "defaultIndex": 38,
+  "chains": [
+    {
+      "chain": [
+        "AlphaGo",
+        "AlphaProof",
+        "Gemini Deep Think (IMO gold)"
+      ],
+      "ctx": []
+    },
+    {
+      "chain": [
+        "Chain-of-Thought",
+        "OpenAI o1",
+        "OpenAI o3"
+      ],
+      "ctx": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "Chain-of-Thought",
+        "OpenAI o1",
+        "OpenAI o3",
+        "OpenAI Codex (agent)"
+      ],
+      "ctx": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "Chain-of-Thought",
+        "OpenAI o1",
+        "OpenAI o3",
+        "gpt-oss"
+      ],
+      "ctx": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "Diffusion Models (DDPM)",
+        "Sora",
+        "Sora 2"
+      ],
+      "ctx": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "FAISS",
+        "RAG (paper)",
+        "LlamaIndex"
+      ],
+      "ctx": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "FAISS",
+        "RAG (paper)",
+        "GraphRAG"
+      ],
+      "ctx": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "FAISS",
+        "RAG (paper)",
+        "Contextual Retrieval"
+      ],
+      "ctx": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "GPT-2",
+        "GPT-3",
+        "InstructGPT / RLHF"
+      ],
+      "ctx": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "GPT-2",
+        "GPT-3",
+        "InstructGPT / RLHF",
+        "ChatGPT"
+      ],
+      "ctx": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "GPT-2",
+        "GPT-3",
+        "InstructGPT / RLHF",
+        "Constitutional AI"
+      ],
+      "ctx": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "GPT-2",
+        "GPT-3",
+        "GPT-4"
+      ],
+      "ctx": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "GPT-2",
+        "GPT-3",
+        "GPT-4",
+        "GPT-4o"
+      ],
+      "ctx": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "GPT-2",
+        "GPT-3",
+        "GPT-4",
+        "Microsoft 365 Copilot"
+      ],
+      "ctx": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "GPT-3",
+        "InstructGPT / RLHF",
+        "ChatGPT",
+        "ChatGPT agent"
+      ],
+      "ctx": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "GPT-3",
+        "InstructGPT / RLHF",
+        "Constitutional AI",
+        "Claude (app)"
+      ],
+      "ctx": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "GPT-3",
+        "GPT-4",
+        "GPT-4o"
+      ],
+      "ctx": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "GPT-3",
+        "GPT-4",
+        "GPT-4o",
+        "GPT-5"
+      ],
+      "ctx": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "GPT-3",
+        "GPT-4",
+        "Microsoft 365 Copilot"
+      ],
+      "ctx": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "GPT-4",
+        "GPT-4o",
+        "GPT-5",
+        "GPT-6"
+      ],
+      "ctx": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "Google TPU",
+        "PaLM",
+        "PaLM-E"
+      ],
+      "ctx": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "Google TPU",
+        "PaLM",
+        "PaLM-E",
+        "RT-2"
+      ],
+      "ctx": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "Google TPU",
+        "PaLM",
+        "Med-PaLM"
+      ],
+      "ctx": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "InstructGPT / RLHF",
+        "ChatGPT",
+        "ChatGPT agent"
+      ],
+      "ctx": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "NVIDIA A100",
+        "NVIDIA H100",
+        "NVIDIA Blackwell"
+      ],
+      "ctx": [
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "NVIDIA A100",
+        "NVIDIA H100",
+        "NVIDIA Blackwell",
+        "NVIDIA Rubin"
+      ],
+      "ctx": []
+    },
+    {
+      "chain": [
+        "NVIDIA H100",
+        "NVIDIA Blackwell",
+        "NVIDIA Rubin"
+      ],
+      "ctx": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "OECD AI Principles",
+        "NIST AI RMF",
+        "America's AI Action Plan"
+      ],
+      "ctx": []
+    },
+    {
+      "chain": [
+        "Scaling Laws",
+        "GPT-3",
+        "GPT-4"
+      ],
+      "ctx": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "Scaling Laws",
+        "GPT-3",
+        "GPT-4",
+        "GPT-4o"
+      ],
+      "ctx": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "Scaling Laws",
+        "GPT-3",
+        "GPT-4",
+        "Microsoft 365 Copilot"
+      ],
+      "ctx": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "Scaling Laws",
+        "Chinchilla",
+        "LLaMA"
+      ],
+      "ctx": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "Scaling Laws",
+        "Chinchilla",
+        "LLaMA",
+        "Llama 2"
+      ],
+      "ctx": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "Scaling Laws",
+        "Chinchilla",
+        "BloombergGPT"
+      ],
+      "ctx": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "TensorFlow",
+        "Google TPU",
+        "PaLM"
+      ],
+      "ctx": [
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "TensorFlow",
+        "Google TPU",
+        "PaLM",
+        "PaLM-E"
+      ],
+      "ctx": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "TensorFlow",
+        "Google TPU",
+        "PaLM",
+        "Med-PaLM"
+      ],
+      "ctx": [
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "Transformer",
+        "GPT-2",
+        "GPT-3"
+      ],
+      "ctx": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "Transformer",
+        "GPT-2",
+        "GPT-3",
+        "InstructGPT / RLHF"
+      ],
+      "ctx": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "Transformer",
+        "GPT-2",
+        "GPT-3",
+        "OpenAI Codex (model)"
+      ],
+      "ctx": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "Transformer",
+        "GPT-2",
+        "GPT-3",
+        "GPT-4"
+      ],
+      "ctx": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "Transformer",
+        "RT-1",
+        "RT-2"
+      ],
+      "ctx": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "Transformer",
+        "RT-1",
+        "RT-2",
+        "Open X-Embodiment"
+      ],
+      "ctx": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "chain": [
+        "Transformer",
+        "Sora",
+        "Sora 2"
+      ],
+      "ctx": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  ]
+}

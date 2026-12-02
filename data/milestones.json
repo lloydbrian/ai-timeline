@@ -1,0 +1,3539 @@
+{
+  "schemaVersion": 1,
+  "milestones": [
+    {
+      "slug": "alexnet",
+      "name": "AlexNet",
+      "aliases": [],
+      "category": "research-breakthroughs",
+      "org": "Univ. of Toronto",
+      "date": {
+        "year": 2012,
+        "month": 9
+      },
+      "type": "Paper",
+      "description": "Deep CNN that won ImageNet 2012 and kicked off the deep-learning era.",
+      "url": "https://proceedings.neurips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "word2vec",
+      "name": "Word2Vec",
+      "aliases": [],
+      "category": "research-breakthroughs",
+      "org": "Google",
+      "date": {
+        "year": 2013,
+        "month": 1
+      },
+      "type": "Paper",
+      "description": "Learned word embeddings: words as vectors whose geometry captures meaning.",
+      "url": "https://arxiv.org/abs/1301.3781",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "gans",
+      "name": "GANs",
+      "aliases": [],
+      "category": "research-breakthroughs",
+      "org": "Univ. of Montreal",
+      "date": {
+        "year": 2014,
+        "month": 6
+      },
+      "type": "Paper",
+      "description": "Generative Adversarial Networks: two networks compete to generate realistic data.",
+      "url": "https://arxiv.org/abs/1406.2661",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "alphago",
+      "name": "AlphaGo",
+      "aliases": [],
+      "category": "research-breakthroughs",
+      "org": "Google DeepMind",
+      "date": {
+        "year": 2016,
+        "month": 3
+      },
+      "type": "Milestone",
+      "description": "First program to beat a world-champion Go player, using deep RL plus tree search.",
+      "url": "https://deepmind.google/research/breakthroughs/alphago/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "transformer",
+      "name": "Transformer",
+      "aliases": [],
+      "category": "research-breakthroughs",
+      "org": "Google",
+      "date": {
+        "year": 2017,
+        "month": 6
+      },
+      "type": "Paper",
+      "description": "'Attention Is All You Need' - the architecture behind every modern LLM.",
+      "url": "https://arxiv.org/abs/1706.03762",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "bert",
+      "name": "BERT",
+      "aliases": [],
+      "category": "research-breakthroughs",
+      "org": "Google",
+      "date": {
+        "year": 2018,
+        "month": 10
+      },
+      "type": "Paper",
+      "description": "Bidirectional pre-training; set the template for fine-tuned language understanding.",
+      "url": "https://arxiv.org/abs/1810.04805",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "t5",
+      "name": "T5",
+      "aliases": [],
+      "category": "research-breakthroughs",
+      "org": "Google",
+      "date": {
+        "year": 2019,
+        "month": 10
+      },
+      "type": "Paper",
+      "description": "Framed every NLP task as text-to-text; a blueprint for unified models.",
+      "url": "https://arxiv.org/abs/1910.10683",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "scaling-laws",
+      "name": "Scaling Laws",
+      "aliases": [],
+      "category": "research-breakthroughs",
+      "org": "OpenAI",
+      "date": {
+        "year": 2020,
+        "month": 1
+      },
+      "type": "Paper",
+      "description": "Showed model quality improves predictably with more compute, data and parameters.",
+      "url": "https://arxiv.org/abs/2001.08361",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "diffusion-models-ddpm",
+      "name": "Diffusion Models (DDPM)",
+      "aliases": [],
+      "category": "research-breakthroughs",
+      "org": "UC Berkeley",
+      "date": {
+        "year": 2020,
+        "month": 6
+      },
+      "type": "Paper",
+      "description": "Denoising diffusion - the technique behind modern image and video generators.",
+      "url": "https://arxiv.org/abs/2006.11239",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "alphafold-2",
+      "name": "AlphaFold 2",
+      "aliases": [],
+      "category": "research-breakthroughs",
+      "org": "Google DeepMind",
+      "date": {
+        "year": 2020,
+        "month": 11
+      },
+      "type": "Milestone",
+      "description": "Solved protein-structure prediction at CASP14; later won a share of the 2024 Chemistry Nobel.",
+      "url": "https://deepmind.google/science/alphafold/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "chinchilla",
+      "name": "Chinchilla",
+      "aliases": [],
+      "category": "research-breakthroughs",
+      "org": "Google DeepMind",
+      "date": {
+        "year": 2022,
+        "month": 3
+      },
+      "type": "Paper",
+      "description": "Compute-optimal training: smaller models trained on more data beat bigger ones.",
+      "url": "https://arxiv.org/abs/2203.15556",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "chain-of-thought",
+      "name": "Chain-of-Thought",
+      "aliases": [],
+      "category": "research-breakthroughs",
+      "org": "Google",
+      "date": {
+        "year": 2022,
+        "month": 1
+      },
+      "type": "Paper",
+      "description": "Prompting models to reason step by step markedly improves multi-step problems.",
+      "url": "https://arxiv.org/abs/2201.11903",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "instructgpt-rlhf",
+      "name": "InstructGPT / RLHF",
+      "aliases": [],
+      "category": "research-breakthroughs",
+      "org": "OpenAI",
+      "date": {
+        "year": 2022,
+        "month": 3
+      },
+      "type": "Paper",
+      "description": "Aligning models to follow instructions using human feedback - the recipe behind ChatGPT.",
+      "url": "https://arxiv.org/abs/2203.02155",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "react",
+      "name": "ReAct",
+      "aliases": [],
+      "category": "research-breakthroughs",
+      "org": "Princeton / Google",
+      "date": {
+        "year": 2022,
+        "month": 10
+      },
+      "type": "Paper",
+      "description": "Interleaves reasoning with tool actions - the core loop of most agents.",
+      "url": "https://arxiv.org/abs/2210.03629",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "nobel-prizes-for-ai",
+      "name": "Nobel Prizes for AI",
+      "aliases": [],
+      "category": "research-breakthroughs",
+      "org": "Nobel Foundation",
+      "date": {
+        "year": 2024,
+        "month": 10
+      },
+      "type": "Milestone",
+      "description": "Physics (Hopfield, Hinton) for neural networks; Chemistry (Hassabis, Jumper, Baker) for protein AI.",
+      "url": "https://www.nobelprize.org/prizes/physics/2024/press-release/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "tensorflow",
+      "name": "TensorFlow",
+      "aliases": [],
+      "category": "compute-infrastructure",
+      "org": "Google",
+      "date": {
+        "year": 2015,
+        "month": 11
+      },
+      "type": "Framework",
+      "description": "Open-source deep-learning framework that industrialised ML.",
+      "url": "https://www.tensorflow.org/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "pytorch",
+      "name": "PyTorch",
+      "aliases": [],
+      "category": "compute-infrastructure",
+      "org": "Meta",
+      "date": {
+        "year": 2016,
+        "month": 9
+      },
+      "type": "Framework",
+      "description": "Pythonic deep-learning framework; now the default for research and LLMs.",
+      "url": "https://pytorch.org/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "google-tpu",
+      "name": "Google TPU",
+      "aliases": [],
+      "category": "compute-infrastructure",
+      "org": "Google",
+      "date": {
+        "year": 2016,
+        "month": 5
+      },
+      "type": "Hardware",
+      "description": "Custom AI accelerator; powers Gemini training and Google Cloud AI.",
+      "url": "https://cloud.google.com/tpu",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "hugging-face-transformers",
+      "name": "Hugging Face Transformers",
+      "aliases": [],
+      "category": "compute-infrastructure",
+      "org": "Hugging Face",
+      "date": {
+        "year": 2018,
+        "month": 11
+      },
+      "type": "Library",
+      "description": "The standard library and hub for sharing and running pre-trained models.",
+      "url": "https://huggingface.co/docs/transformers",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "nvidia-a100",
+      "name": "NVIDIA A100",
+      "aliases": [],
+      "category": "compute-infrastructure",
+      "org": "NVIDIA",
+      "date": {
+        "year": 2020,
+        "month": 5
+      },
+      "type": "Hardware",
+      "description": "Ampere data-centre GPU that trained the GPT-3 generation.",
+      "url": "https://www.nvidia.com/en-us/data-center/a100/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "nvidia-h100",
+      "name": "NVIDIA H100",
+      "aliases": [],
+      "category": "compute-infrastructure",
+      "org": "NVIDIA",
+      "date": {
+        "year": 2022,
+        "month": 3
+      },
+      "type": "Hardware",
+      "description": "Hopper GPU with Transformer Engine; workhorse of the 2023-24 build-out.",
+      "url": "https://www.nvidia.com/en-us/data-center/h100/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "vllm",
+      "name": "vLLM",
+      "aliases": [],
+      "category": "compute-infrastructure",
+      "org": "UC Berkeley / community",
+      "date": {
+        "year": 2023,
+        "month": 6
+      },
+      "type": "Tool",
+      "description": "High-throughput open-source LLM inference server (PagedAttention).",
+      "url": "https://docs.vllm.ai/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "ollama",
+      "name": "Ollama",
+      "aliases": [],
+      "category": "compute-infrastructure",
+      "org": "Ollama",
+      "date": {
+        "year": 2023,
+        "month": 7
+      },
+      "type": "Tool",
+      "description": "Run open-weight models locally with one command.",
+      "url": "https://ollama.com/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "nvidia-blackwell",
+      "name": "NVIDIA Blackwell",
+      "aliases": [],
+      "category": "compute-infrastructure",
+      "org": "NVIDIA",
+      "date": {
+        "year": 2024,
+        "month": 3
+      },
+      "type": "Hardware",
+      "description": "GPU platform built for trillion-parameter training and inference.",
+      "url": "https://www.nvidia.com/en-us/data-center/technologies/blackwell-architecture/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "aws-trainium2",
+      "name": "AWS Trainium2",
+      "aliases": [],
+      "category": "compute-infrastructure",
+      "org": "Amazon",
+      "date": {
+        "year": 2024,
+        "month": 12
+      },
+      "type": "Hardware",
+      "description": "AWS custom training chip; basis of large Trn2 UltraClusters.",
+      "url": "https://aws.amazon.com/ai/machine-learning/trainium/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "stargate",
+      "name": "Stargate",
+      "aliases": [],
+      "category": "compute-infrastructure",
+      "org": "OpenAI / partners",
+      "date": {
+        "year": 2025,
+        "month": 1
+      },
+      "type": "Infrastructure",
+      "description": "Multi-hundred-billion-dollar US AI data-centre build-out.",
+      "url": "https://openai.com/index/announcing-the-stargate-project/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "nvidia-rubin",
+      "name": "NVIDIA Rubin",
+      "aliases": [],
+      "category": "compute-infrastructure",
+      "org": "NVIDIA",
+      "date": {
+        "year": 2026
+      },
+      "type": "Hardware",
+      "description": "Successor platform to Blackwell (Vera Rubin) for AI factories.",
+      "url": "https://www.nvidia.com/en-us/data-center/technologies/rubin/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "faiss",
+      "name": "FAISS",
+      "aliases": [],
+      "category": "data-rag-vector-stores",
+      "org": "Meta",
+      "date": {
+        "year": 2017,
+        "month": 3
+      },
+      "type": "Library",
+      "description": "Library for fast similarity search over dense vectors.",
+      "url": "https://github.com/facebookresearch/faiss",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "milvus",
+      "name": "Milvus",
+      "aliases": [],
+      "category": "data-rag-vector-stores",
+      "org": "Zilliz / LF AI",
+      "date": {
+        "year": 2019
+      },
+      "type": "Database",
+      "description": "Open-source, cloud-native vector database.",
+      "url": "https://milvus.io/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "weaviate",
+      "name": "Weaviate",
+      "aliases": [],
+      "category": "data-rag-vector-stores",
+      "org": "Weaviate",
+      "date": {
+        "year": 2019
+      },
+      "type": "Database",
+      "description": "Open-source vector database with hybrid search.",
+      "url": "https://weaviate.io/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "rag-paper",
+      "name": "RAG (paper)",
+      "aliases": [],
+      "category": "data-rag-vector-stores",
+      "org": "Meta AI",
+      "date": {
+        "year": 2020,
+        "month": 5
+      },
+      "type": "Paper",
+      "description": "Retrieval-Augmented Generation: ground model answers in retrieved documents.",
+      "url": "https://arxiv.org/abs/2005.11401",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "pinecone",
+      "name": "Pinecone",
+      "aliases": [],
+      "category": "data-rag-vector-stores",
+      "org": "Pinecone",
+      "date": {
+        "year": 2021,
+        "month": 1
+      },
+      "type": "Platform",
+      "description": "Managed vector database for semantic search and RAG.",
+      "url": "https://www.pinecone.io/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "pgvector",
+      "name": "pgvector",
+      "aliases": [],
+      "category": "data-rag-vector-stores",
+      "org": "Open source",
+      "date": {
+        "year": 2021,
+        "month": 4
+      },
+      "type": "Extension",
+      "description": "Vector similarity search inside PostgreSQL.",
+      "url": "https://github.com/pgvector/pgvector",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "qdrant",
+      "name": "Qdrant",
+      "aliases": [],
+      "category": "data-rag-vector-stores",
+      "org": "Qdrant",
+      "date": {
+        "year": 2021
+      },
+      "type": "Database",
+      "description": "Rust-based open-source vector search engine.",
+      "url": "https://qdrant.tech/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "llamaindex",
+      "name": "LlamaIndex",
+      "aliases": [],
+      "category": "data-rag-vector-stores",
+      "org": "LlamaIndex",
+      "date": {
+        "year": 2022,
+        "month": 11
+      },
+      "type": "Framework",
+      "description": "Data framework for connecting LLMs to private data (RAG, agents).",
+      "url": "https://www.llamaindex.ai/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "chroma",
+      "name": "Chroma",
+      "aliases": [],
+      "category": "data-rag-vector-stores",
+      "org": "Chroma",
+      "date": {
+        "year": 2023,
+        "month": 2
+      },
+      "type": "Database",
+      "description": "Developer-friendly open-source embedding database.",
+      "url": "https://www.trychroma.com/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "graphrag",
+      "name": "GraphRAG",
+      "aliases": [],
+      "category": "data-rag-vector-stores",
+      "org": "Microsoft Research",
+      "date": {
+        "year": 2024,
+        "month": 7
+      },
+      "type": "Technique",
+      "description": "Builds a knowledge graph from documents to answer global questions.",
+      "url": "https://microsoft.github.io/graphrag/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "contextual-retrieval",
+      "name": "Contextual Retrieval",
+      "aliases": [],
+      "category": "data-rag-vector-stores",
+      "org": "Anthropic",
+      "date": {
+        "year": 2024,
+        "month": 9
+      },
+      "type": "Technique",
+      "description": "Adds chunk-level context before embedding to cut retrieval failures.",
+      "url": "https://www.anthropic.com/news/contextual-retrieval",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "amazon-s3-vectors",
+      "name": "Amazon S3 Vectors",
+      "aliases": [],
+      "category": "data-rag-vector-stores",
+      "org": "Amazon",
+      "date": {
+        "year": 2025,
+        "month": 7
+      },
+      "type": "Platform",
+      "description": "Native vector storage and query inside Amazon S3.",
+      "url": "https://aws.amazon.com/s3/features/vectors/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "gpt-2",
+      "name": "GPT-2",
+      "aliases": [],
+      "category": "frontier-llms",
+      "org": "OpenAI",
+      "date": {
+        "year": 2019,
+        "month": 2
+      },
+      "type": "Model",
+      "description": "1.5B-parameter model whose staged release started the 'too dangerous to release?' debate.",
+      "url": "https://openai.com/index/better-language-models/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "gpt-3",
+      "name": "GPT-3",
+      "aliases": [],
+      "category": "frontier-llms",
+      "org": "OpenAI",
+      "date": {
+        "year": 2020,
+        "month": 5
+      },
+      "type": "Model",
+      "description": "175B-parameter model that showed few-shot learning at scale.",
+      "url": "https://arxiv.org/abs/2005.14165",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "palm",
+      "name": "PaLM",
+      "aliases": [],
+      "category": "frontier-llms",
+      "org": "Google",
+      "date": {
+        "year": 2022,
+        "month": 4
+      },
+      "type": "Model",
+      "description": "540B-parameter Pathways model; strong reasoning and code.",
+      "url": "https://research.google/blog/pathways-language-model-palm-scaling-to-540-billion-parameters-for-breakthrough-performance/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "gpt-4",
+      "name": "GPT-4",
+      "aliases": [],
+      "category": "frontier-llms",
+      "org": "OpenAI",
+      "date": {
+        "year": 2023,
+        "month": 3
+      },
+      "type": "Model",
+      "description": "Multimodal frontier model that reset the bar for reasoning and exams.",
+      "url": "https://openai.com/index/gpt-4-research/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "claude-2",
+      "name": "Claude 2",
+      "aliases": [],
+      "category": "frontier-llms",
+      "org": "Anthropic",
+      "date": {
+        "year": 2023,
+        "month": 7
+      },
+      "type": "Model",
+      "description": "100K-token context and public beta of claude.ai.",
+      "url": "https://www.anthropic.com/news/claude-2",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "gemini-1-0",
+      "name": "Gemini 1.0",
+      "aliases": [],
+      "category": "frontier-llms",
+      "org": "Google DeepMind",
+      "date": {
+        "year": 2023,
+        "month": 12
+      },
+      "type": "Model",
+      "description": "Google's first natively multimodal model family.",
+      "url": "https://blog.google/technology/ai/google-gemini-ai/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "claude-3",
+      "name": "Claude 3",
+      "aliases": [],
+      "category": "frontier-llms",
+      "org": "Anthropic",
+      "date": {
+        "year": 2024,
+        "month": 3
+      },
+      "type": "Model",
+      "description": "Haiku / Sonnet / Opus family with long context and vision.",
+      "url": "https://www.anthropic.com/news/claude-3-family",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "gpt-4o",
+      "name": "GPT-4o",
+      "aliases": [],
+      "category": "frontier-llms",
+      "org": "OpenAI",
+      "date": {
+        "year": 2024,
+        "month": 5
+      },
+      "type": "Model",
+      "description": "'Omni' model with real-time voice, vision and text.",
+      "url": "https://openai.com/index/hello-gpt-4o/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "claude-4",
+      "name": "Claude 4",
+      "aliases": [],
+      "category": "frontier-llms",
+      "org": "Anthropic",
+      "date": {
+        "year": 2025,
+        "month": 5
+      },
+      "type": "Model",
+      "description": "Opus 4 and Sonnet 4 - models built for long-running agentic coding.",
+      "url": "https://www.anthropic.com/news/claude-4",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "grok-4",
+      "name": "Grok 4",
+      "aliases": [],
+      "category": "frontier-llms",
+      "org": "xAI (now SpaceX SI)",
+      "date": {
+        "year": 2025,
+        "month": 7
+      },
+      "type": "Model",
+      "description": "xAI's flagship model trained on the Colossus cluster.",
+      "url": "https://spacexsi.com/news/grok-4",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "gpt-5",
+      "name": "GPT-5",
+      "aliases": [],
+      "category": "frontier-llms",
+      "org": "OpenAI",
+      "date": {
+        "year": 2025,
+        "month": 8
+      },
+      "type": "Model",
+      "description": "Unified fast + thinking model; became ChatGPT's default.",
+      "url": "https://openai.com/index/introducing-gpt-5/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "gemini-3",
+      "name": "Gemini 3",
+      "aliases": [],
+      "category": "frontier-llms",
+      "org": "Google DeepMind",
+      "date": {
+        "year": 2025,
+        "month": 11
+      },
+      "type": "Model",
+      "description": "Gemini 3 Pro launched across Search, the Gemini app and developer tools on day one.",
+      "url": "https://blog.google/products/gemini/gemini-3/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "gemini-3-5-flash",
+      "name": "Gemini 3.5 Flash",
+      "aliases": [],
+      "category": "frontier-llms",
+      "org": "Google DeepMind",
+      "date": {
+        "year": 2026,
+        "month": 5
+      },
+      "type": "Model",
+      "description": "First of the Gemini 3.5 family (I/O 2026); 3.6-3.8 Flash followed.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2026-collection/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "gemini-4-argon",
+      "name": "Gemini 4 Argon",
+      "aliases": [],
+      "category": "frontier-llms",
+      "org": "Google DeepMind",
+      "date": {
+        "year": 2026,
+        "month": 9
+      },
+      "type": "Model",
+      "description": "First Gemini 4 model; frontier reasoning, agentic coding and security work.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "claude-mythos-preview",
+      "name": "Claude Mythos Preview",
+      "aliases": [],
+      "category": "frontier-llms",
+      "org": "Anthropic",
+      "date": {
+        "year": 2026,
+        "month": 4
+      },
+      "type": "Model",
+      "description": "Unreleased frontier model used by partners in Project Glasswing to find and fix software vulnerabilities.",
+      "url": "https://www.anthropic.com/glasswing",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "claude-opus-5-5",
+      "name": "Claude Opus 5.5",
+      "aliases": [],
+      "category": "frontier-llms",
+      "org": "Anthropic",
+      "date": {
+        "year": 2026,
+        "month": 9
+      },
+      "type": "Model",
+      "description": "First of the Claude 5.5 family; Fable-5.1-level work at 40% lower cost than Opus 5.",
+      "url": "https://www.anthropic.com/news/claude-opus-5-5",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "gpt-6",
+      "name": "GPT-6",
+      "aliases": [],
+      "category": "frontier-llms",
+      "org": "OpenAI",
+      "date": {
+        "year": 2026,
+        "month": 9
+      },
+      "type": "Model",
+      "description": "GPT-6 family (Astra / Sol / Luna); rolled out to all ChatGPT users with Intelligent UI on Oct 7, 2026.",
+      "url": "https://openai.com/index/gpt-6-for-everyone/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "gpt-6-2-astra",
+      "name": "GPT-6.2 Astra",
+      "aliases": [],
+      "category": "frontier-llms",
+      "org": "OpenAI",
+      "date": {
+        "year": 2026,
+        "month": 11
+      },
+      "type": "Model",
+      "description": "OpenAI's frontier API model for advanced reasoning and coding.",
+      "url": "https://developers.openai.com/changelog/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "star",
+      "name": "STaR",
+      "aliases": [],
+      "category": "reasoning-models",
+      "org": "Stanford / Google",
+      "date": {
+        "year": 2022,
+        "month": 3
+      },
+      "type": "Paper",
+      "description": "Self-Taught Reasoner: models bootstrap reasoning from their own rationales.",
+      "url": "https://arxiv.org/abs/2203.14465",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "let-s-verify-step-by-step",
+      "name": "Let's Verify Step by Step",
+      "aliases": [],
+      "category": "reasoning-models",
+      "org": "OpenAI",
+      "date": {
+        "year": 2023,
+        "month": 5
+      },
+      "type": "Paper",
+      "description": "Process supervision: rewarding each reasoning step beats rewarding only answers.",
+      "url": "https://arxiv.org/abs/2305.20050",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "alphaproof",
+      "name": "AlphaProof",
+      "aliases": [],
+      "category": "reasoning-models",
+      "org": "Google DeepMind",
+      "date": {
+        "year": 2024,
+        "month": 7
+      },
+      "type": "Model",
+      "description": "Formal-math RL system that reached IMO silver-medal level.",
+      "url": "https://deepmind.google/discover/blog/ai-solves-imo-problems-at-silver-medal-level/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "openai-o1",
+      "name": "OpenAI o1",
+      "aliases": [],
+      "category": "reasoning-models",
+      "org": "OpenAI",
+      "date": {
+        "year": 2024,
+        "month": 9
+      },
+      "type": "Model",
+      "description": "First widely released model trained to 'think' before answering.",
+      "url": "https://openai.com/index/learning-to-reason-with-llms/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "deepseek-r1",
+      "name": "DeepSeek-R1",
+      "aliases": [],
+      "category": "reasoning-models",
+      "org": "DeepSeek",
+      "date": {
+        "year": 2025,
+        "month": 1
+      },
+      "type": "Model",
+      "description": "Open-weight (MIT) reasoning model that matched o1-class results.",
+      "url": "https://github.com/deepseek-ai/DeepSeek-R1",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "claude-3-7-sonnet",
+      "name": "Claude 3.7 Sonnet",
+      "aliases": [],
+      "category": "reasoning-models",
+      "org": "Anthropic",
+      "date": {
+        "year": 2025,
+        "month": 2
+      },
+      "type": "Model",
+      "description": "First hybrid model with user-controllable extended thinking.",
+      "url": "https://www.anthropic.com/news/claude-3-7-sonnet",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "qwq-32b",
+      "name": "QwQ-32B",
+      "aliases": [],
+      "category": "reasoning-models",
+      "org": "Alibaba",
+      "date": {
+        "year": 2025,
+        "month": 3
+      },
+      "type": "Model",
+      "description": "Compact open-weight reasoning model trained with RL.",
+      "url": "https://qwenlm.github.io/blog/qwq-32b/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "openai-o3",
+      "name": "OpenAI o3",
+      "aliases": [],
+      "category": "reasoning-models",
+      "org": "OpenAI",
+      "date": {
+        "year": 2025,
+        "month": 4
+      },
+      "type": "Model",
+      "description": "Reasoning model that can use tools (search, code, images) while thinking.",
+      "url": "https://openai.com/index/introducing-o3-and-o4-mini/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "gemini-deep-think-imo-gold",
+      "name": "Gemini Deep Think (IMO gold)",
+      "aliases": [],
+      "category": "reasoning-models",
+      "org": "Google DeepMind",
+      "date": {
+        "year": 2025,
+        "month": 7
+      },
+      "type": "Model",
+      "description": "Parallel-thinking mode that reached gold-medal standard at the 2025 IMO.",
+      "url": "https://deepmind.google/discover/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "gpt-j",
+      "name": "GPT-J",
+      "aliases": [],
+      "category": "open-weight-models",
+      "org": "EleutherAI",
+      "date": {
+        "year": 2021,
+        "month": 6
+      },
+      "type": "Model",
+      "description": "6B community-trained model; an early open alternative to GPT-3.",
+      "url": "https://github.com/kingoflolz/mesh-transformer-jax",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "bloom",
+      "name": "BLOOM",
+      "aliases": [],
+      "category": "open-weight-models",
+      "org": "BigScience",
+      "date": {
+        "year": 2022,
+        "month": 7
+      },
+      "type": "Model",
+      "description": "176B multilingual model built by 1,000+ researchers in the open.",
+      "url": "https://bigscience.huggingface.co/blog/bloom",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "llama",
+      "name": "LLaMA",
+      "aliases": [],
+      "category": "open-weight-models",
+      "org": "Meta",
+      "date": {
+        "year": 2023,
+        "month": 2
+      },
+      "type": "Model",
+      "description": "Research-release model whose weights sparked the open-model boom.",
+      "url": "https://ai.meta.com/blog/large-language-model-llama-meta-ai/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "llama-2",
+      "name": "Llama 2",
+      "aliases": [],
+      "category": "open-weight-models",
+      "org": "Meta",
+      "date": {
+        "year": 2023,
+        "month": 7
+      },
+      "type": "Model",
+      "description": "Commercially usable open-weight model that seeded the fine-tune ecosystem.",
+      "url": "https://dev.meta.ai/llama/docs/model-cards-and-prompt-formats/meta-llama-2",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "mistral-7b",
+      "name": "Mistral 7B",
+      "aliases": [],
+      "category": "open-weight-models",
+      "org": "Mistral AI",
+      "date": {
+        "year": 2023,
+        "month": 9
+      },
+      "type": "Model",
+      "description": "Small Apache-2.0 model that punched far above its size.",
+      "url": "https://mistral.ai/news/announcing-mistral-7b",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "mixtral-8x7b",
+      "name": "Mixtral 8x7B",
+      "aliases": [],
+      "category": "open-weight-models",
+      "org": "Mistral AI",
+      "date": {
+        "year": 2023,
+        "month": 12
+      },
+      "type": "Model",
+      "description": "Open sparse mixture-of-experts model.",
+      "url": "https://mistral.ai/news/mixtral-of-experts",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "gemma",
+      "name": "Gemma",
+      "aliases": [],
+      "category": "open-weight-models",
+      "org": "Google DeepMind",
+      "date": {
+        "year": 2024,
+        "month": 2
+      },
+      "type": "Model",
+      "description": "Google's lightweight open-weight model family.",
+      "url": "https://deepmind.google/models/gemma/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "llama-3",
+      "name": "Llama 3",
+      "aliases": [],
+      "category": "open-weight-models",
+      "org": "Meta",
+      "date": {
+        "year": 2024,
+        "month": 4
+      },
+      "type": "Model",
+      "description": "Big jump in open-model quality; 405B version in Jul 2024.",
+      "url": "https://ai.meta.com/blog/meta-llama-3/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "deepseek-v3",
+      "name": "DeepSeek-V3",
+      "aliases": [],
+      "category": "open-weight-models",
+      "org": "DeepSeek",
+      "date": {
+        "year": 2024,
+        "month": 12
+      },
+      "type": "Model",
+      "description": "Efficient 671B MoE model trained at a fraction of typical cost.",
+      "url": "https://github.com/deepseek-ai/DeepSeek-V3",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "llama-4",
+      "name": "Llama 4",
+      "aliases": [],
+      "category": "open-weight-models",
+      "org": "Meta",
+      "date": {
+        "year": 2025,
+        "month": 4
+      },
+      "type": "Model",
+      "description": "Natively multimodal mixture-of-experts open-weight family.",
+      "url": "https://ai.meta.com/blog/llama-4-multimodal-intelligence/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "qwen3",
+      "name": "Qwen3",
+      "aliases": [],
+      "category": "open-weight-models",
+      "org": "Alibaba",
+      "date": {
+        "year": 2025,
+        "month": 4
+      },
+      "type": "Model",
+      "description": "Hybrid thinking/non-thinking open family under Apache 2.0.",
+      "url": "https://qwenlm.github.io/blog/qwen3/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "gpt-oss",
+      "name": "gpt-oss",
+      "aliases": [],
+      "category": "open-weight-models",
+      "org": "OpenAI",
+      "date": {
+        "year": 2025,
+        "month": 8
+      },
+      "type": "Model",
+      "description": "OpenAI's first open-weight models since GPT-2 (Apache 2.0).",
+      "url": "https://openai.com/index/introducing-gpt-oss/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "kimi-k2-5",
+      "name": "Kimi K2.5",
+      "aliases": [],
+      "category": "open-weight-models",
+      "org": "Moonshot AI",
+      "date": {
+        "year": 2026,
+        "month": 1
+      },
+      "type": "Model",
+      "description": "Set a new open-weight performance ceiling at release.",
+      "url": "https://huggingface.co/moonshotai/Kimi-K2.5",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "qwen-3-6",
+      "name": "Qwen 3.6",
+      "aliases": [],
+      "category": "open-weight-models",
+      "org": "Alibaba",
+      "date": {
+        "year": 2026,
+        "month": 4
+      },
+      "type": "Model",
+      "description": "Open-weight Qwen3.6 checkpoints; Alibaba kept the fastest cadence (Qwen3.8 followed).",
+      "url": "https://huggingface.co/Qwen/Qwen3.6-27B",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "deepseek-v4",
+      "name": "DeepSeek V4",
+      "aliases": [],
+      "category": "open-weight-models",
+      "org": "DeepSeek",
+      "date": {
+        "year": 2026,
+        "month": 4
+      },
+      "type": "Model",
+      "description": "Open-weight leader on coding and reasoning in 2026 (V4-Pro / V4-Flash); V4.1 followed.",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "wavenet",
+      "name": "WaveNet",
+      "aliases": [],
+      "category": "generative-media",
+      "org": "Google DeepMind",
+      "date": {
+        "year": 2016,
+        "month": 9
+      },
+      "type": "Model",
+      "description": "Neural raw-audio generation; transformed text-to-speech.",
+      "url": "https://deepmind.google/research/breakthroughs/wavenet/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "stylegan",
+      "name": "StyleGAN",
+      "aliases": [],
+      "category": "generative-media",
+      "org": "NVIDIA",
+      "date": {
+        "year": 2018,
+        "month": 12
+      },
+      "type": "Paper",
+      "description": "Photorealistic face generation with style control.",
+      "url": "https://arxiv.org/abs/1812.04948",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "clip",
+      "name": "CLIP",
+      "aliases": [],
+      "category": "generative-media",
+      "org": "OpenAI",
+      "date": {
+        "year": 2021,
+        "month": 1
+      },
+      "type": "Model",
+      "description": "Links images and text in one embedding space; steers image generators.",
+      "url": "https://openai.com/index/clip/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "dall-e-2",
+      "name": "DALL-E 2",
+      "aliases": [],
+      "category": "generative-media",
+      "org": "OpenAI",
+      "date": {
+        "year": 2022,
+        "month": 4
+      },
+      "type": "Model",
+      "description": "Text-to-image diffusion model that brought AI art mainstream.",
+      "url": "https://openai.com/index/dall-e-2/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "midjourney",
+      "name": "Midjourney",
+      "aliases": [],
+      "category": "generative-media",
+      "org": "Midjourney",
+      "date": {
+        "year": 2022,
+        "month": 7
+      },
+      "type": "App",
+      "description": "Independent image-generation service known for its aesthetic quality.",
+      "url": "https://www.midjourney.com/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "stable-diffusion",
+      "name": "Stable Diffusion",
+      "aliases": [],
+      "category": "generative-media",
+      "org": "Stability AI",
+      "date": {
+        "year": 2022,
+        "month": 8
+      },
+      "type": "Model",
+      "description": "Open-weight image model that anyone could run locally.",
+      "url": "https://stability.ai/news/stable-diffusion-public-release",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "whisper",
+      "name": "Whisper",
+      "aliases": [],
+      "category": "generative-media",
+      "org": "OpenAI",
+      "date": {
+        "year": 2022,
+        "month": 9
+      },
+      "type": "Model",
+      "description": "Open-source speech recognition robust across 90+ languages.",
+      "url": "https://openai.com/index/whisper/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "elevenlabs",
+      "name": "ElevenLabs",
+      "aliases": [],
+      "category": "generative-media",
+      "org": "ElevenLabs",
+      "date": {
+        "year": 2023,
+        "month": 1
+      },
+      "type": "Platform",
+      "description": "Realistic AI voice generation and cloning.",
+      "url": "https://elevenlabs.io/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "sora",
+      "name": "Sora",
+      "aliases": [],
+      "category": "generative-media",
+      "org": "OpenAI",
+      "date": {
+        "year": 2024,
+        "month": 2
+      },
+      "type": "Model",
+      "description": "Text-to-video model producing minute-long coherent scenes.",
+      "url": "https://openai.com/index/sora/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "suno",
+      "name": "Suno",
+      "aliases": [],
+      "category": "generative-media",
+      "org": "Suno",
+      "date": {
+        "year": 2024,
+        "month": 3
+      },
+      "type": "App",
+      "description": "Full songs with vocals from a text prompt.",
+      "url": "https://suno.com/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "veo-3",
+      "name": "Veo 3",
+      "aliases": [],
+      "category": "generative-media",
+      "org": "Google DeepMind",
+      "date": {
+        "year": 2025,
+        "month": 5
+      },
+      "type": "Model",
+      "description": "Video generation with native synchronized audio (now Veo 3.1).",
+      "url": "https://deepmind.google/models/veo/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "nano-banana",
+      "name": "Nano Banana",
+      "aliases": [],
+      "category": "generative-media",
+      "org": "Google DeepMind",
+      "date": {
+        "year": 2025,
+        "month": 8
+      },
+      "type": "Model",
+      "description": "Gemini 2.5 Flash Image: conversational image editing with consistent characters.",
+      "url": "https://developers.googleblog.com/en/introducing-gemini-2-5-flash-image/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "sora-2",
+      "name": "Sora 2",
+      "aliases": [],
+      "category": "generative-media",
+      "org": "OpenAI",
+      "date": {
+        "year": 2025,
+        "month": 9
+      },
+      "type": "Model",
+      "description": "Video + audio model with a social creation app.",
+      "url": "https://openai.com/index/sora-2/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "gemini-omni",
+      "name": "Gemini Omni",
+      "aliases": [],
+      "category": "generative-media",
+      "org": "Google DeepMind",
+      "date": {
+        "year": 2026,
+        "month": 5
+      },
+      "type": "Model",
+      "description": "Any-input-to-any-output model, starting with video (I/O 2026).",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2026-collection/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "lyria-3-5",
+      "name": "Lyria 3.5",
+      "aliases": [],
+      "category": "generative-media",
+      "org": "Google DeepMind",
+      "date": {
+        "year": 2026,
+        "month": 7
+      },
+      "type": "Model",
+      "description": "Music generation with better musicality, lyrics and vocals.",
+      "url": "https://deepmind.google/models/lyria/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "langchain",
+      "name": "LangChain",
+      "aliases": [],
+      "category": "agent-frameworks-sdks",
+      "org": "LangChain",
+      "date": {
+        "year": 2022,
+        "month": 10
+      },
+      "type": "Framework",
+      "description": "Popular framework for chaining LLM calls, tools and memory.",
+      "url": "https://www.langchain.com/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "semantic-kernel",
+      "name": "Semantic Kernel",
+      "aliases": [],
+      "category": "agent-frameworks-sdks",
+      "org": "Microsoft",
+      "date": {
+        "year": 2023,
+        "month": 3
+      },
+      "type": "SDK",
+      "description": "Enterprise SDK for integrating LLMs into C#, Python and Java apps.",
+      "url": "https://learn.microsoft.com/en-us/semantic-kernel/overview/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "autogpt",
+      "name": "AutoGPT",
+      "aliases": [],
+      "category": "agent-frameworks-sdks",
+      "org": "Significant Gravitas",
+      "date": {
+        "year": 2023,
+        "month": 3
+      },
+      "type": "Framework",
+      "description": "Early viral autonomous-agent experiment.",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "metagpt",
+      "name": "MetaGPT",
+      "aliases": [],
+      "category": "agent-frameworks-sdks",
+      "org": "DeepWisdom",
+      "date": {
+        "year": 2023,
+        "month": 7
+      },
+      "type": "Framework",
+      "description": "Multi-agent 'software company' with roles and SOPs.",
+      "url": "https://github.com/FoundationAgents/MetaGPT",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "autogen",
+      "name": "AutoGen",
+      "aliases": [],
+      "category": "agent-frameworks-sdks",
+      "org": "Microsoft",
+      "date": {
+        "year": 2023,
+        "month": 9
+      },
+      "type": "Framework",
+      "description": "Multi-agent conversation framework from Microsoft Research.",
+      "url": "https://github.com/microsoft/autogen",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "langgraph",
+      "name": "LangGraph",
+      "aliases": [],
+      "category": "agent-frameworks-sdks",
+      "org": "LangChain",
+      "date": {
+        "year": 2024,
+        "month": 1
+      },
+      "type": "Framework",
+      "description": "Graph-based, stateful orchestration for reliable agents.",
+      "url": "https://www.langchain.com/langgraph",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "crewai",
+      "name": "CrewAI",
+      "aliases": [],
+      "category": "agent-frameworks-sdks",
+      "org": "CrewAI",
+      "date": {
+        "year": 2024,
+        "month": 1
+      },
+      "type": "Framework",
+      "description": "Role-based multi-agent 'crews' framework.",
+      "url": "https://www.crewai.com/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "pydantic-ai",
+      "name": "Pydantic AI",
+      "aliases": [],
+      "category": "agent-frameworks-sdks",
+      "org": "Pydantic",
+      "date": {
+        "year": 2024,
+        "month": 12
+      },
+      "type": "Framework",
+      "description": "Type-safe Python agent framework from the Pydantic team.",
+      "url": "https://pydantic.dev/docs/ai/overview/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "openai-agents-sdk",
+      "name": "OpenAI Agents SDK",
+      "aliases": [],
+      "category": "agent-frameworks-sdks",
+      "org": "OpenAI",
+      "date": {
+        "year": 2025,
+        "month": 3
+      },
+      "type": "SDK",
+      "description": "Lightweight SDK for multi-agent workflows with handoffs and guardrails.",
+      "url": "https://openai.github.io/openai-agents-python/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "google-adk",
+      "name": "Google ADK",
+      "aliases": [],
+      "category": "agent-frameworks-sdks",
+      "org": "Google",
+      "date": {
+        "year": 2025,
+        "month": 4
+      },
+      "type": "SDK",
+      "description": "Agent Development Kit for building and deploying agents.",
+      "url": "https://adk.dev/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "strands-agents",
+      "name": "Strands Agents",
+      "aliases": [],
+      "category": "agent-frameworks-sdks",
+      "org": "AWS",
+      "date": {
+        "year": 2025,
+        "month": 5
+      },
+      "type": "SDK",
+      "description": "Open-source, model-driven agent SDK from AWS.",
+      "url": "https://strandsagents.com/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "claude-agent-sdk",
+      "name": "Claude Agent SDK",
+      "aliases": [],
+      "category": "agent-frameworks-sdks",
+      "org": "Anthropic",
+      "date": {
+        "year": 2025,
+        "month": 9
+      },
+      "type": "SDK",
+      "description": "The harness behind Claude Code, packaged for building any agent.",
+      "url": "https://code.claude.com/docs/en/agent-sdk/overview",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "microsoft-agent-framework",
+      "name": "Microsoft Agent Framework",
+      "aliases": [],
+      "category": "agent-frameworks-sdks",
+      "org": "Microsoft",
+      "date": {
+        "year": 2025,
+        "month": 10
+      },
+      "type": "SDK",
+      "description": "Unifies Semantic Kernel and AutoGen into one agent framework.",
+      "url": "https://learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "openai-agents-api",
+      "name": "OpenAI Agents API",
+      "aliases": [],
+      "category": "agent-frameworks-sdks",
+      "org": "OpenAI",
+      "date": {
+        "year": 2026,
+        "month": 10
+      },
+      "type": "API",
+      "description": "Hosted agent sessions with OpenAI-run sandboxes, skills and document tools.",
+      "url": "https://developers.openai.com/changelog/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "onnx",
+      "name": "ONNX",
+      "aliases": [],
+      "category": "agent-protocols-standards",
+      "org": "Microsoft / Meta -> LF AI",
+      "date": {
+        "year": 2017,
+        "month": 9
+      },
+      "type": "Standard",
+      "description": "Open format to move models between frameworks and runtimes.",
+      "url": "https://onnx.ai/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "function-calling",
+      "name": "Function Calling",
+      "aliases": [],
+      "category": "agent-protocols-standards",
+      "org": "OpenAI",
+      "date": {
+        "year": 2023,
+        "month": 6
+      },
+      "type": "API pattern",
+      "description": "Structured tool calls from models - the precursor to agent protocols.",
+      "url": "https://openai.com/index/function-calling-and-other-api-updates/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "mcp",
+      "name": "MCP",
+      "aliases": [],
+      "category": "agent-protocols-standards",
+      "org": "Anthropic -> AAIF",
+      "date": {
+        "year": 2024,
+        "month": 11
+      },
+      "type": "Protocol",
+      "description": "Model Context Protocol: standard way for AI apps to connect to tools and data.",
+      "url": "https://modelcontextprotocol.io/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "acp-agent-communication",
+      "name": "ACP (Agent Communication)",
+      "aliases": [],
+      "category": "agent-protocols-standards",
+      "org": "IBM / BeeAI",
+      "date": {
+        "year": 2025,
+        "month": 3
+      },
+      "type": "Protocol",
+      "description": "REST-based agent messaging; merged into A2A in Aug 2025.",
+      "url": "https://agentcommunicationprotocol.dev/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "a2a",
+      "name": "A2A",
+      "aliases": [],
+      "category": "agent-protocols-standards",
+      "org": "Google -> AAIF",
+      "date": {
+        "year": 2025,
+        "month": 4
+      },
+      "type": "Protocol",
+      "description": "Agent2Agent: lets independent agents discover each other and delegate work.",
+      "url": "https://a2a-protocol.org/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "agents-md",
+      "name": "AGENTS.md",
+      "aliases": [],
+      "category": "agent-protocols-standards",
+      "org": "Community -> AAIF",
+      "date": {
+        "year": 2025,
+        "month": 8
+      },
+      "type": "Standard",
+      "description": "Open README-style format that tells coding agents how to work in a repo.",
+      "url": "https://agents.md/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "ap2-agent-payments",
+      "name": "AP2 (Agent Payments)",
+      "aliases": [],
+      "category": "agent-protocols-standards",
+      "org": "Google",
+      "date": {
+        "year": 2025,
+        "month": 9
+      },
+      "type": "Protocol",
+      "description": "Open protocol for agents to make payments with verifiable user mandates.",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-agents-to-payments-ap2-protocol",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "agentic-commerce-protocol",
+      "name": "Agentic Commerce Protocol",
+      "aliases": [],
+      "category": "agent-protocols-standards",
+      "org": "OpenAI / Stripe",
+      "date": {
+        "year": 2025,
+        "month": 9
+      },
+      "type": "Protocol",
+      "description": "Open standard for checkout inside AI agents (Instant Checkout).",
+      "url": "https://www.agenticcommerce.dev/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "agent-skills",
+      "name": "Agent Skills",
+      "aliases": [],
+      "category": "agent-protocols-standards",
+      "org": "Anthropic",
+      "date": {
+        "year": 2025,
+        "month": 10
+      },
+      "type": "Standard",
+      "description": "Folders of instructions and scripts agents load on demand; later an open standard.",
+      "url": "https://claude.com/resources/articles/skills",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "agentic-ai-foundation",
+      "name": "Agentic AI Foundation",
+      "aliases": [],
+      "category": "agent-protocols-standards",
+      "org": "Linux Foundation",
+      "date": {
+        "year": 2025,
+        "month": 12
+      },
+      "type": "Standards body",
+      "description": "Neutral home for MCP, goose, AGENTS.md and, from Aug 2026, A2A.",
+      "url": "https://aaif.io/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "a2a-joins-aaif",
+      "name": "A2A joins AAIF",
+      "aliases": [],
+      "category": "agent-protocols-standards",
+      "org": "Agentic AI Foundation",
+      "date": {
+        "year": 2026,
+        "month": 8
+      },
+      "type": "Milestone",
+      "description": "MCP (tools) and A2A (agent-to-agent) now under one neutral body.",
+      "url": "https://aaif.io/blog/where-a2a-fits-in-the-open-agent-ecosystem",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "jupyter",
+      "name": "Jupyter",
+      "aliases": [],
+      "category": "ai-dev-coding-tools",
+      "org": "Project Jupyter",
+      "date": {
+        "year": 2014
+      },
+      "type": "Tool",
+      "description": "Interactive notebooks - the lab bench of data science and ML.",
+      "url": "https://jupyter.org/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "tabnine",
+      "name": "Tabnine",
+      "aliases": [],
+      "category": "ai-dev-coding-tools",
+      "org": "Tabnine",
+      "date": {
+        "year": 2018
+      },
+      "type": "Tool",
+      "description": "Early deep-learning code completion for IDEs.",
+      "url": "https://www.tabnine.com/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "openai-codex-model",
+      "name": "OpenAI Codex (model)",
+      "aliases": [],
+      "category": "ai-dev-coding-tools",
+      "org": "OpenAI",
+      "date": {
+        "year": 2021,
+        "month": 8
+      },
+      "type": "Model",
+      "description": "GPT-3 fine-tuned on code; powered the first GitHub Copilot.",
+      "url": "https://openai.com/index/openai-codex/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "github-copilot",
+      "name": "GitHub Copilot",
+      "aliases": [],
+      "category": "ai-dev-coding-tools",
+      "org": "GitHub / Microsoft",
+      "date": {
+        "year": 2021,
+        "month": 6
+      },
+      "type": "Tool",
+      "description": "First mainstream AI pair programmer.",
+      "url": "https://github.com/features/copilot",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "cursor",
+      "name": "Cursor",
+      "aliases": [],
+      "category": "ai-dev-coding-tools",
+      "org": "Anysphere",
+      "date": {
+        "year": 2023,
+        "month": 3
+      },
+      "type": "Tool",
+      "description": "AI-native code editor built on VS Code.",
+      "url": "https://cursor.com/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "aider",
+      "name": "Aider",
+      "aliases": [],
+      "category": "ai-dev-coding-tools",
+      "org": "Open source",
+      "date": {
+        "year": 2023,
+        "month": 5
+      },
+      "type": "Tool",
+      "description": "AI pair programming in your terminal with git integration.",
+      "url": "https://aider.chat/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "devin",
+      "name": "Devin",
+      "aliases": [],
+      "category": "ai-dev-coding-tools",
+      "org": "Cognition",
+      "date": {
+        "year": 2024,
+        "month": 3
+      },
+      "type": "Agent",
+      "description": "Marketed as the first autonomous AI software engineer.",
+      "url": "https://devin.ai/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "windsurf",
+      "name": "Windsurf",
+      "aliases": [],
+      "category": "ai-dev-coding-tools",
+      "org": "Codeium -> Cognition",
+      "date": {
+        "year": 2024,
+        "month": 11
+      },
+      "type": "Tool",
+      "description": "Agentic IDE with the Cascade agent; now part of Cognition (site redirects to Devin Desktop).",
+      "url": "https://devin.ai/desktop",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "claude-code",
+      "name": "Claude Code",
+      "aliases": [],
+      "category": "ai-dev-coding-tools",
+      "org": "Anthropic",
+      "date": {
+        "year": 2025,
+        "month": 2
+      },
+      "type": "Agent",
+      "description": "Agentic coding tool for terminal, IDE, web and desktop.",
+      "url": "https://claude.com/product/claude-code",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "openai-codex-agent",
+      "name": "OpenAI Codex (agent)",
+      "aliases": [],
+      "category": "ai-dev-coding-tools",
+      "org": "OpenAI",
+      "date": {
+        "year": 2025,
+        "month": 5
+      },
+      "type": "Agent",
+      "description": "Cloud software-engineering agent that works on many tasks in parallel.",
+      "url": "https://openai.com/index/introducing-codex/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "gemini-cli",
+      "name": "Gemini CLI",
+      "aliases": [],
+      "category": "ai-dev-coding-tools",
+      "org": "Google",
+      "date": {
+        "year": 2025,
+        "month": 6
+      },
+      "type": "Agent",
+      "description": "Open-source terminal agent powered by Gemini.",
+      "url": "https://github.com/google-gemini/gemini-cli",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "kiro",
+      "name": "Kiro",
+      "aliases": [],
+      "category": "ai-dev-coding-tools",
+      "org": "AWS",
+      "date": {
+        "year": 2025,
+        "month": 7
+      },
+      "type": "Tool",
+      "description": "Spec-driven agentic IDE.",
+      "url": "https://kiro.dev/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "google-antigravity",
+      "name": "Google Antigravity",
+      "aliases": [],
+      "category": "ai-dev-coding-tools",
+      "org": "Google",
+      "date": {
+        "year": 2025,
+        "month": 11
+      },
+      "type": "Tool",
+      "description": "Agent-first development platform launched with Gemini 3.",
+      "url": "https://antigravity.google/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "dactyl-rubik-s-cube",
+      "name": "Dactyl (Rubik's Cube)",
+      "aliases": [],
+      "category": "robotics-embodied-ai",
+      "org": "OpenAI",
+      "date": {
+        "year": 2019,
+        "month": 10
+      },
+      "type": "Milestone",
+      "description": "Robot hand solved a Rubik's Cube using sim-to-real RL.",
+      "url": "https://openai.com/index/solving-rubiks-cube/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "waymo-driverless-service",
+      "name": "Waymo Driverless Service",
+      "aliases": [],
+      "category": "robotics-embodied-ai",
+      "org": "Waymo",
+      "date": {
+        "year": 2020,
+        "month": 10
+      },
+      "type": "Milestone",
+      "description": "First fully driverless public ride-hailing (Phoenix).",
+      "url": "https://waymo.com/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "rt-1",
+      "name": "RT-1",
+      "aliases": [],
+      "category": "robotics-embodied-ai",
+      "org": "Google",
+      "date": {
+        "year": 2022,
+        "month": 12
+      },
+      "type": "Model",
+      "description": "Robotics Transformer trained on 130K real-world demonstrations.",
+      "url": "https://robotics-transformer1.github.io/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "palm-e",
+      "name": "PaLM-E",
+      "aliases": [],
+      "category": "robotics-embodied-ai",
+      "org": "Google",
+      "date": {
+        "year": 2023,
+        "month": 3
+      },
+      "type": "Model",
+      "description": "Embodied multimodal language model for robot planning.",
+      "url": "https://palm-e.github.io/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "rt-2",
+      "name": "RT-2",
+      "aliases": [],
+      "category": "robotics-embodied-ai",
+      "org": "Google DeepMind",
+      "date": {
+        "year": 2023,
+        "month": 7
+      },
+      "type": "Model",
+      "description": "Vision-language-action model: web knowledge becomes robot actions.",
+      "url": "https://deepmind.google/discover/blog/rt-2-new-model-translates-vision-and-language-into-action/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "open-x-embodiment",
+      "name": "Open X-Embodiment",
+      "aliases": [],
+      "category": "robotics-embodied-ai",
+      "org": "Google DeepMind + 33 labs",
+      "date": {
+        "year": 2023,
+        "month": 10
+      },
+      "type": "Dataset",
+      "description": "Largest open cross-robot dataset (22 robot types).",
+      "url": "https://robotics-transformer-x.github.io/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "figure-ai-humanoid",
+      "name": "Figure AI humanoid",
+      "aliases": [],
+      "category": "robotics-embodied-ai",
+      "org": "Figure AI",
+      "date": {
+        "year": 2024
+      },
+      "type": "Robot",
+      "description": "General-purpose humanoid robots with onboard AI.",
+      "url": "https://www.figure.ai/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "pi-zero-0",
+      "name": "pi-zero (π0)",
+      "aliases": [],
+      "category": "robotics-embodied-ai",
+      "org": "Physical Intelligence",
+      "date": {
+        "year": 2024,
+        "month": 10
+      },
+      "type": "Model",
+      "description": "General-purpose robot foundation model across many robots.",
+      "url": "https://www.pi.website/blog/pi0",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "gemini-robotics",
+      "name": "Gemini Robotics",
+      "aliases": [],
+      "category": "robotics-embodied-ai",
+      "org": "Google DeepMind",
+      "date": {
+        "year": 2025,
+        "month": 3
+      },
+      "type": "Model",
+      "description": "Gemini-based vision-language-action models for robots.",
+      "url": "https://deepmind.google/models/gemini-robotics/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "nvidia-isaac-gr00t",
+      "name": "NVIDIA Isaac GR00T",
+      "aliases": [],
+      "category": "robotics-embodied-ai",
+      "org": "NVIDIA",
+      "date": {
+        "year": 2025,
+        "month": 3
+      },
+      "type": "Model",
+      "description": "Open foundation model for humanoid robots (GR00T N1).",
+      "url": "https://developer.nvidia.com/isaac/gr00t",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "genie-3",
+      "name": "Genie 3",
+      "aliases": [],
+      "category": "robotics-embodied-ai",
+      "org": "Google DeepMind",
+      "date": {
+        "year": 2025,
+        "month": 8
+      },
+      "type": "Model",
+      "description": "Real-time interactive world model for training agents.",
+      "url": "https://deepmind.google/discover/blog/genie-3-a-new-frontier-for-world-models/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "genie-4",
+      "name": "Genie 4",
+      "aliases": [],
+      "category": "robotics-embodied-ai",
+      "org": "Google DeepMind",
+      "date": {
+        "year": 2026,
+        "month": 10
+      },
+      "type": "Model",
+      "description": "World model for real-time interactive simulation with native audio; limited testers first.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-genie-4/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "gemini-robotics-er-2",
+      "name": "Gemini Robotics-ER 2",
+      "aliases": [],
+      "category": "robotics-embodied-ai",
+      "org": "Google DeepMind",
+      "date": {
+        "year": 2026,
+        "month": 7
+      },
+      "type": "Model",
+      "description": "Second-generation embodied-reasoning model for robots (public preview).",
+      "url": "https://deepmind.google/models/gemini-robotics/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "etsi-eni",
+      "name": "ETSI ENI",
+      "aliases": [],
+      "category": "ai-in-telecom-industry",
+      "org": "ETSI",
+      "date": {
+        "year": 2017,
+        "month": 2
+      },
+      "type": "Standard",
+      "description": "Experiential Networked Intelligence: AI-driven network management.",
+      "url": "https://www.etsi.org/technologies/experiential-networked-intelligence",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "o-ran-alliance",
+      "name": "O-RAN Alliance",
+      "aliases": [],
+      "category": "ai-in-telecom-industry",
+      "org": "O-RAN Alliance",
+      "date": {
+        "year": 2018,
+        "month": 2
+      },
+      "type": "Standards body",
+      "description": "Open, intelligent RAN with RIC xApps/rApps for AI control.",
+      "url": "https://www.o-ran.org/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "tm-forum-autonomous-networks",
+      "name": "TM Forum Autonomous Networks",
+      "aliases": [],
+      "category": "ai-in-telecom-industry",
+      "org": "TM Forum",
+      "date": {
+        "year": 2019
+      },
+      "type": "Framework",
+      "description": "Levels 0-5 for self-configuring, self-healing telco networks.",
+      "url": "https://www.tmforum.org/autonomous-networks/",
+      "link": {
+        "status": "manual-check",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "fda-ai-enabled-device-list",
+      "name": "FDA AI-Enabled Device List",
+      "aliases": [],
+      "category": "ai-in-telecom-industry",
+      "org": "US FDA",
+      "date": {
+        "year": 2021,
+        "month": 9
+      },
+      "type": "Registry",
+      "description": "Public list of FDA-authorised AI-enabled medical devices.",
+      "url": "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "med-palm",
+      "name": "Med-PaLM",
+      "aliases": [],
+      "category": "ai-in-telecom-industry",
+      "org": "Google",
+      "date": {
+        "year": 2022,
+        "month": 12
+      },
+      "type": "Model",
+      "description": "First LLM to pass the US medical licensing exam threshold.",
+      "url": "https://sites.research.google/med-palm/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "bloomberggpt",
+      "name": "BloombergGPT",
+      "aliases": [],
+      "category": "ai-in-telecom-industry",
+      "org": "Bloomberg",
+      "date": {
+        "year": 2023,
+        "month": 3
+      },
+      "type": "Model",
+      "description": "50B-parameter LLM trained for finance.",
+      "url": "https://arxiv.org/abs/2303.17564",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "ai-ran-alliance",
+      "name": "AI-RAN Alliance",
+      "aliases": [],
+      "category": "ai-in-telecom-industry",
+      "org": "AI-RAN Alliance",
+      "date": {
+        "year": 2024,
+        "month": 2
+      },
+      "type": "Consortium",
+      "description": "Industry group integrating AI into radio access networks.",
+      "url": "https://ai-ran.org/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "nvidia-ai-aerial",
+      "name": "NVIDIA AI Aerial",
+      "aliases": [],
+      "category": "ai-in-telecom-industry",
+      "org": "NVIDIA",
+      "date": {
+        "year": 2024
+      },
+      "type": "Platform",
+      "description": "Software-defined, GPU-accelerated 5G/6G RAN platform.",
+      "url": "https://developer.nvidia.com/aerial",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "3gpp-release-18-ai-ml",
+      "name": "3GPP Release 18 (AI/ML)",
+      "aliases": [],
+      "category": "ai-in-telecom-industry",
+      "org": "3GPP",
+      "date": {
+        "year": 2024
+      },
+      "type": "Standard",
+      "description": "First 5G-Advanced release; AI/ML studies for air interface and NG-RAN.",
+      "url": "https://www.3gpp.org/specifications-technologies/releases/release-18",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "3gpp-release-20-6g-study",
+      "name": "3GPP Release 20 (6G study)",
+      "aliases": [],
+      "category": "ai-in-telecom-industry",
+      "org": "3GPP",
+      "date": {
+        "year": 2025,
+        "month": 6
+      },
+      "type": "Standard",
+      "description": "6G study phase; AI-native air interface and two-sided AI models.",
+      "url": "https://www.3gpp.org/specifications-technologies/releases/release-20",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "ai-ran-alliance-joins-3gpp",
+      "name": "AI-RAN Alliance joins 3GPP",
+      "aliases": [],
+      "category": "ai-in-telecom-industry",
+      "org": "3GPP",
+      "date": {
+        "year": 2026,
+        "month": 10
+      },
+      "type": "Milestone",
+      "description": "AI-RAN Alliance becomes a 3GPP Market Representation Partner.",
+      "url": "https://www.3gpp.org/news-events/partner-news/ai-ran-mrp",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "siri",
+      "name": "Siri",
+      "aliases": [],
+      "category": "apps-enterprise-platforms",
+      "org": "Apple",
+      "date": {
+        "year": 2011,
+        "month": 10
+      },
+      "type": "Assistant",
+      "description": "First mainstream voice assistant on a smartphone.",
+      "url": "https://www.apple.com/siri/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "amazon-alexa",
+      "name": "Amazon Alexa",
+      "aliases": [],
+      "category": "apps-enterprise-platforms",
+      "org": "Amazon",
+      "date": {
+        "year": 2014,
+        "month": 11
+      },
+      "type": "Assistant",
+      "description": "Voice assistant that brought AI into the home.",
+      "url": "https://developer.amazon.com/en-US/alexa",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "chatgpt",
+      "name": "ChatGPT",
+      "aliases": [],
+      "category": "apps-enterprise-platforms",
+      "org": "OpenAI",
+      "date": {
+        "year": 2022,
+        "month": 11
+      },
+      "type": "App",
+      "description": "The chat app that brought LLMs to 100M+ users in two months.",
+      "url": "https://openai.com/index/chatgpt/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "perplexity",
+      "name": "Perplexity",
+      "aliases": [],
+      "category": "apps-enterprise-platforms",
+      "org": "Perplexity",
+      "date": {
+        "year": 2022,
+        "month": 12
+      },
+      "type": "App",
+      "description": "Answer engine combining search with LLM summaries and citations.",
+      "url": "https://www.perplexity.ai/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "claude-app",
+      "name": "Claude (app)",
+      "aliases": [],
+      "category": "apps-enterprise-platforms",
+      "org": "Anthropic",
+      "date": {
+        "year": 2023,
+        "month": 3
+      },
+      "type": "App",
+      "description": "Anthropic's assistant for chat, documents and agentic work.",
+      "url": "https://www.anthropic.com/news/introducing-claude",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "ibm-watsonx",
+      "name": "IBM watsonx",
+      "aliases": [],
+      "category": "apps-enterprise-platforms",
+      "org": "IBM",
+      "date": {
+        "year": 2023,
+        "month": 5
+      },
+      "type": "Platform",
+      "description": "IBM's enterprise AI and data platform.",
+      "url": "https://www.ibm.com/watsonx",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "notebooklm",
+      "name": "NotebookLM",
+      "aliases": [],
+      "category": "apps-enterprise-platforms",
+      "org": "Google",
+      "date": {
+        "year": 2023,
+        "month": 7
+      },
+      "type": "App",
+      "description": "AI research notebook grounded in your own sources; now branded Gemini Notebook.",
+      "url": "https://notebook.google/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "microsoft-365-copilot",
+      "name": "Microsoft 365 Copilot",
+      "aliases": [],
+      "category": "apps-enterprise-platforms",
+      "org": "Microsoft",
+      "date": {
+        "year": 2023,
+        "month": 11
+      },
+      "type": "Platform",
+      "description": "Copilot embedded across Word, Excel, Outlook and Teams.",
+      "url": "https://www.microsoft.com/en-us/microsoft-365/copilot",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "amazon-q",
+      "name": "Amazon Q",
+      "aliases": [],
+      "category": "apps-enterprise-platforms",
+      "org": "Amazon",
+      "date": {
+        "year": 2023,
+        "month": 11
+      },
+      "type": "Platform",
+      "description": "Generative-AI assistant for business and developers on AWS.",
+      "url": "https://aws.amazon.com/q/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "gemini-app",
+      "name": "Gemini (app)",
+      "aliases": [],
+      "category": "apps-enterprise-platforms",
+      "org": "Google",
+      "date": {
+        "year": 2024,
+        "month": 2
+      },
+      "type": "App",
+      "description": "Bard rebranded as Gemini - Google's consumer assistant.",
+      "url": "https://gemini.google.com/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "coze",
+      "name": "Coze",
+      "aliases": [],
+      "category": "apps-enterprise-platforms",
+      "org": "ByteDance",
+      "date": {
+        "year": 2024,
+        "month": 2
+      },
+      "type": "Platform",
+      "description": "No-code platform for building and publishing AI bots and agents.",
+      "url": "https://www.coze.com/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "salesforce-agentforce",
+      "name": "Salesforce Agentforce",
+      "aliases": [],
+      "category": "apps-enterprise-platforms",
+      "org": "Salesforce",
+      "date": {
+        "year": 2024,
+        "month": 9
+      },
+      "type": "Platform",
+      "description": "Autonomous agents for sales, service and marketing on Salesforce.",
+      "url": "https://www.salesforce.com/agentforce/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "manus",
+      "name": "Manus",
+      "aliases": [],
+      "category": "apps-enterprise-platforms",
+      "org": "Manus",
+      "date": {
+        "year": 2025,
+        "month": 3
+      },
+      "type": "Agent",
+      "description": "General-purpose autonomous agent product.",
+      "url": "https://manus.im/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "chatgpt-agent",
+      "name": "ChatGPT agent",
+      "aliases": [],
+      "category": "apps-enterprise-platforms",
+      "org": "OpenAI",
+      "date": {
+        "year": 2025,
+        "month": 7
+      },
+      "type": "Agent",
+      "description": "ChatGPT can act on its own computer: browse, run code, fill forms.",
+      "url": "https://openai.com/index/introducing-chatgpt-agent/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "imagenet",
+      "name": "ImageNet",
+      "aliases": [],
+      "category": "eval-safety-observability",
+      "org": "Stanford / Princeton",
+      "date": {
+        "year": 2009
+      },
+      "type": "Benchmark",
+      "description": "14M labelled images; the benchmark that made deep learning measurable.",
+      "url": "https://www.image-net.org/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "glue",
+      "name": "GLUE",
+      "aliases": [],
+      "category": "eval-safety-observability",
+      "org": "NYU / UW / DeepMind",
+      "date": {
+        "year": 2018,
+        "month": 4
+      },
+      "type": "Benchmark",
+      "description": "Multi-task language-understanding benchmark of the BERT era.",
+      "url": "https://gluebenchmark.com/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "mmlu",
+      "name": "MMLU",
+      "aliases": [],
+      "category": "eval-safety-observability",
+      "org": "UC Berkeley",
+      "date": {
+        "year": 2020,
+        "month": 9
+      },
+      "type": "Benchmark",
+      "description": "57-subject knowledge benchmark used to compare LLMs for years.",
+      "url": "https://arxiv.org/abs/2009.03300",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "helm",
+      "name": "HELM",
+      "aliases": [],
+      "category": "eval-safety-observability",
+      "org": "Stanford CRFM",
+      "date": {
+        "year": 2022,
+        "month": 11
+      },
+      "type": "Benchmark",
+      "description": "Holistic evaluation across accuracy, robustness, bias and more.",
+      "url": "https://crfm.stanford.edu/helm/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "constitutional-ai",
+      "name": "Constitutional AI",
+      "aliases": [],
+      "category": "eval-safety-observability",
+      "org": "Anthropic",
+      "date": {
+        "year": 2022,
+        "month": 12
+      },
+      "type": "Paper",
+      "description": "Training harmless assistants from a written set of principles.",
+      "url": "https://arxiv.org/abs/2212.08073",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "chatbot-arena-lmarena",
+      "name": "Chatbot Arena / LMArena",
+      "aliases": [],
+      "category": "eval-safety-observability",
+      "org": "LMSYS -> LMArena",
+      "date": {
+        "year": 2023,
+        "month": 5
+      },
+      "type": "Leaderboard",
+      "description": "Crowd-sourced head-to-head model rankings (Elo).",
+      "url": "https://lmarena.ai/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "responsible-scaling-policy",
+      "name": "Responsible Scaling Policy",
+      "aliases": [],
+      "category": "eval-safety-observability",
+      "org": "Anthropic",
+      "date": {
+        "year": 2023,
+        "month": 9
+      },
+      "type": "Policy",
+      "description": "Capability-gated safety commitments (AI Safety Levels).",
+      "url": "https://www.anthropic.com/news/anthropics-responsible-scaling-policy",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "swe-bench",
+      "name": "SWE-bench",
+      "aliases": [],
+      "category": "eval-safety-observability",
+      "org": "Princeton",
+      "date": {
+        "year": 2023,
+        "month": 10
+      },
+      "type": "Benchmark",
+      "description": "Real GitHub issues as a test of coding agents.",
+      "url": "https://www.swebench.com/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "langsmith",
+      "name": "LangSmith",
+      "aliases": [],
+      "category": "eval-safety-observability",
+      "org": "LangChain",
+      "date": {
+        "year": 2023,
+        "month": 7
+      },
+      "type": "Platform",
+      "description": "Tracing, evaluation and monitoring for LLM apps.",
+      "url": "https://www.langchain.com/langsmith",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "scaling-monosemanticity",
+      "name": "Scaling Monosemanticity",
+      "aliases": [],
+      "category": "eval-safety-observability",
+      "org": "Anthropic",
+      "date": {
+        "year": 2024,
+        "month": 5
+      },
+      "type": "Paper",
+      "description": "Interpretability: millions of human-readable features found inside Claude.",
+      "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "opentelemetry-genai-conventions",
+      "name": "OpenTelemetry GenAI Conventions",
+      "aliases": [],
+      "category": "eval-safety-observability",
+      "org": "OpenTelemetry (CNCF)",
+      "date": {
+        "year": 2024
+      },
+      "type": "Standard",
+      "description": "Vendor-neutral spans and metrics for LLM and agent observability.",
+      "url": "https://github.com/open-telemetry/semantic-conventions-genai",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "humanity-s-last-exam",
+      "name": "Humanity's Last Exam",
+      "aliases": [],
+      "category": "eval-safety-observability",
+      "org": "CAIS / Scale AI",
+      "date": {
+        "year": 2025,
+        "month": 1
+      },
+      "type": "Benchmark",
+      "description": "2,500 expert-level questions at the frontier of human knowledge.",
+      "url": "https://lastexam.ai/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "metr-time-horizons",
+      "name": "METR Time Horizons",
+      "aliases": [],
+      "category": "eval-safety-observability",
+      "org": "METR",
+      "date": {
+        "year": 2025,
+        "month": 3
+      },
+      "type": "Research",
+      "description": "Length of tasks AI can finish autonomously doubles about every 7 months.",
+      "url": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "arc-agi-2",
+      "name": "ARC-AGI-2",
+      "aliases": [],
+      "category": "eval-safety-observability",
+      "org": "ARC Prize Foundation",
+      "date": {
+        "year": 2025,
+        "month": 3
+      },
+      "type": "Benchmark",
+      "description": "Novel-reasoning puzzles easy for people, hard for AI.",
+      "url": "https://arcprize.org/arc-agi/2/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "asilomar-ai-principles",
+      "name": "Asilomar AI Principles",
+      "aliases": [],
+      "category": "governance-regulation",
+      "org": "Future of Life Institute",
+      "date": {
+        "year": 2017,
+        "month": 1
+      },
+      "type": "Principles",
+      "description": "23 early principles for beneficial AI research and values.",
+      "url": "https://futureoflife.org/open-letter/ai-principles/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "oecd-ai-principles",
+      "name": "OECD AI Principles",
+      "aliases": [],
+      "category": "governance-regulation",
+      "org": "OECD",
+      "date": {
+        "year": 2019,
+        "month": 5
+      },
+      "type": "Principles",
+      "description": "First intergovernmental AI standard (updated 2024).",
+      "url": "https://oecd.ai/en/ai-principles",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "nist-ai-rmf",
+      "name": "NIST AI RMF",
+      "aliases": [],
+      "category": "governance-regulation",
+      "org": "NIST (US)",
+      "date": {
+        "year": 2023,
+        "month": 1
+      },
+      "type": "Framework",
+      "description": "Voluntary US framework for managing AI risk.",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "bletchley-declaration",
+      "name": "Bletchley Declaration",
+      "aliases": [],
+      "category": "governance-regulation",
+      "org": "UK Govt + 28 countries",
+      "date": {
+        "year": 2023,
+        "month": 11
+      },
+      "type": "Policy",
+      "description": "First international statement on frontier-AI risk.",
+      "url": "https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "uk-ai-security-institute",
+      "name": "UK AI Security Institute",
+      "aliases": [],
+      "category": "governance-regulation",
+      "org": "UK Government",
+      "date": {
+        "year": 2023,
+        "month": 11
+      },
+      "type": "Institution",
+      "description": "First government body testing frontier models (founded as AI Safety Institute).",
+      "url": "https://www.aisi.gov.uk/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "iso-iec-42001",
+      "name": "ISO/IEC 42001",
+      "aliases": [],
+      "category": "governance-regulation",
+      "org": "ISO / IEC",
+      "date": {
+        "year": 2023,
+        "month": 12
+      },
+      "type": "Standard",
+      "description": "First certifiable AI management-system standard.",
+      "url": "https://www.iso.org/standard/42001",
+      "link": {
+        "status": "manual-check",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "eu-ai-act",
+      "name": "EU AI Act",
+      "aliases": [],
+      "category": "governance-regulation",
+      "org": "European Union",
+      "date": {
+        "year": 2024,
+        "month": 8
+      },
+      "type": "Regulation",
+      "description": "World's first comprehensive AI law; risk-tiered obligations phasing in.",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "council-of-europe-ai-convention",
+      "name": "Council of Europe AI Convention",
+      "aliases": [],
+      "category": "governance-regulation",
+      "org": "Council of Europe",
+      "date": {
+        "year": 2024,
+        "month": 9
+      },
+      "type": "Treaty",
+      "description": "First binding international treaty on AI and human rights.",
+      "url": "https://www.coe.int/en/web/artificial-intelligence/the-framework-convention-on-artificial-intelligence",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "eu-gpai-code-of-practice",
+      "name": "EU GPAI Code of Practice",
+      "aliases": [],
+      "category": "governance-regulation",
+      "org": "European Commission",
+      "date": {
+        "year": 2025,
+        "month": 7
+      },
+      "type": "Code",
+      "description": "Voluntary code for general-purpose AI providers under the AI Act.",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "america-s-ai-action-plan",
+      "name": "America's AI Action Plan",
+      "aliases": [],
+      "category": "governance-regulation",
+      "org": "The White House",
+      "date": {
+        "year": 2025,
+        "month": 7
+      },
+      "type": "Policy",
+      "description": "US federal plan for AI innovation, infrastructure and diplomacy.",
+      "url": "https://www.whitehouse.gov/articles/2025/07/white-house-unveils-americas-ai-action-plan/",
+      "link": {
+        "status": "verified",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "slug": "california-sb-53",
+      "name": "California SB 53",
+      "aliases": [],
+      "category": "governance-regulation",
+      "org": "State of California",
+      "date": {
+        "year": 2025,
+        "month": 9
+      },
+      "type": "Law",
+      "description": "Frontier-AI transparency law for large developers.",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB53",
+      "link": {
+        "status": "manual-check",
+        "checked": "2026-12-01"
+      }
+    }
+  ]
+}

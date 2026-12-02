@@ -1,0 +1,1712 @@
+{
+  "schemaVersion": 1,
+  "from": "9d6c88917960fb998981c2bb60eae2f3f8a0432e39695edf8450951760cfe01b",
+  "order": "Numbers are append-only (ADR-007): earlier numbers are kept, new chains are numbered after them, and a chain that is no longer built is retired, its number never reused. New chains are found depth-first from each milestone with a verified connection, taken in UTF-16 order of milestone names, connections followed in file order; 3 to 4 milestones spanning at least 3 years (ADR-003).",
+  "chains": [
+    {
+      "index": 0,
+      "status": "live",
+      "nodes": [
+        "alphago",
+        "alphaproof",
+        "gemini-deep-think-imo-gold"
+      ],
+      "edges": [
+        "alphago--alphaproof",
+        "alphaproof--gemini-deep-think-imo-gold"
+      ],
+      "ctx": [],
+      "years": [
+        2016,
+        2024,
+        2025
+      ]
+    },
+    {
+      "index": 1,
+      "status": "live",
+      "nodes": [
+        "chain-of-thought",
+        "openai-o1",
+        "openai-o3"
+      ],
+      "edges": [
+        "chain-of-thought--openai-o1",
+        "openai-o1--openai-o3"
+      ],
+      "ctx": [
+        [
+          0,
+          1,
+          "chain-of-thought--star"
+        ],
+        [
+          0,
+          1,
+          "chain-of-thought--let-s-verify-step-by-step"
+        ],
+        [
+          2,
+          1,
+          "openai-o3--openai-codex-agent"
+        ],
+        [
+          2,
+          1,
+          "openai-o3--gpt-oss"
+        ]
+      ],
+      "years": [
+        2022,
+        2024,
+        2025
+      ]
+    },
+    {
+      "index": 2,
+      "status": "live",
+      "nodes": [
+        "chain-of-thought",
+        "openai-o1",
+        "openai-o3",
+        "openai-codex-agent"
+      ],
+      "edges": [
+        "chain-of-thought--openai-o1",
+        "openai-o1--openai-o3",
+        "openai-o3--openai-codex-agent"
+      ],
+      "ctx": [
+        [
+          0,
+          1,
+          "chain-of-thought--star"
+        ],
+        [
+          0,
+          1,
+          "chain-of-thought--let-s-verify-step-by-step"
+        ],
+        [
+          2,
+          1,
+          "openai-o3--gpt-oss"
+        ]
+      ],
+      "years": [
+        2022,
+        2024,
+        2025,
+        2025
+      ]
+    },
+    {
+      "index": 3,
+      "status": "live",
+      "nodes": [
+        "chain-of-thought",
+        "openai-o1",
+        "openai-o3",
+        "gpt-oss"
+      ],
+      "edges": [
+        "chain-of-thought--openai-o1",
+        "openai-o1--openai-o3",
+        "openai-o3--gpt-oss"
+      ],
+      "ctx": [
+        [
+          0,
+          1,
+          "chain-of-thought--star"
+        ],
+        [
+          0,
+          1,
+          "chain-of-thought--let-s-verify-step-by-step"
+        ],
+        [
+          2,
+          1,
+          "openai-o3--openai-codex-agent"
+        ]
+      ],
+      "years": [
+        2022,
+        2024,
+        2025,
+        2025
+      ]
+    },
+    {
+      "index": 4,
+      "status": "live",
+      "nodes": [
+        "diffusion-models-ddpm",
+        "sora",
+        "sora-2"
+      ],
+      "edges": [
+        "diffusion-models-ddpm--sora",
+        "sora--sora-2"
+      ],
+      "ctx": [
+        [
+          0,
+          1,
+          "diffusion-models-ddpm--dall-e-2"
+        ],
+        [
+          0,
+          1,
+          "diffusion-models-ddpm--stable-diffusion"
+        ],
+        [
+          1,
+          0,
+          "transformer--sora"
+        ]
+      ],
+      "years": [
+        2020,
+        2024,
+        2025
+      ]
+    },
+    {
+      "index": 5,
+      "status": "live",
+      "nodes": [
+        "faiss",
+        "rag-paper",
+        "llamaindex"
+      ],
+      "edges": [
+        "faiss--rag-paper",
+        "rag-paper--llamaindex"
+      ],
+      "ctx": [
+        [
+          1,
+          1,
+          "rag-paper--graphrag"
+        ],
+        [
+          1,
+          1,
+          "rag-paper--contextual-retrieval"
+        ]
+      ],
+      "years": [
+        2017,
+        2020,
+        2022
+      ]
+    },
+    {
+      "index": 6,
+      "status": "live",
+      "nodes": [
+        "faiss",
+        "rag-paper",
+        "graphrag"
+      ],
+      "edges": [
+        "faiss--rag-paper",
+        "rag-paper--graphrag"
+      ],
+      "ctx": [
+        [
+          1,
+          1,
+          "rag-paper--llamaindex"
+        ],
+        [
+          1,
+          1,
+          "rag-paper--contextual-retrieval"
+        ]
+      ],
+      "years": [
+        2017,
+        2020,
+        2024
+      ]
+    },
+    {
+      "index": 7,
+      "status": "live",
+      "nodes": [
+        "faiss",
+        "rag-paper",
+        "contextual-retrieval"
+      ],
+      "edges": [
+        "faiss--rag-paper",
+        "rag-paper--contextual-retrieval"
+      ],
+      "ctx": [
+        [
+          1,
+          1,
+          "rag-paper--llamaindex"
+        ],
+        [
+          1,
+          1,
+          "rag-paper--graphrag"
+        ]
+      ],
+      "years": [
+        2017,
+        2020,
+        2024
+      ]
+    },
+    {
+      "index": 8,
+      "status": "live",
+      "nodes": [
+        "gpt-2",
+        "gpt-3",
+        "instructgpt-rlhf"
+      ],
+      "edges": [
+        "gpt-2--gpt-3",
+        "gpt-3--instructgpt-rlhf"
+      ],
+      "ctx": [
+        [
+          0,
+          0,
+          "transformer--gpt-2"
+        ],
+        [
+          1,
+          1,
+          "gpt-3--openai-codex-model"
+        ],
+        [
+          1,
+          1,
+          "gpt-3--gpt-4"
+        ],
+        [
+          1,
+          0,
+          "scaling-laws--gpt-3"
+        ],
+        [
+          2,
+          1,
+          "instructgpt-rlhf--chatgpt"
+        ]
+      ],
+      "years": [
+        2019,
+        2020,
+        2022
+      ]
+    },
+    {
+      "index": 9,
+      "status": "live",
+      "nodes": [
+        "gpt-2",
+        "gpt-3",
+        "instructgpt-rlhf",
+        "chatgpt"
+      ],
+      "edges": [
+        "gpt-2--gpt-3",
+        "gpt-3--instructgpt-rlhf",
+        "instructgpt-rlhf--chatgpt"
+      ],
+      "ctx": [
+        [
+          0,
+          0,
+          "transformer--gpt-2"
+        ],
+        [
+          1,
+          1,
+          "gpt-3--openai-codex-model"
+        ],
+        [
+          1,
+          1,
+          "gpt-3--gpt-4"
+        ],
+        [
+          1,
+          0,
+          "scaling-laws--gpt-3"
+        ],
+        [
+          2,
+          1,
+          "instructgpt-rlhf--constitutional-ai"
+        ]
+      ],
+      "years": [
+        2019,
+        2020,
+        2022,
+        2022
+      ]
+    },
+    {
+      "index": 10,
+      "status": "live",
+      "nodes": [
+        "gpt-2",
+        "gpt-3",
+        "instructgpt-rlhf",
+        "constitutional-ai"
+      ],
+      "edges": [
+        "gpt-2--gpt-3",
+        "gpt-3--instructgpt-rlhf",
+        "instructgpt-rlhf--constitutional-ai"
+      ],
+      "ctx": [
+        [
+          0,
+          0,
+          "transformer--gpt-2"
+        ],
+        [
+          1,
+          1,
+          "gpt-3--openai-codex-model"
+        ],
+        [
+          1,
+          1,
+          "gpt-3--gpt-4"
+        ],
+        [
+          1,
+          0,
+          "scaling-laws--gpt-3"
+        ],
+        [
+          2,
+          1,
+          "instructgpt-rlhf--chatgpt"
+        ]
+      ],
+      "years": [
+        2019,
+        2020,
+        2022,
+        2022
+      ]
+    },
+    {
+      "index": 11,
+      "status": "live",
+      "nodes": [
+        "gpt-2",
+        "gpt-3",
+        "gpt-4"
+      ],
+      "edges": [
+        "gpt-2--gpt-3",
+        "gpt-3--gpt-4"
+      ],
+      "ctx": [
+        [
+          0,
+          0,
+          "transformer--gpt-2"
+        ],
+        [
+          1,
+          1,
+          "gpt-3--instructgpt-rlhf"
+        ],
+        [
+          1,
+          1,
+          "gpt-3--openai-codex-model"
+        ],
+        [
+          1,
+          0,
+          "scaling-laws--gpt-3"
+        ],
+        [
+          2,
+          1,
+          "gpt-4--gpt-4o"
+        ]
+      ],
+      "years": [
+        2019,
+        2020,
+        2023
+      ]
+    },
+    {
+      "index": 12,
+      "status": "live",
+      "nodes": [
+        "gpt-2",
+        "gpt-3",
+        "gpt-4",
+        "gpt-4o"
+      ],
+      "edges": [
+        "gpt-2--gpt-3",
+        "gpt-3--gpt-4",
+        "gpt-4--gpt-4o"
+      ],
+      "ctx": [
+        [
+          0,
+          0,
+          "transformer--gpt-2"
+        ],
+        [
+          1,
+          1,
+          "gpt-3--instructgpt-rlhf"
+        ],
+        [
+          1,
+          1,
+          "gpt-3--openai-codex-model"
+        ],
+        [
+          1,
+          0,
+          "scaling-laws--gpt-3"
+        ],
+        [
+          2,
+          1,
+          "gpt-4--microsoft-365-copilot"
+        ]
+      ],
+      "years": [
+        2019,
+        2020,
+        2023,
+        2024
+      ]
+    },
+    {
+      "index": 13,
+      "status": "live",
+      "nodes": [
+        "gpt-2",
+        "gpt-3",
+        "gpt-4",
+        "microsoft-365-copilot"
+      ],
+      "edges": [
+        "gpt-2--gpt-3",
+        "gpt-3--gpt-4",
+        "gpt-4--microsoft-365-copilot"
+      ],
+      "ctx": [
+        [
+          0,
+          0,
+          "transformer--gpt-2"
+        ],
+        [
+          1,
+          1,
+          "gpt-3--instructgpt-rlhf"
+        ],
+        [
+          1,
+          1,
+          "gpt-3--openai-codex-model"
+        ],
+        [
+          1,
+          0,
+          "scaling-laws--gpt-3"
+        ],
+        [
+          2,
+          1,
+          "gpt-4--gpt-4o"
+        ]
+      ],
+      "years": [
+        2019,
+        2020,
+        2023,
+        2023
+      ]
+    },
+    {
+      "index": 14,
+      "status": "live",
+      "nodes": [
+        "gpt-3",
+        "instructgpt-rlhf",
+        "chatgpt",
+        "chatgpt-agent"
+      ],
+      "edges": [
+        "gpt-3--instructgpt-rlhf",
+        "instructgpt-rlhf--chatgpt",
+        "chatgpt--chatgpt-agent"
+      ],
+      "ctx": [
+        [
+          0,
+          1,
+          "gpt-3--openai-codex-model"
+        ],
+        [
+          0,
+          1,
+          "gpt-3--gpt-4"
+        ],
+        [
+          0,
+          0,
+          "scaling-laws--gpt-3"
+        ],
+        [
+          0,
+          0,
+          "gpt-2--gpt-3"
+        ],
+        [
+          1,
+          1,
+          "instructgpt-rlhf--constitutional-ai"
+        ]
+      ],
+      "years": [
+        2020,
+        2022,
+        2022,
+        2025
+      ]
+    },
+    {
+      "index": 15,
+      "status": "live",
+      "nodes": [
+        "gpt-3",
+        "instructgpt-rlhf",
+        "constitutional-ai",
+        "claude-app"
+      ],
+      "edges": [
+        "gpt-3--instructgpt-rlhf",
+        "instructgpt-rlhf--constitutional-ai",
+        "constitutional-ai--claude-app"
+      ],
+      "ctx": [
+        [
+          0,
+          1,
+          "gpt-3--openai-codex-model"
+        ],
+        [
+          0,
+          1,
+          "gpt-3--gpt-4"
+        ],
+        [
+          0,
+          0,
+          "scaling-laws--gpt-3"
+        ],
+        [
+          0,
+          0,
+          "gpt-2--gpt-3"
+        ],
+        [
+          1,
+          1,
+          "instructgpt-rlhf--chatgpt"
+        ]
+      ],
+      "years": [
+        2020,
+        2022,
+        2022,
+        2023
+      ]
+    },
+    {
+      "index": 16,
+      "status": "live",
+      "nodes": [
+        "gpt-3",
+        "gpt-4",
+        "gpt-4o"
+      ],
+      "edges": [
+        "gpt-3--gpt-4",
+        "gpt-4--gpt-4o"
+      ],
+      "ctx": [
+        [
+          0,
+          1,
+          "gpt-3--instructgpt-rlhf"
+        ],
+        [
+          0,
+          1,
+          "gpt-3--openai-codex-model"
+        ],
+        [
+          0,
+          0,
+          "scaling-laws--gpt-3"
+        ],
+        [
+          0,
+          0,
+          "gpt-2--gpt-3"
+        ],
+        [
+          1,
+          1,
+          "gpt-4--microsoft-365-copilot"
+        ]
+      ],
+      "years": [
+        2020,
+        2023,
+        2024
+      ]
+    },
+    {
+      "index": 17,
+      "status": "live",
+      "nodes": [
+        "gpt-3",
+        "gpt-4",
+        "gpt-4o",
+        "gpt-5"
+      ],
+      "edges": [
+        "gpt-3--gpt-4",
+        "gpt-4--gpt-4o",
+        "gpt-4o--gpt-5"
+      ],
+      "ctx": [
+        [
+          0,
+          1,
+          "gpt-3--instructgpt-rlhf"
+        ],
+        [
+          0,
+          1,
+          "gpt-3--openai-codex-model"
+        ],
+        [
+          0,
+          0,
+          "scaling-laws--gpt-3"
+        ],
+        [
+          0,
+          0,
+          "gpt-2--gpt-3"
+        ],
+        [
+          1,
+          1,
+          "gpt-4--microsoft-365-copilot"
+        ]
+      ],
+      "years": [
+        2020,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    {
+      "index": 18,
+      "status": "live",
+      "nodes": [
+        "gpt-3",
+        "gpt-4",
+        "microsoft-365-copilot"
+      ],
+      "edges": [
+        "gpt-3--gpt-4",
+        "gpt-4--microsoft-365-copilot"
+      ],
+      "ctx": [
+        [
+          0,
+          1,
+          "gpt-3--instructgpt-rlhf"
+        ],
+        [
+          0,
+          1,
+          "gpt-3--openai-codex-model"
+        ],
+        [
+          0,
+          0,
+          "scaling-laws--gpt-3"
+        ],
+        [
+          0,
+          0,
+          "gpt-2--gpt-3"
+        ],
+        [
+          1,
+          1,
+          "gpt-4--gpt-4o"
+        ]
+      ],
+      "years": [
+        2020,
+        2023,
+        2023
+      ]
+    },
+    {
+      "index": 19,
+      "status": "live",
+      "nodes": [
+        "gpt-4",
+        "gpt-4o",
+        "gpt-5",
+        "gpt-6"
+      ],
+      "edges": [
+        "gpt-4--gpt-4o",
+        "gpt-4o--gpt-5",
+        "gpt-5--gpt-6"
+      ],
+      "ctx": [
+        [
+          0,
+          1,
+          "gpt-4--microsoft-365-copilot"
+        ],
+        [
+          0,
+          0,
+          "gpt-3--gpt-4"
+        ],
+        [
+          3,
+          1,
+          "gpt-6--gpt-6-2-astra"
+        ]
+      ],
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "index": 20,
+      "status": "live",
+      "nodes": [
+        "google-tpu",
+        "palm",
+        "palm-e"
+      ],
+      "edges": [
+        "google-tpu--palm",
+        "palm--palm-e"
+      ],
+      "ctx": [
+        [
+          0,
+          0,
+          "tensorflow--google-tpu"
+        ],
+        [
+          1,
+          1,
+          "palm--med-palm"
+        ],
+        [
+          2,
+          1,
+          "palm-e--rt-2"
+        ]
+      ],
+      "years": [
+        2016,
+        2022,
+        2023
+      ]
+    },
+    {
+      "index": 21,
+      "status": "live",
+      "nodes": [
+        "google-tpu",
+        "palm",
+        "palm-e",
+        "rt-2"
+      ],
+      "edges": [
+        "google-tpu--palm",
+        "palm--palm-e",
+        "palm-e--rt-2"
+      ],
+      "ctx": [
+        [
+          0,
+          0,
+          "tensorflow--google-tpu"
+        ],
+        [
+          1,
+          1,
+          "palm--med-palm"
+        ],
+        [
+          3,
+          1,
+          "rt-2--open-x-embodiment"
+        ],
+        [
+          3,
+          0,
+          "rt-1--rt-2"
+        ]
+      ],
+      "years": [
+        2016,
+        2022,
+        2023,
+        2023
+      ]
+    },
+    {
+      "index": 22,
+      "status": "live",
+      "nodes": [
+        "google-tpu",
+        "palm",
+        "med-palm"
+      ],
+      "edges": [
+        "google-tpu--palm",
+        "palm--med-palm"
+      ],
+      "ctx": [
+        [
+          0,
+          0,
+          "tensorflow--google-tpu"
+        ],
+        [
+          1,
+          1,
+          "palm--palm-e"
+        ]
+      ],
+      "years": [
+        2016,
+        2022,
+        2022
+      ]
+    },
+    {
+      "index": 23,
+      "status": "live",
+      "nodes": [
+        "instructgpt-rlhf",
+        "chatgpt",
+        "chatgpt-agent"
+      ],
+      "edges": [
+        "instructgpt-rlhf--chatgpt",
+        "chatgpt--chatgpt-agent"
+      ],
+      "ctx": [
+        [
+          0,
+          1,
+          "instructgpt-rlhf--constitutional-ai"
+        ],
+        [
+          0,
+          0,
+          "gpt-3--instructgpt-rlhf"
+        ]
+      ],
+      "years": [
+        2022,
+        2022,
+        2025
+      ]
+    },
+    {
+      "index": 24,
+      "status": "live",
+      "nodes": [
+        "nvidia-a100",
+        "nvidia-h100",
+        "nvidia-blackwell"
+      ],
+      "edges": [
+        "nvidia-a100--nvidia-h100",
+        "nvidia-h100--nvidia-blackwell"
+      ],
+      "ctx": [
+        [
+          2,
+          1,
+          "nvidia-blackwell--nvidia-rubin"
+        ]
+      ],
+      "years": [
+        2020,
+        2022,
+        2024
+      ]
+    },
+    {
+      "index": 25,
+      "status": "live",
+      "nodes": [
+        "nvidia-a100",
+        "nvidia-h100",
+        "nvidia-blackwell",
+        "nvidia-rubin"
+      ],
+      "edges": [
+        "nvidia-a100--nvidia-h100",
+        "nvidia-h100--nvidia-blackwell",
+        "nvidia-blackwell--nvidia-rubin"
+      ],
+      "ctx": [],
+      "years": [
+        2020,
+        2022,
+        2024,
+        2026
+      ]
+    },
+    {
+      "index": 26,
+      "status": "live",
+      "nodes": [
+        "nvidia-h100",
+        "nvidia-blackwell",
+        "nvidia-rubin"
+      ],
+      "edges": [
+        "nvidia-h100--nvidia-blackwell",
+        "nvidia-blackwell--nvidia-rubin"
+      ],
+      "ctx": [
+        [
+          0,
+          0,
+          "nvidia-a100--nvidia-h100"
+        ]
+      ],
+      "years": [
+        2022,
+        2024,
+        2026
+      ]
+    },
+    {
+      "index": 27,
+      "status": "live",
+      "nodes": [
+        "oecd-ai-principles",
+        "nist-ai-rmf",
+        "america-s-ai-action-plan"
+      ],
+      "edges": [
+        "oecd-ai-principles--nist-ai-rmf",
+        "nist-ai-rmf--america-s-ai-action-plan"
+      ],
+      "ctx": [],
+      "years": [
+        2019,
+        2023,
+        2025
+      ]
+    },
+    {
+      "index": 28,
+      "status": "live",
+      "nodes": [
+        "scaling-laws",
+        "gpt-3",
+        "gpt-4"
+      ],
+      "edges": [
+        "scaling-laws--gpt-3",
+        "gpt-3--gpt-4"
+      ],
+      "ctx": [
+        [
+          0,
+          1,
+          "scaling-laws--chinchilla"
+        ],
+        [
+          1,
+          1,
+          "gpt-3--instructgpt-rlhf"
+        ],
+        [
+          1,
+          1,
+          "gpt-3--openai-codex-model"
+        ],
+        [
+          1,
+          0,
+          "gpt-2--gpt-3"
+        ],
+        [
+          2,
+          1,
+          "gpt-4--gpt-4o"
+        ]
+      ],
+      "years": [
+        2020,
+        2020,
+        2023
+      ]
+    },
+    {
+      "index": 29,
+      "status": "live",
+      "nodes": [
+        "scaling-laws",
+        "gpt-3",
+        "gpt-4",
+        "gpt-4o"
+      ],
+      "edges": [
+        "scaling-laws--gpt-3",
+        "gpt-3--gpt-4",
+        "gpt-4--gpt-4o"
+      ],
+      "ctx": [
+        [
+          0,
+          1,
+          "scaling-laws--chinchilla"
+        ],
+        [
+          1,
+          1,
+          "gpt-3--instructgpt-rlhf"
+        ],
+        [
+          1,
+          1,
+          "gpt-3--openai-codex-model"
+        ],
+        [
+          1,
+          0,
+          "gpt-2--gpt-3"
+        ],
+        [
+          2,
+          1,
+          "gpt-4--microsoft-365-copilot"
+        ]
+      ],
+      "years": [
+        2020,
+        2020,
+        2023,
+        2024
+      ]
+    },
+    {
+      "index": 30,
+      "status": "live",
+      "nodes": [
+        "scaling-laws",
+        "gpt-3",
+        "gpt-4",
+        "microsoft-365-copilot"
+      ],
+      "edges": [
+        "scaling-laws--gpt-3",
+        "gpt-3--gpt-4",
+        "gpt-4--microsoft-365-copilot"
+      ],
+      "ctx": [
+        [
+          0,
+          1,
+          "scaling-laws--chinchilla"
+        ],
+        [
+          1,
+          1,
+          "gpt-3--instructgpt-rlhf"
+        ],
+        [
+          1,
+          1,
+          "gpt-3--openai-codex-model"
+        ],
+        [
+          1,
+          0,
+          "gpt-2--gpt-3"
+        ],
+        [
+          2,
+          1,
+          "gpt-4--gpt-4o"
+        ]
+      ],
+      "years": [
+        2020,
+        2020,
+        2023,
+        2023
+      ]
+    },
+    {
+      "index": 31,
+      "status": "live",
+      "nodes": [
+        "scaling-laws",
+        "chinchilla",
+        "llama"
+      ],
+      "edges": [
+        "scaling-laws--chinchilla",
+        "chinchilla--llama"
+      ],
+      "ctx": [
+        [
+          0,
+          1,
+          "scaling-laws--gpt-3"
+        ],
+        [
+          1,
+          1,
+          "chinchilla--bloomberggpt"
+        ],
+        [
+          2,
+          1,
+          "llama--llama-2"
+        ]
+      ],
+      "years": [
+        2020,
+        2022,
+        2023
+      ]
+    },
+    {
+      "index": 32,
+      "status": "live",
+      "nodes": [
+        "scaling-laws",
+        "chinchilla",
+        "llama",
+        "llama-2"
+      ],
+      "edges": [
+        "scaling-laws--chinchilla",
+        "chinchilla--llama",
+        "llama--llama-2"
+      ],
+      "ctx": [
+        [
+          0,
+          1,
+          "scaling-laws--gpt-3"
+        ],
+        [
+          1,
+          1,
+          "chinchilla--bloomberggpt"
+        ],
+        [
+          3,
+          1,
+          "llama-2--llama-3"
+        ]
+      ],
+      "years": [
+        2020,
+        2022,
+        2023,
+        2023
+      ]
+    },
+    {
+      "index": 33,
+      "status": "live",
+      "nodes": [
+        "scaling-laws",
+        "chinchilla",
+        "bloomberggpt"
+      ],
+      "edges": [
+        "scaling-laws--chinchilla",
+        "chinchilla--bloomberggpt"
+      ],
+      "ctx": [
+        [
+          0,
+          1,
+          "scaling-laws--gpt-3"
+        ],
+        [
+          1,
+          1,
+          "chinchilla--llama"
+        ]
+      ],
+      "years": [
+        2020,
+        2022,
+        2023
+      ]
+    },
+    {
+      "index": 34,
+      "status": "live",
+      "nodes": [
+        "tensorflow",
+        "google-tpu",
+        "palm"
+      ],
+      "edges": [
+        "tensorflow--google-tpu",
+        "google-tpu--palm"
+      ],
+      "ctx": [
+        [
+          2,
+          1,
+          "palm--palm-e"
+        ],
+        [
+          2,
+          1,
+          "palm--med-palm"
+        ]
+      ],
+      "years": [
+        2015,
+        2016,
+        2022
+      ]
+    },
+    {
+      "index": 35,
+      "status": "live",
+      "nodes": [
+        "tensorflow",
+        "google-tpu",
+        "palm",
+        "palm-e"
+      ],
+      "edges": [
+        "tensorflow--google-tpu",
+        "google-tpu--palm",
+        "palm--palm-e"
+      ],
+      "ctx": [
+        [
+          2,
+          1,
+          "palm--med-palm"
+        ],
+        [
+          3,
+          1,
+          "palm-e--rt-2"
+        ]
+      ],
+      "years": [
+        2015,
+        2016,
+        2022,
+        2023
+      ]
+    },
+    {
+      "index": 36,
+      "status": "live",
+      "nodes": [
+        "tensorflow",
+        "google-tpu",
+        "palm",
+        "med-palm"
+      ],
+      "edges": [
+        "tensorflow--google-tpu",
+        "google-tpu--palm",
+        "palm--med-palm"
+      ],
+      "ctx": [
+        [
+          2,
+          1,
+          "palm--palm-e"
+        ]
+      ],
+      "years": [
+        2015,
+        2016,
+        2022,
+        2022
+      ]
+    },
+    {
+      "index": 37,
+      "status": "live",
+      "nodes": [
+        "transformer",
+        "gpt-2",
+        "gpt-3"
+      ],
+      "edges": [
+        "transformer--gpt-2",
+        "gpt-2--gpt-3"
+      ],
+      "ctx": [
+        [
+          0,
+          1,
+          "transformer--bert"
+        ],
+        [
+          0,
+          1,
+          "transformer--t5"
+        ],
+        [
+          0,
+          1,
+          "transformer--hugging-face-transformers"
+        ],
+        [
+          0,
+          1,
+          "transformer--rt-1"
+        ],
+        [
+          0,
+          1,
+          "transformer--sora"
+        ]
+      ],
+      "years": [
+        2017,
+        2019,
+        2020
+      ]
+    },
+    {
+      "index": 38,
+      "status": "live",
+      "nodes": [
+        "transformer",
+        "gpt-2",
+        "gpt-3",
+        "instructgpt-rlhf"
+      ],
+      "edges": [
+        "transformer--gpt-2",
+        "gpt-2--gpt-3",
+        "gpt-3--instructgpt-rlhf"
+      ],
+      "ctx": [
+        [
+          0,
+          1,
+          "transformer--bert"
+        ],
+        [
+          0,
+          1,
+          "transformer--t5"
+        ],
+        [
+          0,
+          1,
+          "transformer--hugging-face-transformers"
+        ],
+        [
+          0,
+          1,
+          "transformer--rt-1"
+        ],
+        [
+          0,
+          1,
+          "transformer--sora"
+        ]
+      ],
+      "years": [
+        2017,
+        2019,
+        2020,
+        2022
+      ]
+    },
+    {
+      "index": 39,
+      "status": "live",
+      "nodes": [
+        "transformer",
+        "gpt-2",
+        "gpt-3",
+        "openai-codex-model"
+      ],
+      "edges": [
+        "transformer--gpt-2",
+        "gpt-2--gpt-3",
+        "gpt-3--openai-codex-model"
+      ],
+      "ctx": [
+        [
+          0,
+          1,
+          "transformer--bert"
+        ],
+        [
+          0,
+          1,
+          "transformer--t5"
+        ],
+        [
+          0,
+          1,
+          "transformer--hugging-face-transformers"
+        ],
+        [
+          0,
+          1,
+          "transformer--rt-1"
+        ],
+        [
+          0,
+          1,
+          "transformer--sora"
+        ]
+      ],
+      "years": [
+        2017,
+        2019,
+        2020,
+        2021
+      ]
+    },
+    {
+      "index": 40,
+      "status": "live",
+      "nodes": [
+        "transformer",
+        "gpt-2",
+        "gpt-3",
+        "gpt-4"
+      ],
+      "edges": [
+        "transformer--gpt-2",
+        "gpt-2--gpt-3",
+        "gpt-3--gpt-4"
+      ],
+      "ctx": [
+        [
+          0,
+          1,
+          "transformer--bert"
+        ],
+        [
+          0,
+          1,
+          "transformer--t5"
+        ],
+        [
+          0,
+          1,
+          "transformer--hugging-face-transformers"
+        ],
+        [
+          0,
+          1,
+          "transformer--rt-1"
+        ],
+        [
+          0,
+          1,
+          "transformer--sora"
+        ]
+      ],
+      "years": [
+        2017,
+        2019,
+        2020,
+        2023
+      ]
+    },
+    {
+      "index": 41,
+      "status": "live",
+      "nodes": [
+        "transformer",
+        "rt-1",
+        "rt-2"
+      ],
+      "edges": [
+        "transformer--rt-1",
+        "rt-1--rt-2"
+      ],
+      "ctx": [
+        [
+          0,
+          1,
+          "transformer--bert"
+        ],
+        [
+          0,
+          1,
+          "transformer--t5"
+        ],
+        [
+          0,
+          1,
+          "transformer--gpt-2"
+        ],
+        [
+          0,
+          1,
+          "transformer--hugging-face-transformers"
+        ],
+        [
+          0,
+          1,
+          "transformer--sora"
+        ]
+      ],
+      "years": [
+        2017,
+        2022,
+        2023
+      ]
+    },
+    {
+      "index": 42,
+      "status": "live",
+      "nodes": [
+        "transformer",
+        "rt-1",
+        "rt-2",
+        "open-x-embodiment"
+      ],
+      "edges": [
+        "transformer--rt-1",
+        "rt-1--rt-2",
+        "rt-2--open-x-embodiment"
+      ],
+      "ctx": [
+        [
+          0,
+          1,
+          "transformer--bert"
+        ],
+        [
+          0,
+          1,
+          "transformer--t5"
+        ],
+        [
+          0,
+          1,
+          "transformer--gpt-2"
+        ],
+        [
+          0,
+          1,
+          "transformer--hugging-face-transformers"
+        ],
+        [
+          0,
+          1,
+          "transformer--sora"
+        ]
+      ],
+      "years": [
+        2017,
+        2022,
+        2023,
+        2023
+      ]
+    },
+    {
+      "index": 43,
+      "status": "live",
+      "nodes": [
+        "transformer",
+        "sora",
+        "sora-2"
+      ],
+      "edges": [
+        "transformer--sora",
+        "sora--sora-2"
+      ],
+      "ctx": [
+        [
+          0,
+          1,
+          "transformer--bert"
+        ],
+        [
+          0,
+          1,
+          "transformer--t5"
+        ],
+        [
+          0,
+          1,
+          "transformer--gpt-2"
+        ],
+        [
+          0,
+          1,
+          "transformer--hugging-face-transformers"
+        ],
+        [
+          0,
+          1,
+          "transformer--rt-1"
+        ]
+      ],
+      "years": [
+        2017,
+        2024,
+        2025
+      ]
+    }
+  ]
+}

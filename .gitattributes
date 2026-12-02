@@ -1,0 +1,10 @@
+# Every text file is stored and checked out with LF line endings, so the
+# byte-for-byte checks (generated files, frozen fixtures, controls) hold on any
+# machine, whatever its git settings.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+*.pdf binary

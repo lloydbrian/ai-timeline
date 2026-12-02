@@ -1,0 +1,28 @@
+{
+  "name": "ai-timeline",
+  "version": "0.0.0",
+  "private": true,
+  "description": "The AI Timeline: AI milestones and the sourced connections between them, served at ai.lloydbriantech.cloud.",
+  "license": "MIT OR Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "gate": "node scripts/gate.ts",
+    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.node.json",
+    "test": "node --test \"tests/**/*.test.ts\"",
+    "controls": "node scripts/controls/run.ts",
+    "data:check": "node scripts/data/generate.ts",
+    "data:apply": "node scripts/data/generate.ts --apply",
+    "tokens:drift": "node packages/tokens/check-drift.mjs"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.12",
+    "@types/node": "22.20.5",
+    "astro": "7.4.11",
+    "typescript": "6.0.3",
+    "yaml": "2.9.1",
+    "zod": "4.6.7"
+  }
+}

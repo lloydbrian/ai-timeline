@@ -1,0 +1,25 @@
+/* lloydbriantech family tokens: light and dark values (ADR-005).
+   Copied exactly from the approved design reference/design/tokens.css,
+   sha256 87bdfef1fdf3b925b84541e5ece2150c1c08b964fe416c98019b3df6413da6be (lines 3 to 21).
+   Light is the :root default; [data-theme=dark] holds the dark values. The pages set
+   their default theme in the HTML (D13); every page of this site opens dark (D15).
+   The drift check compares these values with the showcase once it publishes them. */
+:root, [data-theme=light] {
+  --lbt-ground:#FCFCFA; --lbt-card:#FFFFFF; --lbt-panel:#F4F4F0;
+  --lbt-ink:#121416; --lbt-ink-2:#3F4651; --lbt-muted:#5B6270; --lbt-hair:#E3E3DD;
+  --lbt-accent:#0B6E78;
+  --lbt-band:#0B3C40; --lbt-band-ink:#F2F7F7; --lbt-band-sub:#B8D9DB; --lbt-band-line:#2B6468; --lbt-thread:#7FD8DE;
+  --lbt-now:#8A5A00;
+  --lbt-live:#0B6E78; --lbt-live-edge:#9CCFD3; --lbt-login:#8A5A00; --lbt-login-edge:#E5CB97;
+  color-scheme: light;
+}
+[data-theme=dark] {
+  --lbt-ground:#0F1114; --lbt-card:#15181C; --lbt-panel:#1A1D22;
+  --lbt-ink:#EDEEEA; --lbt-ink-2:#C9CDD3; --lbt-muted:#A3A9B3; --lbt-hair:#2A2E33;
+  --lbt-accent:#7FD8DE;
+  --lbt-band:#0A2E31; --lbt-band-ink:#F2F7F7; --lbt-band-sub:#B8D9DB; --lbt-band-line:#24575A; --lbt-thread:#7FD8DE;
+  --lbt-now:#F0A94A;
+  --lbt-live:#7FD8DE; --lbt-live-edge:#24575A; --lbt-login:#F0A94A; --lbt-login-edge:#5C3D12;
+  color-scheme: dark;
+}
+:root { --lbt-serif: Newsreader, Georgia, serif; --lbt-sans: Inter, system-ui, sans-serif; --lbt-mono: 'IBM Plex Mono', ui-monospace, monospace; }

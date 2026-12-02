@@ -1,0 +1,13 @@
+{
+  "extends": "astro/tsconfigs/strictest",
+  "compilerOptions": {
+    // Node runs the .ts files directly by stripping types, so only erasable syntax is allowed.
+    "erasableSyntaxOnly": true,
+    // The library code also runs in the browser (Phase 2), so it sees no Node types:
+    // importing a Node built-in under src/ fails this check. Scripts and tests are
+    // checked with Node's types by tsconfig.node.json.
+    "types": []
+  },
+  "include": ["src/**/*.ts"],
+  "exclude": ["dist", "tmp", "node_modules"]
+}

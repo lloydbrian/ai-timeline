@@ -1,0 +1,9 @@
+{
+  // Scripts and tests, with Node's types (@types/node, D22). The library is
+  // checked again here as they import it; tsconfig.json keeps it free of Node.
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "types": ["node"]
+  },
+  "include": ["src/**/*.ts", "scripts/**/*.ts", "tests/**/*.ts"]
+}

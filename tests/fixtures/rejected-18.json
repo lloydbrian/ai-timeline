@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "about": "The 18 connections rejected in the design phase, fixed at import (ADR-003, EV-4). Never edited.",
+  "seedSha256": "e51e223b2409bbe3029f5e38bea0d95e4418409b1b9b7981e0b5132961e37fe4",
+  "connections": [
+    {
+      "id": "let-s-verify-step-by-step--openai-o1",
+      "rejectedOn": "2026-12-01",
+      "url": "https://openai.com/index/learning-to-reason-with-llms/"
+    },
+    {
+      "id": "react--autogpt",
+      "rejectedOn": "2026-12-01",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT"
+    },
+    {
+      "id": "gpt-3--gpt-j",
+      "rejectedOn": "2026-12-01",
+      "url": "https://github.com/kingoflolz/mesh-transformer-jax"
+    },
+    {
+      "id": "gemini-3--gemini-3-5-flash",
+      "rejectedOn": "2026-12-01",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog"
+    },
+    {
+      "id": "openai-o1--deepseek-r1",
+      "rejectedOn": "2026-12-01",
+      "url": "https://github.com/deepseek-ai/DeepSeek-R1"
+    },
+    {
+      "id": "openai-o1--claude-3-7-sonnet",
+      "rejectedOn": "2026-12-01",
+      "url": "https://www.anthropic.com/news/claude-3-7-sonnet"
+    },
+    {
+      "id": "function-calling--mcp",
+      "rejectedOn": "2026-12-01",
+      "url": "https://modelcontextprotocol.io/"
+    },
+    {
+      "id": "openai-agents-sdk--openai-agents-api",
+      "rejectedOn": "2026-12-01",
+      "url": "https://developers.openai.com/changelog/"
+    },
+    {
+      "id": "claude-code--agent-skills",
+      "rejectedOn": "2026-12-01",
+      "url": "https://claude.com/resources/articles/skills"
+    },
+    {
+      "id": "rt-2--gemini-robotics",
+      "rejectedOn": "2026-12-01",
+      "url": "https://deepmind.google/models/gemini-robotics/"
+    },
+    {
+      "id": "o-ran-alliance--ai-ran-alliance",
+      "rejectedOn": "2026-12-01",
+      "url": "https://ai-ran.org/"
+    },
+    {
+      "id": "nvidia-ai-aerial--ai-ran-alliance",
+      "rejectedOn": "2026-12-01",
+      "url": "https://ai-ran.org/"
+    },
+    {
+      "id": "3gpp-release-18-ai-ml--3gpp-release-20-6g-study",
+      "rejectedOn": "2026-12-01",
+      "url": "https://www.3gpp.org/specifications-technologies/releases/release-20"
+    },
+    {
+      "id": "mmlu--helm",
+      "rejectedOn": "2026-12-01",
+      "url": "https://crfm.stanford.edu/helm/"
+    },
+    {
+      "id": "llama-2--ollama",
+      "rejectedOn": "2026-12-01",
+      "url": "https://github.com/ollama/ollama"
+    },
+    {
+      "id": "faiss--milvus",
+      "rejectedOn": "2026-12-01",
+      "url": "https://github.com/milvus-io/milvus"
+    },
+    {
+      "id": "gpt-3--bloom",
+      "rejectedOn": "2026-12-01",
+      "url": "https://bigscience.huggingface.co/blog/bloom"
+    },
+    {
+      "id": "veo-3--genie-3",
+      "rejectedOn": "2026-12-01",
+      "url": "https://deepmind.google/discover/blog/genie-3-a-new-frontier-for-world-models/"
+    }
+  ]
+}

@@ -1,0 +1,285 @@
+# .ascent/contract.yml: this repository's project contract, one section per ASCENT
+# plugin. ASCENT's reviews and checks judge the repository against it. A target left
+# out is reported as unmeasured, never as met. No credentials, account ids, email
+# addresses or other personal data in this file.
+#
+# Approved by the operator on 2026-12-01 (docs/build/PLAN.md, decisions D1 and D3):
+# this file is the only contract; there is no .delivery-loop.yml. The security,
+# quality, docs and decision-constraint sections, and the corrections of 2026-12-02,
+# were approved by the operator on 2026-12-02 (D26).
+#
+# Commands and paths named here that do not exist yet are built in the phase given
+# beside them. Until then a check that needs one reports it as unmeasured.
+
+version: 1
+
+delivery:
+  # The single "am I done?" command (scripts/gate.ts). In Phase 1: the type check
+  # (library and Node projects), every test file, the data rules and generated files,
+  # and the token drift check (UNMEASURED while it is off, never PASS). The site
+  # build and browser tests (Phase 2), the placeholder release check (Phase 2),
+  # cfn-lint (Phase 3) and ShellCheck (with the first shell script) print N/A until
+  # their subjects exist, and then join the gate.
+  gate: npm run gate                                 # Phase 1 onward
+
+  # For iteration: every test file (unit, data, token, script and repository
+  # tests), with no type check and no data generation.
+  fast_gate: npm test
+
+  # Real-browser tests (Playwright: Chromium, Firefox, WebKit).
+  browser_test: npm run test:e2e                     # Phase 2 onward
+
+  # The negative-control harness (ADR-008), which stands in for a mutation tool: for
+  # each control, the named test must pass on an unchanged copy, then be reported
+  # failing once the control's change is made; the files are then restored and
+  # checked byte for byte. An anchor miss, a timeout or a crashed test file is
+  # NOT PROVEN, never a pass (CTRL-1).
+  mutation: npm run controls
+
+  # Post-deploy smoke check. Read-only. Takes the stage as its last argument.
+  smoke: bash scripts/deploy/postflight.sh prod      # Phase 3
+
+  # There is no beta environment (D-08; ADR-002).
+  deploy_beta: none
+
+  # The operator runs these from docs/runbooks/deploy.md; Claude never does.
+  deploy_prod:
+    - bash scripts/deploy/stack.sh --apply site prod             # Phase 3
+    - bash scripts/deploy/stack.sh --apply content-check prod    # Phase 4
+    - bash scripts/deploy/publish.sh --apply prod                # Phase 3
+
+  # Proves the deployed artifact is the new commit: compares the build stamp served
+  # at /-/health with the commit being deployed. Runs in the same step as publish.
+  build_stamp_check: bash scripts/deploy/check-stamp.sh prod    # Phase 3
+
+  # The deploy scripts never prompt: they are dry runs by default and act only with
+  # --apply.
+  prompting_scripts: []
+
+  # Docs that must reflect any behaviour change before the loop is done.
+  handoff_docs:
+    - docs/delivery/HANDOFF.md                       # written at the end of each session
+    - docs/decisions/
+    - docs/runbooks/                                 # Phase 3
+    - docs/data-contract.md
+    - docs/security/THREAT-MODEL.md
+    - README.md
+
+  runbook_dir: docs/runbooks/                        # Phase 3 (Phase 1's runbook is in its hand-off package)
+  release_log: docs/RELEASES.md                      # Phase 3: the first production release
+  acceptance_dir: docs/delivery/acceptance/          # Phase 1 onward
+
+  # Only the operator accepts changes (D1).
+  acceptors:
+    - lloydbrian
+
+architecture:
+  maturity_target: enterprise
+
+  cloud: aws
+  region: us-east-1
+  blueprint: static-site-serverless-aws
+  iac: cloudformation
+  iac_paths:                                         # Phase 3 and Phase 4
+    - infra/site.yaml
+    - infra/oidc.yaml
+
+  quality_targets:
+    availability: "99.9%"            # monthly, at CloudFront
+    p95_latency_ms: 500              # end to end, at CloudFront
+    rpo: 24h                         # the site is rebuilt from git; S3 is versioned
+    rto: 4h                          # rebuild the previous tag and publish (docs/runbooks/deploy.md)
+    monthly_budget_usd: 1            # this repository's own spend: the Bedrock budget (ADR-004). Hosting is the CloudFront Free plan, and its logs count in the family budget through the Project tag (ADR-002)
+    peak_rps: 20                     # sustained, at CloudFront
+
+  adr_dir: docs/decisions/
+  waivers:
+    - id: ADR-002
+      skips: a beta environment (D-08); risk carried by browser tests under the production headers and a tested rollback
+      review_by: 2027-06-01
+    - id: ADR-002
+      skips: the hosted zone in IaC (made by hand, as the family's other sites; checked by the deploy pre-flight)
+      review_by: 2027-06-01
+
+ops:
+  maturity_target: enterprise
+  environments: [prod]               # no beta (ADR-002)
+  iac:
+    tool: cloudformation
+    paths: [infra/]                  # Phase 3 and Phase 4
+  # Nothing secret is stored. The alert address and the privacy contact are typed at
+  # deploy time (read -r) and never committed (ADR-002, D16).
+  config_store: none
+  health_path: /-/health             # Phase 3: a static JSON file carrying the build stamp
+  ready_path: ""                     # a static site has no dependency to wait for
+  started_path: ""
+  slos: []                           # Phase 3: availability and 5xx rate from the CloudFront alarm
+  alerts: []                         # Phase 3: the 5xx alarm and the Bedrock budget alert
+  runbooks: docs/runbooks/           # Phase 3
+  manuals:                           # Phase 3
+    maintenance: docs/operations/MAINTENANCE-AND-OPERATIONS.md
+    troubleshooting: docs/operations/TROUBLESHOOTING.md
+  drills:
+    dir: docs/operations/drills/     # Phase 3: a rollback drill record
+    max_age_days: 90
+    paths: []
+  version_pinning: exact
+  adr_dir: docs/decisions/
+  waivers:
+    - id: ADR-002
+      skips: a beta environment (D-08)
+      review_by: 2027-06-01
+    - id: ADR-002
+      skips: the hosted zone in IaC (made by hand, as the family's other sites; checked by the deploy pre-flight)
+      review_by: 2027-06-01
+
+security:
+  maturity_target: enterprise
+  dependencies:
+    ecosystems: [npm]
+    lockfile_required: yes
+    vuln_threshold: High
+    scan_max_age_days: 7
+    # MIT OR Apache-2.0 repository (ADR-001): strong copyleft and SSPL are denied.
+    # Allowed and recorded: LGPL-3.0-or-later in @img/sharp-libvips-* (an optional,
+    # build-time image library Astro may install; never shipped in the site) and
+    # MPL-2.0 in lightningcss (build-time CSS tooling).
+    licences_denied:
+      - GPL-2.0-only
+      - GPL-2.0-or-later
+      - GPL-3.0-only
+      - GPL-3.0-or-later
+      - AGPL-3.0-only
+      - AGPL-3.0-or-later
+      - SSPL-1.0
+    registries: []
+    images: []
+  # A static site: no endpoint of ours takes input. The content check (Phase 4) runs
+  # in GitHub Actions and calls Bedrock; it is not reachable from outside.
+  endpoints: []
+  live:
+    targets: []                      # Phase 3: the local preview, then production (no beta, ADR-002)
+    allow_prod: no
+    results_dir: docs/security/live/
+    max_age_days: 30
+    max_body_bytes: 1048576
+    scan_threshold: High
+  threat_model:
+    path: docs/security/THREAT-MODEL.md   # Phase 1 surfaces; extended at each phase (D24)
+    review_max_age_days: 180
+  redteam:                           # Phase 4: the content check reads untrusted pages with a model
+    max_age_days: 30
+    max_attack_success: 0
+  adr_dir: docs/decisions/
+  waivers: []
+
+quality:
+  maturity_target: enterprise
+  tests:
+    paths: [tests/]
+    types_required: [unit, integration, e2e]   # e2e from Phase 2 (Playwright)
+    # The phases' acceptance criteria are numbered <section>.<n> in docs/build/PLAN.md
+    # (5.1 to 5.9 for Phase 1); each phase's acceptance record lists them with evidence,
+    # and test names carry the criterion they prove, for example "(5.4)".
+    criteria_paths: [docs/delivery/acceptance/]
+    criteria_id_pattern: '[5-9][.][0-9]+'
+    core_paths: [src/lib/]
+    assertion_helpers: []
+  # Mutation evidence comes from the named negative controls, not a mutation tool
+  # (waiver ADR-008); there is no mutation report to read.
+  mutation:
+    min_score: 60
+    max_age_days: 90
+    reports: []
+  adr_dir: docs/decisions/
+  waivers:
+    - id: ADR-008
+      skips: a mutation-testing tool and its score report (QA-M1 to QA-M4); the named negative controls (npm run controls) stand in
+      review_by: 2027-12-02
+    - id: ADR-008
+      skips: the load test against p95_latency_ms and peak_rps, until Phase 3, when the operator runs it against the deployed site
+      review_by: 2027-06-01
+
+docs:
+  maturity_target: enterprise
+  paths: [README.md, SECURITY.md, docs/]
+  exclude: []
+  personas: []
+  max_clicks: 3
+  stale_marker_days: 90
+  lag_days: 180
+  version_file: ""
+  ignore_env: []
+  ignore: []
+  dir: docs/
+
+ux:
+  maturity_target: enterprise
+  conformance: wcag-2.2-aa
+  aaa_criteria: []
+  jurisdictions: []
+
+  # Steps are built routes, served by `node scripts/serve.mjs` after `npm run build`.
+  core_flows:                                        # Phase 2
+    - name: browse-the-board
+      pages: [src/pages/index.astro, src/pages/year-by-year/index.astro, src/pages/catalog/index.astro]
+      steps: ["/", "/year-by-year/", "/catalog/"]
+      test_data: none
+    - name: trace-a-milestone
+      pages: [src/pages/lineage/index.astro, "src/pages/m/[slug].astro"]
+      steps: ["/", "/lineage/", "/m/gpt-3/"]
+      test_data: none
+    - name: follow-the-thread
+      pages: [src/pages/index.astro, "src/pages/m/[slug].astro"]
+      steps: ["/?chain=38", "/m/instructgpt-rlhf/"]
+      test_data: none
+  pages: ["dist/**/*.html"]
+
+  # The approved design governs the look: tmp/handoff-lloydbriantech-cloud/06-DESIGN-ADDENDUM.md
+  # (not committed); the parity gate measures it (ADR-001, D9).
+  tokens: packages/tokens/tokens.css                 # Phase 1
+  themes: [dark, light]                              # dark is this site's default (D-20, D13, D15)
+  contrast_pairs: packages/tokens/pairs.tsv          # Phase 1
+
+  browsers: [last-2-evergreen]
+  engines: [chromium, firefox, webkit]
+  viewports: [320, 390, 768, 1024, 1440]
+  performance_budget: { lcp_ms: 2500, inp_ms: 200, cls: 0.1, page_kb: 400 }   # fonts included; measured in Phase 2
+  reliability:
+    draft_fields: 6
+    url_state: ["/", "/year-by-year/", "/catalog/", "/lineage/", "/m/"]   # the view and the selected milestone live in the URL
+    offline: none
+
+  manual_tests: []
+  adr_dir: docs/decisions/
+  waivers: []
+
+session:
+  maturity_target: enterprise
+  memory: docs/delivery/working-memory.md
+  state: docs/delivery/session-state.md
+  handoff: docs/delivery/HANDOFF.md
+  state_max_age_days: 7
+  handoff_required: false
+  memory_since: ""
+
+decisions:
+  maturity_target: enterprise
+  dir: docs/decisions/
+  index: docs/decisions/INDEX.md
+  style: ascent
+  acknowledged_changes: []
+  # Approved by the operator with the contract sections (D26, 2026-12-02).
+  constraints:
+    - adr: ADR-001
+      forbid: 'client:(load|idle|visible|media|only)'
+      under: [src/]
+      why: ADR-001 renders the one Svelte board at build time; the strict CSP allows no hydrated islands
+    - adr: ADR-004
+      forbid: 'pull_request_target'
+      under: [.github/workflows/]
+      why: ADR-004 and the public repository rule out workflows that run fork code with write access or secrets
+    - adr: ADR-005
+      forbid: '--lbt-[a-z0-9-]+[[:space:]]*:'
+      under: [src/]
+      why: ADR-005 defines the family tokens only in packages/tokens; pages use them, never redefine them
