@@ -1,0 +1,18 @@
+/* The timeline's own colours (ADR-005): the values of the approved reference page
+   (reference/design/ai.html in the gitignored design package), for what the family
+   tokens do not cover. Lane and era colours come from data/taxonomy.json through
+   generated/lanes.css (docs/decisions/INDEX.md, notes).
+   --app-anc and --app-leg: a milestone's ancestry and legacy; --app-ok: "Verified".
+   --app-story-now: the Story bar's focus outline and progress bar. The bar is drawn in
+   the ink colour, so it takes the other theme's --lbt-now amber (ADR-006, D21 Q4). */
+:root, [data-theme=light] {
+  --app-anc:#2563EB; --app-leg:#0D9488; --app-ok:#047857; --app-story-now:#F0A94A;
+}
+[data-theme=dark] {
+  --app-anc:#7AA7FF; --app-leg:#4FD1C0; --app-ok:#5FD3A6; --app-story-now:#8A5A00;
+}
+/* The Influence tiers of the Lineage view, the same in both themes. */
+:root {
+  --app-tier-foundational:#1E3A8A; --app-tier-pivotal:#2563EB; --app-tier-building-block:#0D9488;
+  --app-tier-frontier:#B45309; --app-tier-not-yet-linked:#94A3B8;
+}

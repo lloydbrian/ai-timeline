@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "families": [
+    "Foundations & Stack",
+    "Models",
+    "Agents",
+    "Applied AI",
+    "Trust & Governance"
+  ],
+  "categories": [
+    {
+      "slug": "research-breakthroughs",
+      "name": "Research Breakthroughs",
+      "family": "Foundations & Stack",
+      "color": "#334155"
+    },
+    {
+      "slug": "compute-infrastructure",
+      "name": "Compute & Infrastructure",
+      "family": "Foundations & Stack",
+      "color": "#475569"
+    },
+    {
+      "slug": "data-rag-vector-stores",
+      "name": "Data, RAG & Vector Stores",
+      "family": "Foundations & Stack",
+      "color": "#64748B"
+    },
+    {
+      "slug": "frontier-llms",
+      "name": "Frontier LLMs",
+      "family": "Models",
+      "color": "#1E3A8A"
+    },
+    {
+      "slug": "reasoning-models",
+      "name": "Reasoning Models",
+      "family": "Models",
+      "color": "#1E40AF"
+    },
+    {
+      "slug": "open-weight-models",
+      "name": "Open-Weight Models",
+      "family": "Models",
+      "color": "#1D4ED8"
+    },
+    {
+      "slug": "generative-media",
+      "name": "Generative Media",
+      "family": "Models",
+      "color": "#2563EB"
+    },
+    {
+      "slug": "agent-frameworks-sdks",
+      "name": "Agent Frameworks & SDKs",
+      "family": "Agents",
+      "color": "#115E59"
+    },
+    {
+      "slug": "agent-protocols-standards",
+      "name": "Agent Protocols & Standards",
+      "family": "Agents",
+      "color": "#0F766E"
+    },
+    {
+      "slug": "ai-dev-coding-tools",
+      "name": "AI Dev & Coding Tools",
+      "family": "Agents",
+      "color": "#0D9488"
+    },
+    {
+      "slug": "robotics-embodied-ai",
+      "name": "Robotics & Embodied AI",
+      "family": "Applied AI",
+      "color": "#312E81"
+    },
+    {
+      "slug": "ai-in-telecom-industry",
+      "name": "AI in Telecom & Industry",
+      "family": "Applied AI",
+      "color": "#3730A3"
+    },
+    {
+      "slug": "apps-enterprise-platforms",
+      "name": "Apps & Enterprise Platforms",
+      "family": "Applied AI",
+      "color": "#4338CA"
+    },
+    {
+      "slug": "eval-safety-observability",
+      "name": "Eval, Safety & Observability",
+      "family": "Trust & Governance",
+      "color": "#7F1D1D"
+    },
+    {
+      "slug": "governance-regulation",
+      "name": "Governance & Regulation",
+      "family": "Trust & Governance",
+      "color": "#991B1B"
+    }
+  ],
+  "eras": [
+    {
+      "slug": "deep-learning-roots",
+      "label": "Deep-learning roots",
+      "from": "<=2016",
+      "to": "<=2016",
+      "color": "#0F172A",
+      "blurb": "CNNs, word vectors and deep RL prove neural nets scale."
+    },
+    {
+      "slug": "transformer-era",
+      "label": "Transformer era",
+      "from": "2017",
+      "to": "2019",
+      "color": "#1E293B",
+      "blurb": "Attention replaces recurrence; pre-training becomes the norm."
+    },
+    {
+      "slug": "scaling-era",
+      "label": "Scaling era",
+      "from": "2020",
+      "to": "2021",
+      "color": "#1E3A8A",
+      "blurb": "Bigger models, predictable gains, few-shot learning."
+    },
+    {
+      "slug": "chatgpt-moment",
+      "label": "ChatGPT moment",
+      "from": "2022",
+      "to": "2023",
+      "color": "#1E40AF",
+      "blurb": "Instruction tuning + chat UX take AI mainstream."
+    },
+    {
+      "slug": "multimodal-reasoning",
+      "label": "Multimodal & reasoning",
+      "from": "2024",
+      "to": "2024",
+      "color": "#115E59",
+      "blurb": "Models see, hear and 'think' before answering."
+    },
+    {
+      "slug": "agentic-era",
+      "label": "Agentic era",
+      "from": "2025",
+      "to": "2026",
+      "color": "#0F766E",
+      "blurb": "Models act: tools, protocols, coding agents, enterprise rollout."
+    }
+  ],
+  "buckets": [
+    "<=2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+  ],
+  "headlines": {
+    "2017": "The Transformer is published; ONNX and FAISS lay plumbing.",
+    "2018": "Pre-train, then fine-tune (BERT); O-RAN brings AI to the RAN.",
+    "2019": "Bigger is better: GPT-2, T5; robots learn dexterity.",
+    "2020": "Scaling laws and GPT-3; RAG and diffusion are born; AlphaFold 2.",
+    "2021": "Copilot puts AI in the IDE; vector databases take off.",
+    "2022": "RLHF + chat UX = ChatGPT. Image models go viral.",
+    "2023": "GPT-4, Claude, Llama 2; agent frameworks and AI governance explode.",
+    "2024": "Multimodal everything; o1 reasons; MCP launches; EU AI Act in force.",
+    "2025": "Agents ship: coding agents, A2A, SDKs, reasoning goes open (R1), AAIF forms.",
+    "2026": "GPT-6, Gemini 4 Argon, Claude Opus 5.5; open models close the gap; A2A joins AAIF; 6G goes AI-native.",
+    "<=2016": "Neural nets win at vision, speech and Go; TensorFlow and PyTorch arrive."
+  },
+  "relationships": [
+    {
+      "id": "benchmark",
+      "label": "benchmark"
+    },
+    {
+      "id": "method",
+      "label": "method"
+    },
+    {
+      "id": "architecture",
+      "label": "architecture"
+    },
+    {
+      "id": "implements",
+      "label": "implements"
+    },
+    {
+      "id": "enabled",
+      "label": "enabled"
+    },
+    {
+      "id": "successor",
+      "label": "successor"
+    },
+    {
+      "id": "base-model",
+      "label": "base model"
+    },
+    {
+      "id": "merged-into",
+      "label": "merged into"
+    },
+    {
+      "id": "standardizes",
+      "label": "standardizes"
+    },
+    {
+      "id": "recognized-by",
+      "label": "recognized by"
+    }
+  ],
+  "types": [
+    "Paper",
+    "Milestone",
+    "Framework",
+    "Hardware",
+    "Library",
+    "Tool",
+    "Infrastructure",
+    "Database",
+    "Platform",
+    "Extension",
+    "Technique",
+    "Model",
+    "App",
+    "SDK",
+    "API",
+    "Standard",
+    "API pattern",
+    "Protocol",
+    "Standards body",
+    "Agent",
+    "Dataset",
+    "Robot",
+    "Registry",
+    "Consortium",
+    "Assistant",
+    "Benchmark",
+    "Leaderboard",
+    "Policy",
+    "Research",
+    "Principles",
+    "Institution",
+    "Regulation",
+    "Treaty",
+    "Code",
+    "Law"
+  ],
+  "defaultChain": [
+    "transformer",
+    "gpt-2",
+    "gpt-3",
+    "instructgpt-rlhf"
+  ]
+}

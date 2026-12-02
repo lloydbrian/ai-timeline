@@ -1,0 +1,51 @@
+/* lloydbriantech family rules: shell, band, lineage thread, caption, cards, footer (ADR-005).
+   Copied exactly from the approved design reference/design/tokens.css,
+   sha256 87bdfef1fdf3b925b84541e5ece2150c1c08b964fe416c98019b3df6413da6be (lines 22 to the end). No inline styles anywhere (ADR-001). */
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--lbt-ground);color:var(--lbt-ink);font-family:var(--lbt-sans);font-size:16px;line-height:1.6}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--lbt-accent);outline-offset:3px}
+.lbt-page{min-height:100vh;display:flex;flex-direction:column;padding:24px clamp(16px,5vw,72px)}
+.lbt-w{max-width:var(--lbt-max,1240px);width:100%;margin:0 auto}
+/* shell */
+.lbt-shell{display:flex;justify-content:space-between;align-items:center;gap:12px 16px;flex-wrap:wrap}
+.lbt-crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-family:var(--lbt-mono);font-size:13px}
+.lbt-crumbs a{display:inline-flex;align-items:center;gap:8px;padding:12px 0;color:var(--lbt-ink-2)}
+.lbt-crumbs a[aria-current=page]{color:var(--lbt-ink)}
+.lbt-crumbs .sep{color:var(--lbt-muted)}
+.lbt-mark{width:18px;height:18px;color:var(--lbt-accent)}
+.lbt-theme{font:500 13px var(--lbt-sans);min-height:44px;padding:0 14px;border-radius:4px;border:1px solid var(--lbt-hair);background:var(--lbt-card);color:var(--lbt-ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.lbt-foot{border-top:1px solid var(--lbt-hair);padding-top:16px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;font-family:var(--lbt-mono);font-size:12px;color:var(--lbt-muted)}
+.lbt-foot a{color:var(--lbt-muted);text-decoration:underline;text-underline-offset:3px}
+/* band + lineage hero */
+.lbt-hero{position:relative;overflow:hidden;background:var(--lbt-band);color:var(--lbt-band-ink);border-radius:6px;padding:clamp(32px,5vw,72px);display:flex;flex-direction:column;justify-content:flex-end;gap:16px}
+.lbt-hero .copy{position:relative;max-width:var(--lbt-copy,54%)}
+.lbt-hero h1{margin:0;font-family:var(--lbt-serif);font-weight:500;line-height:1.02;letter-spacing:-.02em}
+.lbt-hero p{margin:0;color:var(--lbt-band-sub)}
+.lbt-lineage{position:absolute;top:0;right:0;bottom:0;width:var(--lbt-graph,44%);height:100%}
+.lbt-lineage .ctx path{fill:none;stroke:var(--lbt-band-line);stroke-width:1.2}
+.lbt-lineage .ctx circle{fill:var(--lbt-band-line)}
+.lbt-lineage .chain path{fill:none;stroke:var(--lbt-thread);stroke-width:2.2;stroke-linecap:round}
+.lbt-lineage .chain circle{fill:var(--lbt-thread)}
+.lbt-lineage.animate .chain path{stroke-dasharray:1;stroke-dashoffset:1;animation:lbt-draw 1.6s ease-out .2s forwards}
+@keyframes lbt-draw{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.lbt-lineage.animate .chain path{animation:none;stroke-dashoffset:0}}
+.lbt-caption{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;font-family:var(--lbt-mono);font-size:12.5px;color:var(--lbt-band-sub)}
+.lbt-caption a{color:var(--lbt-thread);padding:8px 0}
+.lbt-caption button{font:inherit;color:var(--lbt-band-sub);background:transparent;border:1px solid var(--lbt-band-line);border-radius:4px;padding:0 10px;min-height:32px;cursor:pointer}
+.lbt-caption button[hidden]{display:none}
+@media (max-width:900px){.lbt-lineage{width:100%;opacity:.22}.lbt-hero .copy{max-width:100%}}
+/* cards and rows */
+.lbt-card{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:26px 28px;border:1px solid var(--lbt-hair);border-radius:6px;background:var(--lbt-card)}
+.lbt-card .lab,.lbt-addr{font-family:var(--lbt-mono);font-size:12.5px;color:var(--lbt-accent)}
+.lbt-card .ttl{font-family:var(--lbt-serif);font-size:34px;font-weight:500;line-height:1.1}
+.lbt-arw{display:inline-block;color:var(--lbt-accent);transition:transform .2s}
+a:hover .lbt-arw{transform:translateX(6px)}
+a.lbt-card:hover{border-color:var(--lbt-accent)}
+@media (prefers-reduced-motion:reduce){.lbt-arw{transition:none}a:hover .lbt-arw{transform:none}}
+.lbt-badge{font-family:var(--lbt-mono);font-size:12px;border-radius:3px;padding:2px 8px}
+.lbt-badge.live{color:var(--lbt-live);border:1px solid var(--lbt-live-edge)}
+.lbt-badge.login{color:var(--lbt-login);border:1px solid var(--lbt-login-edge)}
+.lbt-eyebrow{font-family:var(--lbt-mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.lbt-draft{outline:2px dashed var(--lbt-now);outline-offset:2px}
+.lbt-caption .lbt-arw,.lbt-hero .lbt-arw{color:inherit}

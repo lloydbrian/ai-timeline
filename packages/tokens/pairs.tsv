@@ -1,0 +1,62 @@
+# Contrast pairs of the approved design (ADR-005), checked by tests/tokens/tokens.test.ts (TOK-2).
+# Rows marked "operator 2026-12-01" carry the operator's four contrast fixes (Q1 to Q4) to the approved design (ADR-006, D21).
+# Columns (tab-separated): id, theme, text, background, minimum ratio, where it is used.
+# WCAG 2.2 AA: text 4.5:1; large text (24px, or 18.66px bold) and UI parts 3:1.
+# Colours: #RRGGBB, a --token, lane.color, lane.label, tier.color, era.color, mix(a,p,b) = color-mix(in srgb, a p%, b).
+# Text drawn at opacity p over a background b is mix(text,p,b).
+#
+# Family tokens
+ink-ground	both	--lbt-ink	--lbt-ground	4.5	body text
+ink-card	both	--lbt-ink	--lbt-card	4.5	text on cards
+ink-panel	both	--lbt-ink	--lbt-panel	4.5	text on panels
+ink2-ground	both	--lbt-ink-2	--lbt-ground	4.5	breadcrumb links and secondary text
+ink2-card	both	--lbt-ink-2	--lbt-card	4.5	theme button label
+ink2-panel	both	--lbt-ink-2	--lbt-panel	4.5	secondary text on panels
+muted-ground	both	--lbt-muted	--lbt-ground	4.5	footer, figures line, column heads
+muted-card	both	--lbt-muted	--lbt-card	4.5	muted text on cards
+muted-panel	both	--lbt-muted	--lbt-panel	4.5	muted text in the lineage panel
+accent-ground	both	--lbt-accent	--lbt-ground	4.5	links and active controls
+accent-card	both	--lbt-accent	--lbt-card	4.5	card labels and arrows
+accent-panel	both	--lbt-accent	--lbt-panel	4.5	links in the lineage panel
+now-ground	both	--lbt-now	--lbt-ground	4.5	"New lately" label and "Manual check" status
+now-year	both	--lbt-now	mix(--lbt-now,12,--lbt-ground)	4.5	the current year's column head
+live-card	both	--lbt-live	--lbt-card	4.5	"live" badge
+login-card	both	--lbt-login	--lbt-card	4.5	"login" badge
+band-title	both	--lbt-band-ink	--lbt-band	4.5	title on the band
+band-sub	both	--lbt-band-sub	--lbt-band	4.5	subtitle and caption on the band
+band-trace	both	--lbt-thread	--lbt-band	4.5	"Trace it" link on the band
+focus-ground	both	--lbt-accent	--lbt-ground	3	focus outline on the page (UI)
+focus-card	both	--lbt-accent	--lbt-card	3	focus outline on cards (UI)
+thread-line	both	--lbt-thread	--lbt-band	3	the drawn chain (UI)
+#
+# Inverted surfaces: the tooltip and the Story bar draw on the ink colour
+inverted-text	both	--lbt-ground	--lbt-ink	4.5	tooltip and Story bar text
+inverted-meta	both	mix(--lbt-ground,75,--lbt-ink)	--lbt-ink	4.5	tooltip detail line and Story step label (75% opacity)
+story-body	both	mix(--lbt-ground,90,--lbt-ink)	--lbt-ink	4.5	Story text (90% opacity)
+story-focus	both	--app-story-now	--lbt-ink	3	Story bar focus outline and progress bar (UI): the other theme's amber (Q4, operator 2026-12-01)
+#
+# The timeline's own colours
+anc-number	both	--app-anc	--lbt-ground	3	ancestry count (24px bold)
+leg-number	both	--app-leg	--lbt-ground	3	legacy count (24px bold)
+anc-ring	both	--app-anc	--lbt-ground	3	ancestry ring around a card (UI)
+leg-ring	both	--app-leg	--lbt-ground	3	legacy ring around a card (UI)
+ok-status	both	--app-ok	--lbt-ground	4.5	"Verified" status in the catalog
+hot-year	both	--lbt-accent	mix(--lbt-accent,12,--lbt-ground)	4.5	Focus lens year highlight
+selected-row	both	--lbt-ink	mix(--lbt-accent,12,--lbt-ground)	4.5	selected command palette row
+pressed-button	both	--lbt-ground	--lbt-accent	4.5	pressed segment button
+#
+# Lanes, tiers and eras (each row is checked for every lane, tier or era it names)
+lane-label	both	#FFFFFF	lane.label	4.5	lane label name (13.5px); D11 darkens one background
+lane-label-count	both	#FFFFFF	lane.label	4.5	lane label count (12px, full white: Q1, operator 2026-12-01)
+card-light	light	mix(lane.color,72,#000000)	mix(lane.color,10,#FFFFFF)	4.5	card name
+card-dark	dark	#FFFFFF	mix(lane.color,78,#0F1114)	4.5	card name
+card-date-light	light	mix(lane.color,72,#000000)	mix(lane.color,10,#FFFFFF)	4.5	card date (full strength: Q1, operator 2026-12-01)
+card-date-dark	dark	#FFFFFF	mix(lane.color,78,#0F1114)	4.5	card date (full strength: Q1, operator 2026-12-01)
+card-influence-light	light	mix(tier.color,65,#000000)	mix(lane.color,10,#FFFFFF)	4.5	card name in Influence mode (65%: Q3, operator 2026-12-01)
+legend-light	light	mix(lane.color,72,#000000)	mix(lane.color,12,--lbt-ground)	4.5	legend chip
+legend-dark	dark	mix(lane.color,35,#FFFFFF)	mix(lane.color,12,--lbt-ground)	4.5	legend chip
+badge-lane-light	light	mix(lane.color,64,#000000)	mix(lane.color,15,--lbt-panel)	4.5	category badge in the lineage panel (64%: Q2, operator 2026-12-01)
+badge-lane-dark	dark	mix(lane.color,50,#FFFFFF)	mix(lane.color,15,--lbt-panel)	4.5	category badge in the lineage panel
+badge-tier-light	light	mix(tier.color,64,#000000)	mix(tier.color,15,--lbt-panel)	4.5	Influence tier badge in the lineage panel (64%: Q2, operator 2026-12-01)
+badge-tier-dark	dark	mix(tier.color,50,#FFFFFF)	mix(tier.color,15,--lbt-panel)	4.5	Influence tier badge in the lineage panel
+era-band	both	#FFFFFF	era.color	4.5	era band text (12 to 14px)

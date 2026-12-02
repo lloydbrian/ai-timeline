@@ -6,3 +6,12 @@ dist/
 .env.*
 !.env.example
 .DS_Store
+# Browser-automation logs can hold absolute paths (2026-12-01, decision D0).
+.playwright-mcp/
+# One person's session state is never committed (ascent-session, SES-S4).
+docs/delivery/session-state.md
+# Playwright's output (Phase 2) can hold screenshots and traces of local runs.
+test-results/
+playwright-report/
+# One person's Claude Code permissions are never committed.
+.claude/settings.local.json

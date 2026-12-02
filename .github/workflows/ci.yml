@@ -1,0 +1,62 @@
+# CI: the gate (type check, every test, the data rules, the token drift check) and
+# the negative controls, on every pull request and every push to main. The data is
+# also compared with the version before it: connections, published pages and
+# chain numbers are only ever appended to, and the design-phase baselines never
+# change (ADR-003, ADR-007).
+# Public repository: read-only token, actions pinned to commit SHAs, no
+# privileged pull-request trigger, no secrets, and no ${{ }} expression inside a run: script.
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  # A newer push to a pull request cancels its older run. Each push to main has a
+  # group of its own, so none is cancelled while it waits, and each one is compared
+  # with the commit before it.
+  group: ci-${{ github.event_name }}-${{ github.event_name == 'push' && github.sha || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env:
+  # Astro sends anonymous usage data unless this is set (docs/build/PLAN.md section 4).
+  ASTRO_TELEMETRY_DISABLED: "1"
+
+jobs:
+  gate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          # A pull request is tested as its merge into the base; depth 2 brings that base commit.
+          fetch-depth: 2
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run gate
+      - run: npm run controls
+      # These two run even when an earlier step failed, so no change goes uncompared.
+      - name: Data is only appended to (a pull request, against the base it is merged with)
+        if: ${{ !cancelled() && github.event_name == 'pull_request' }}
+        run: |
+          BASE_SHA="$(git rev-parse HEAD^1)"
+          node scripts/data/check-append-only.ts --base-ref "${BASE_SHA}"
+      - name: Data is only appended to (a push to main, against the commit before it)
+        if: ${{ !cancelled() && github.event_name == 'push' }}
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ "${BEFORE}" = "0000000000000000000000000000000000000000" ]; then
+            echo "N/A  append-only: the first push to main has no earlier commit to compare with."
+          else
+            git fetch --no-tags --depth=1 origin "${BEFORE}"
+            node scripts/data/check-append-only.ts --base-ref "${BEFORE}"
+          fi

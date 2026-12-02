@@ -1,0 +1,1630 @@
+{
+  "schemaVersion": 1,
+  "connections": [
+    {
+      "id": "imagenet--alexnet",
+      "source": "imagenet",
+      "target": "alexnet",
+      "relationship": "benchmark",
+      "status": "verified",
+      "evidence": {
+        "url": "https://proceedings.neurips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html",
+        "note": "Trained on the LSVRC-2010 ImageNet training set",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "gans--stylegan",
+      "source": "gans",
+      "target": "stylegan",
+      "relationship": "method",
+      "status": "verified",
+      "evidence": {
+        "url": "https://arxiv.org/abs/1812.04948",
+        "note": "Proposes a generator architecture for generative adversarial networks",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "alphago--alphaproof",
+      "source": "alphago",
+      "target": "alphaproof",
+      "relationship": "method",
+      "status": "verified",
+      "evidence": {
+        "url": "https://deepmind.google/discover/blog/ai-solves-imo-problems-at-silver-medal-level/",
+        "note": "Trained with the AlphaZero reinforcement-learning algorithm (AlphaGo family)",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "transformer--bert",
+      "source": "transformer",
+      "target": "bert",
+      "relationship": "architecture",
+      "status": "verified",
+      "evidence": {
+        "url": "https://arxiv.org/abs/1810.04805",
+        "note": "Bidirectional Encoder Representations from Transformers",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "transformer--t5",
+      "source": "transformer",
+      "target": "t5",
+      "relationship": "architecture",
+      "status": "verified",
+      "evidence": {
+        "url": "https://arxiv.org/abs/1910.10683",
+        "note": "A Unified Text-to-Text Transformer",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "transformer--gpt-2",
+      "source": "transformer",
+      "target": "gpt-2",
+      "relationship": "architecture",
+      "status": "verified",
+      "evidence": {
+        "url": "https://openai.com/index/better-language-models/",
+        "note": "GPT-2 is a large transformer-based language model",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "transformer--hugging-face-transformers",
+      "source": "transformer",
+      "target": "hugging-face-transformers",
+      "relationship": "implements",
+      "status": "verified",
+      "evidence": {
+        "url": "https://huggingface.co/docs/transformers",
+        "note": "Library implementing Transformer model architectures",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "pytorch--hugging-face-transformers",
+      "source": "pytorch",
+      "target": "hugging-face-transformers",
+      "relationship": "enabled",
+      "status": "verified",
+      "evidence": {
+        "url": "https://huggingface.co/docs/transformers",
+        "note": "Built for PyTorch models",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "transformer--rt-1",
+      "source": "transformer",
+      "target": "rt-1",
+      "relationship": "architecture",
+      "status": "verified",
+      "evidence": {
+        "url": "https://robotics-transformer1.github.io/",
+        "note": "RT-1, a Transformer-based model",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "transformer--sora",
+      "source": "transformer",
+      "target": "sora",
+      "relationship": "architecture",
+      "status": "verified",
+      "evidence": {
+        "url": "https://openai.com/index/sora/",
+        "note": "Similar to GPT models, Sora uses a transformer architecture",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "scaling-laws--gpt-3",
+      "source": "scaling-laws",
+      "target": "gpt-3",
+      "relationship": "method",
+      "status": "verified",
+      "evidence": {
+        "url": "https://arxiv.org/pdf/2005.14165",
+        "note": "Cites Kaplan et al. 2020 scaling laws [KMH+20]",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "scaling-laws--chinchilla",
+      "source": "scaling-laws",
+      "target": "chinchilla",
+      "relationship": "method",
+      "status": "verified",
+      "evidence": {
+        "url": "https://arxiv.org/pdf/2203.15556",
+        "note": "Revisits Kaplan et al. (2020) and reaches considerably different results",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "chinchilla--llama",
+      "source": "chinchilla",
+      "target": "llama",
+      "relationship": "method",
+      "status": "verified",
+      "evidence": {
+        "url": "https://arxiv.org/pdf/2302.13971",
+        "note": "Introduction builds on Hoffmann et al. (2022) compute-optimal findings",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "chinchilla--bloomberggpt",
+      "source": "chinchilla",
+      "target": "bloomberggpt",
+      "relationship": "method",
+      "status": "verified",
+      "evidence": {
+        "url": "https://arxiv.org/pdf/2303.17564",
+        "note": "Model size based on Chinchilla scaling laws (Hoffmann et al., 2022)",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "chain-of-thought--star",
+      "source": "chain-of-thought",
+      "target": "star",
+      "relationship": "method",
+      "status": "verified",
+      "evidence": {
+        "url": "https://arxiv.org/abs/2203.14465",
+        "note": "Generating step-by-step chain-of-thought rationales",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "chain-of-thought--let-s-verify-step-by-step",
+      "source": "chain-of-thought",
+      "target": "let-s-verify-step-by-step",
+      "relationship": "method",
+      "status": "verified",
+      "evidence": {
+        "url": "https://arxiv.org/pdf/2305.20050",
+        "note": "Related work cites Wei et al. (2022) chain-of-thought",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "chain-of-thought--openai-o1",
+      "source": "chain-of-thought",
+      "target": "openai-o1",
+      "relationship": "method",
+      "status": "verified",
+      "evidence": {
+        "url": "https://openai.com/index/learning-to-reason-with-llms/",
+        "note": "o1 uses a chain of thought when attempting to solve a problem",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "let-s-verify-step-by-step--openai-o1",
+      "source": "let-s-verify-step-by-step",
+      "target": "openai-o1",
+      "relationship": "method",
+      "status": "rejected",
+      "evidence": {
+        "url": "https://openai.com/index/learning-to-reason-with-llms/",
+        "note": "o1 announcement does not mention process supervision",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "instructgpt-rlhf--chatgpt",
+      "source": "instructgpt-rlhf",
+      "target": "chatgpt",
+      "relationship": "method",
+      "status": "verified",
+      "evidence": {
+        "url": "https://openai.com/index/chatgpt/",
+        "note": "Trained using Reinforcement Learning from Human Feedback (RLHF)",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "instructgpt-rlhf--constitutional-ai",
+      "source": "instructgpt-rlhf",
+      "target": "constitutional-ai",
+      "relationship": "method",
+      "status": "verified",
+      "evidence": {
+        "url": "https://arxiv.org/abs/2212.08073",
+        "note": "Uses RL from AI Feedback (RLAIF), a variant of RLHF",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "constitutional-ai--claude-app",
+      "source": "constitutional-ai",
+      "target": "claude-app",
+      "relationship": "method",
+      "status": "verified",
+      "evidence": {
+        "url": "https://www.anthropic.com/news/claudes-constitution",
+        "note": "Claude, our AI assistant trained with Constitutional AI",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "react--langchain",
+      "source": "react",
+      "target": "langchain",
+      "relationship": "method",
+      "status": "verified",
+      "evidence": {
+        "url": "https://reference.langchain.com/python/langchain-classic/agents/react/agent",
+        "note": "create_react_agent: based on the paper ReAct (arXiv 2210.03629)",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "react--autogpt",
+      "source": "react",
+      "target": "autogpt",
+      "relationship": "method",
+      "status": "rejected",
+      "evidence": {
+        "url": "https://github.com/Significant-Gravitas/AutoGPT",
+        "note": "No reference to ReAct found",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "nvidia-a100--nvidia-h100",
+      "source": "nvidia-a100",
+      "target": "nvidia-h100",
+      "relationship": "successor",
+      "status": "verified",
+      "evidence": {
+        "url": "https://www.nvidia.com/en-us/data-center/h100/",
+        "note": "Benchmarked as the generation after A100 (up to 5x over A100)",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "nvidia-h100--nvidia-blackwell",
+      "source": "nvidia-h100",
+      "target": "nvidia-blackwell",
+      "relationship": "successor",
+      "status": "verified",
+      "evidence": {
+        "url": "https://www.nvidia.com/en-us/data-center/technologies/blackwell-architecture/",
+        "note": "Compared with the previous Hopper (H100) generation",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "nvidia-blackwell--nvidia-rubin",
+      "source": "nvidia-blackwell",
+      "target": "nvidia-rubin",
+      "relationship": "successor",
+      "status": "verified",
+      "evidence": {
+        "url": "https://www.nvidia.com/en-us/data-center/technologies/rubin/",
+        "note": "Compared to the NVIDIA Blackwell architecture",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "google-tpu--palm",
+      "source": "google-tpu",
+      "target": "palm",
+      "relationship": "enabled",
+      "status": "verified",
+      "evidence": {
+        "url": "https://research.google/blog/pathways-language-model-palm-scaling-to-540-billion-parameters-for-breakthrough-performance/",
+        "note": "Trained across multiple TPU v4 Pods",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "faiss--rag-paper",
+      "source": "faiss",
+      "target": "rag-paper",
+      "relationship": "enabled",
+      "status": "verified",
+      "evidence": {
+        "url": "https://arxiv.org/pdf/2005.11401",
+        "note": "We build a single MIPS index using FAISS",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "rag-paper--llamaindex",
+      "source": "rag-paper",
+      "target": "llamaindex",
+      "relationship": "method",
+      "status": "verified",
+      "evidence": {
+        "url": "https://developers.llamaindex.ai/python/framework/understanding/rag/",
+        "note": "LlamaIndex docs: Retrieval-Augmented Generation solves this by adding your data",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "rag-paper--graphrag",
+      "source": "rag-paper",
+      "target": "graphrag",
+      "relationship": "method",
+      "status": "verified",
+      "evidence": {
+        "url": "https://microsoft.github.io/graphrag/",
+        "note": "A structured, hierarchical approach to Retrieval Augmented Generation",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "rag-paper--contextual-retrieval",
+      "source": "rag-paper",
+      "target": "contextual-retrieval",
+      "relationship": "method",
+      "status": "verified",
+      "evidence": {
+        "url": "https://www.anthropic.com/news/contextual-retrieval",
+        "note": "Dramatically improves the retrieval step in RAG",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "gpt-2--gpt-3",
+      "source": "gpt-2",
+      "target": "gpt-3",
+      "relationship": "successor",
+      "status": "verified",
+      "evidence": {
+        "url": "https://arxiv.org/pdf/2005.14165",
+        "note": "We use the same model and architecture as GPT-2",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "gpt-3--instructgpt-rlhf",
+      "source": "gpt-3",
+      "target": "instructgpt-rlhf",
+      "relationship": "base-model",
+      "status": "verified",
+      "evidence": {
+        "url": "https://arxiv.org/abs/2203.02155",
+        "note": "Fine-tune GPT-3 using supervised learning, then RLHF",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "gpt-3--openai-codex-model",
+      "source": "gpt-3",
+      "target": "openai-codex-model",
+      "relationship": "base-model",
+      "status": "verified",
+      "evidence": {
+        "url": "https://openai.com/index/openai-codex/",
+        "note": "OpenAI Codex is a descendant of GPT-3",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "gpt-3--gpt-j",
+      "source": "gpt-3",
+      "target": "gpt-j",
+      "relationship": "architecture",
+      "status": "rejected",
+      "evidence": {
+        "url": "https://github.com/kingoflolz/mesh-transformer-jax",
+        "note": "Page only benchmarks against GPT-3; no stated lineage",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "gpt-3--gpt-4",
+      "source": "gpt-3",
+      "target": "gpt-4",
+      "relationship": "successor",
+      "status": "verified",
+      "evidence": {
+        "url": "https://openai.com/index/gpt-4-research/",
+        "note": "Compared against its predecessor GPT-3.5 (GPT-3 family)",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "gpt-4--gpt-4o",
+      "source": "gpt-4",
+      "target": "gpt-4o",
+      "relationship": "successor",
+      "status": "verified",
+      "evidence": {
+        "url": "https://openai.com/index/hello-gpt-4o/",
+        "note": "Matches GPT-4 Turbo performance on English text and code",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "gpt-4--microsoft-365-copilot",
+      "source": "gpt-4",
+      "target": "microsoft-365-copilot",
+      "relationship": "base-model",
+      "status": "verified",
+      "evidence": {
+        "url": "https://blogs.microsoft.com/blog/2023/03/16/introducing-microsoft-365-copilot-your-copilot-for-work/",
+        "note": "Combines the power of LLMs, including GPT-4",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "gpt-4o--gpt-5",
+      "source": "gpt-4o",
+      "target": "gpt-5",
+      "relationship": "successor",
+      "status": "verified",
+      "evidence": {
+        "url": "https://openai.com/index/introducing-gpt-5/",
+        "note": "Compared with GPT-4o and earlier OpenAI models",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "gpt-5--gpt-6",
+      "source": "gpt-5",
+      "target": "gpt-6",
+      "relationship": "successor",
+      "status": "verified",
+      "evidence": {
+        "url": "https://openai.com/index/gpt-6-for-everyone/",
+        "note": "Compared with the GPT-5.6 models it replaces",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "gpt-6--gpt-6-2-astra",
+      "source": "gpt-6",
+      "target": "gpt-6-2-astra",
+      "relationship": "successor",
+      "status": "verified",
+      "evidence": {
+        "url": "https://developers.openai.com/changelog/",
+        "note": "Part of the GPT-6.2 model family",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "claude-2--claude-3",
+      "source": "claude-2",
+      "target": "claude-3",
+      "relationship": "successor",
+      "status": "verified",
+      "evidence": {
+        "url": "https://www.anthropic.com/news/claude-3-family",
+        "note": "Sonnet is 2x faster than Claude 2 and Claude 2.1",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "claude-3--claude-3-7-sonnet",
+      "source": "claude-3",
+      "target": "claude-3-7-sonnet",
+      "relationship": "successor",
+      "status": "verified",
+      "evidence": {
+        "url": "https://www.anthropic.com/news/claude-3-7-sonnet",
+        "note": "An upgraded version of Claude 3.5 Sonnet (Claude 3 family)",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "claude-3-7-sonnet--claude-4",
+      "source": "claude-3-7-sonnet",
+      "target": "claude-4",
+      "relationship": "successor",
+      "status": "verified",
+      "evidence": {
+        "url": "https://www.anthropic.com/news/claude-4",
+        "note": "Claude Sonnet 4 is a significant upgrade to Claude Sonnet 3.7",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "claude-4--claude-opus-5-5",
+      "source": "claude-4",
+      "target": "claude-opus-5-5",
+      "relationship": "successor",
+      "status": "verified",
+      "evidence": {
+        "url": "https://www.anthropic.com/news/claude-opus-5-5",
+        "note": "Positioned against Opus 5, the successor of the Claude 4 line",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "gemini-1-0--gemini-3",
+      "source": "gemini-1-0",
+      "target": "gemini-3",
+      "relationship": "successor",
+      "status": "verified",
+      "evidence": {
+        "url": "https://blog.google/products/gemini/gemini-3/",
+        "note": "Builds on Gemini 1's native multimodality and long context",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "gemini-3--gemini-3-5-flash",
+      "source": "gemini-3",
+      "target": "gemini-3-5-flash",
+      "relationship": "successor",
+      "status": "rejected",
+      "evidence": {
+        "url": "https://ai.google.dev/gemini-api/docs/changelog",
+        "note": "No source ties 3.5 Flash to Gemini 3 explicitly",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "gemini-1-0--gemma",
+      "source": "gemini-1-0",
+      "target": "gemma",
+      "relationship": "architecture",
+      "status": "verified",
+      "evidence": {
+        "url": "https://deepmind.google/models/gemma/",
+        "note": "Built from the same technology that powers Gemini models",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "gemini-1-0--gemini-app",
+      "source": "gemini-1-0",
+      "target": "gemini-app",
+      "relationship": "base-model",
+      "status": "verified",
+      "evidence": {
+        "url": "https://blog.google/products/gemini/bard-gemini-advanced-app/",
+        "note": "Bard becomes Gemini, powered by the Gemini model family",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "gemini-3--google-antigravity",
+      "source": "gemini-3",
+      "target": "google-antigravity",
+      "relationship": "base-model",
+      "status": "verified",
+      "evidence": {
+        "url": "https://blog.google/products/gemini/gemini-3/",
+        "note": "Antigravity released alongside Gemini 3",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "palm--palm-e",
+      "source": "palm",
+      "target": "palm-e",
+      "relationship": "base-model",
+      "status": "verified",
+      "evidence": {
+        "url": "https://palm-e.github.io/",
+        "note": "Uses PaLM as the pre-trained language model",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "palm--med-palm",
+      "source": "palm",
+      "target": "med-palm",
+      "relationship": "base-model",
+      "status": "verified",
+      "evidence": {
+        "url": "https://arxiv.org/pdf/2212.13138",
+        "note": "An instruction prompt-tuned version of Flan-PaLM (built on PaLM)",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "openai-o1--openai-o3",
+      "source": "openai-o1",
+      "target": "openai-o3",
+      "relationship": "successor",
+      "status": "verified",
+      "evidence": {
+        "url": "https://openai.com/index/introducing-o3-and-o4-mini/",
+        "note": "More efficient than their predecessors, OpenAI o1 and o3-mini",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "openai-o1--deepseek-r1",
+      "source": "openai-o1",
+      "target": "deepseek-r1",
+      "relationship": "method",
+      "status": "rejected",
+      "evidence": {
+        "url": "https://github.com/deepseek-ai/DeepSeek-R1",
+        "note": "Only compared with o1; no stated lineage",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "openai-o1--claude-3-7-sonnet",
+      "source": "openai-o1",
+      "target": "claude-3-7-sonnet",
+      "relationship": "method",
+      "status": "rejected",
+      "evidence": {
+        "url": "https://www.anthropic.com/news/claude-3-7-sonnet",
+        "note": "Only compared against o1; no stated lineage",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "openai-o3--openai-codex-agent",
+      "source": "openai-o3",
+      "target": "openai-codex-agent",
+      "relationship": "base-model",
+      "status": "verified",
+      "evidence": {
+        "url": "https://openai.com/index/introducing-codex/",
+        "note": "codex-1, a version of OpenAI o3 optimized for software engineering",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "deepseek-v3--deepseek-r1",
+      "source": "deepseek-v3",
+      "target": "deepseek-r1",
+      "relationship": "base-model",
+      "status": "verified",
+      "evidence": {
+        "url": "https://github.com/deepseek-ai/DeepSeek-R1",
+        "note": "Trained based on DeepSeek-V3-Base",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "llama--llama-2",
+      "source": "llama",
+      "target": "llama-2",
+      "relationship": "successor",
+      "status": "verified",
+      "evidence": {
+        "url": "https://arxiv.org/pdf/2307.09288",
+        "note": "Llama 2 is an updated version of Llama 1",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "llama-2--llama-3",
+      "source": "llama-2",
+      "target": "llama-3",
+      "relationship": "successor",
+      "status": "verified",
+      "evidence": {
+        "url": "https://ai.meta.com/blog/meta-llama-3/",
+        "note": "Compared to Llama 2, we made several key improvements",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "llama-3--llama-4",
+      "source": "llama-3",
+      "target": "llama-4",
+      "relationship": "successor",
+      "status": "verified",
+      "evidence": {
+        "url": "https://ai.meta.com/blog/llama-4-multimodal-intelligence/",
+        "note": "Compared directly with Llama 3",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "mistral-7b--mixtral-8x7b",
+      "source": "mistral-7b",
+      "target": "mixtral-8x7b",
+      "relationship": "successor",
+      "status": "verified",
+      "evidence": {
+        "url": "https://mistral.ai/news/mixtral-of-experts",
+        "note": "Mistral 7B and Mixtral 8x7B belong to one model family",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "deepseek-v3--deepseek-v4",
+      "source": "deepseek-v3",
+      "target": "deepseek-v4",
+      "relationship": "successor",
+      "status": "verified",
+      "evidence": {
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro",
+        "note": "Compared with DeepSeek-V3.2, the V3 line it succeeds",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "qwen3--qwen-3-6",
+      "source": "qwen3",
+      "target": "qwen-3-6",
+      "relationship": "successor",
+      "status": "verified",
+      "evidence": {
+        "url": "https://huggingface.co/Qwen/Qwen3.6-27B",
+        "note": "Model card contrasts Qwen3.6 behaviour with Qwen3",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "diffusion-models-ddpm--dall-e-2",
+      "source": "diffusion-models-ddpm",
+      "target": "dall-e-2",
+      "relationship": "method",
+      "status": "verified",
+      "evidence": {
+        "url": "https://arxiv.org/abs/2204.06125",
+        "note": "We use diffusion models for the decoder",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "diffusion-models-ddpm--stable-diffusion",
+      "source": "diffusion-models-ddpm",
+      "target": "stable-diffusion",
+      "relationship": "method",
+      "status": "verified",
+      "evidence": {
+        "url": "https://huggingface.co/CompVis/stable-diffusion-v1-4",
+        "note": "Stable Diffusion is a latent text-to-image diffusion model",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "diffusion-models-ddpm--sora",
+      "source": "diffusion-models-ddpm",
+      "target": "sora",
+      "relationship": "method",
+      "status": "verified",
+      "evidence": {
+        "url": "https://openai.com/index/sora/",
+        "note": "Sora is a diffusion model",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "clip--dall-e-2",
+      "source": "clip",
+      "target": "dall-e-2",
+      "relationship": "architecture",
+      "status": "verified",
+      "evidence": {
+        "url": "https://openai.com/index/dall-e-2/",
+        "note": "Research: hierarchical text-conditional image generation with CLIP latents",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "clip--stable-diffusion",
+      "source": "clip",
+      "target": "stable-diffusion",
+      "relationship": "architecture",
+      "status": "verified",
+      "evidence": {
+        "url": "https://huggingface.co/CompVis/stable-diffusion-v1-4",
+        "note": "Uses a fixed, pretrained CLIP ViT-L/14 text encoder",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "sora--sora-2",
+      "source": "sora",
+      "target": "sora-2",
+      "relationship": "successor",
+      "status": "verified",
+      "evidence": {
+        "url": "https://openai.com/index/sora-2/",
+        "note": "The original Sora model from February 2024 ... Sora 2 succeeds it",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "langchain--langgraph",
+      "source": "langchain",
+      "target": "langgraph",
+      "relationship": "successor",
+      "status": "verified",
+      "evidence": {
+        "url": "https://www.langchain.com/langgraph",
+        "note": "LangGraph is built by LangChain as its agent-orchestration framework",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "langchain--langsmith",
+      "source": "langchain",
+      "target": "langsmith",
+      "relationship": "enabled",
+      "status": "verified",
+      "evidence": {
+        "url": "https://www.langchain.com/langsmith",
+        "note": "Part of the same LangChain suite alongside LangChain and LangGraph",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "autogen--microsoft-agent-framework",
+      "source": "autogen",
+      "target": "microsoft-agent-framework",
+      "relationship": "merged-into",
+      "status": "verified",
+      "evidence": {
+        "url": "https://learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview",
+        "note": "The next generation of both Semantic Kernel and AutoGen",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "semantic-kernel--microsoft-agent-framework",
+      "source": "semantic-kernel",
+      "target": "microsoft-agent-framework",
+      "relationship": "merged-into",
+      "status": "verified",
+      "evidence": {
+        "url": "https://learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview",
+        "note": "The direct successor of Semantic Kernel and AutoGen",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "function-calling--mcp",
+      "source": "function-calling",
+      "target": "mcp",
+      "relationship": "standardizes",
+      "status": "rejected",
+      "evidence": {
+        "url": "https://modelcontextprotocol.io/",
+        "note": "MCP page does not reference function calling",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "function-calling--openai-agents-sdk",
+      "source": "function-calling",
+      "target": "openai-agents-sdk",
+      "relationship": "method",
+      "status": "verified",
+      "evidence": {
+        "url": "https://openai.github.io/openai-agents-python/",
+        "note": "Agents use function tools (OpenAI function calling)",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "openai-agents-sdk--openai-agents-api",
+      "source": "openai-agents-sdk",
+      "target": "openai-agents-api",
+      "relationship": "successor",
+      "status": "rejected",
+      "evidence": {
+        "url": "https://developers.openai.com/changelog/",
+        "note": "Changelog describes them separately; no stated lineage",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "mcp--claude-agent-sdk",
+      "source": "mcp",
+      "target": "claude-agent-sdk",
+      "relationship": "implements",
+      "status": "verified",
+      "evidence": {
+        "url": "https://code.claude.com/docs/en/agent-sdk/overview",
+        "note": "Connect external tools and data sources via the Model Context Protocol",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "mcp--agentic-ai-foundation",
+      "source": "mcp",
+      "target": "agentic-ai-foundation",
+      "relationship": "standardizes",
+      "status": "verified",
+      "evidence": {
+        "url": "https://linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation",
+        "note": "AAIF anchored by contributions including Model Context Protocol (MCP)",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "agents-md--agentic-ai-foundation",
+      "source": "agents-md",
+      "target": "agentic-ai-foundation",
+      "relationship": "standardizes",
+      "status": "verified",
+      "evidence": {
+        "url": "https://linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation",
+        "note": "AAIF anchored by contributions including AGENTS.md",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "acp-agent-communication--a2a",
+      "source": "acp-agent-communication",
+      "target": "a2a",
+      "relationship": "merged-into",
+      "status": "verified",
+      "evidence": {
+        "url": "https://research.ibm.com/projects/agent-communication-protocol",
+        "note": "ACP is now part of A2A under the Linux Foundation",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "a2a--ap2-agent-payments",
+      "source": "a2a",
+      "target": "ap2-agent-payments",
+      "relationship": "method",
+      "status": "verified",
+      "evidence": {
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-agents-to-payments-ap2-protocol",
+        "note": "Can be used as an extension of the Agent2Agent (A2A) protocol",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "a2a--a2a-joins-aaif",
+      "source": "a2a",
+      "target": "a2a-joins-aaif",
+      "relationship": "standardizes",
+      "status": "verified",
+      "evidence": {
+        "url": "https://aaif.io/blog/where-a2a-fits-in-the-open-agent-ecosystem",
+        "note": "With A2A now part of the Agentic AI Foundation",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "agentic-ai-foundation--a2a-joins-aaif",
+      "source": "agentic-ai-foundation",
+      "target": "a2a-joins-aaif",
+      "relationship": "standardizes",
+      "status": "verified",
+      "evidence": {
+        "url": "https://aaif.io/blog/where-a2a-fits-in-the-open-agent-ecosystem",
+        "note": "With A2A now part of the Agentic AI Foundation",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "openai-codex-model--github-copilot",
+      "source": "openai-codex-model",
+      "target": "github-copilot",
+      "relationship": "base-model",
+      "status": "verified",
+      "evidence": {
+        "url": "https://openai.com/index/openai-codex/",
+        "note": "Codex is the model that powers GitHub Copilot",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "claude-3-7-sonnet--claude-code",
+      "source": "claude-3-7-sonnet",
+      "target": "claude-code",
+      "relationship": "base-model",
+      "status": "verified",
+      "evidence": {
+        "url": "https://www.anthropic.com/news/claude-3-7-sonnet",
+        "note": "Claude Code introduced alongside Claude 3.7 Sonnet",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "claude-code--claude-agent-sdk",
+      "source": "claude-code",
+      "target": "claude-agent-sdk",
+      "relationship": "enabled",
+      "status": "verified",
+      "evidence": {
+        "url": "https://code.claude.com/docs/en/agent-sdk/overview",
+        "note": "Build production AI agents with Claude Code as a library",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "claude-code--agent-skills",
+      "source": "claude-code",
+      "target": "agent-skills",
+      "relationship": "enabled",
+      "status": "rejected",
+      "evidence": {
+        "url": "https://claude.com/resources/articles/skills",
+        "note": "Skills work in Claude Code but the page does not say they came from it",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "swe-bench--devin",
+      "source": "swe-bench",
+      "target": "devin",
+      "relationship": "benchmark",
+      "status": "verified",
+      "evidence": {
+        "url": "https://cognition.com/blog/swe-bench-technical-report",
+        "note": "Devin successfully resolves 13.86% of SWE-bench issues",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "rt-1--rt-2",
+      "source": "rt-1",
+      "target": "rt-2",
+      "relationship": "successor",
+      "status": "verified",
+      "evidence": {
+        "url": "https://deepmind.google/discover/blog/rt-2-new-model-translates-vision-and-language-into-action/",
+        "note": "This work builds upon Robotic Transformer 1",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "palm-e--rt-2",
+      "source": "palm-e",
+      "target": "rt-2",
+      "relationship": "base-model",
+      "status": "verified",
+      "evidence": {
+        "url": "https://deepmind.google/discover/blog/rt-2-new-model-translates-vision-and-language-into-action/",
+        "note": "Adapts PaLI-X and PaLM-E as RT-2 backbones",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "rt-2--open-x-embodiment",
+      "source": "rt-2",
+      "target": "open-x-embodiment",
+      "relationship": "method",
+      "status": "verified",
+      "evidence": {
+        "url": "https://robotics-transformer-x.github.io/",
+        "note": "RT-2-X: the RT-2 model trained on the cross-embodiment data mixture",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "open-x-embodiment--pi-zero-0",
+      "source": "open-x-embodiment",
+      "target": "pi-zero-0",
+      "relationship": "enabled",
+      "status": "verified",
+      "evidence": {
+        "url": "https://www.pi.website/blog/pi0",
+        "note": "Training mixture includes the Open X Embodiment Dataset",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "rt-2--gemini-robotics",
+      "source": "rt-2",
+      "target": "gemini-robotics",
+      "relationship": "method",
+      "status": "rejected",
+      "evidence": {
+        "url": "https://deepmind.google/models/gemini-robotics/",
+        "note": "No stated lineage from RT-2 on the Gemini Robotics page",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "gemini-robotics--gemini-robotics-er-2",
+      "source": "gemini-robotics",
+      "target": "gemini-robotics-er-2",
+      "relationship": "successor",
+      "status": "verified",
+      "evidence": {
+        "url": "https://deepmind.google/models/gemini-robotics/",
+        "note": "ER 2 listed as the embodied-reasoning model of the Gemini Robotics family",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "o-ran-alliance--ai-ran-alliance",
+      "source": "o-ran-alliance",
+      "target": "ai-ran-alliance",
+      "relationship": "enabled",
+      "status": "rejected",
+      "evidence": {
+        "url": "https://ai-ran.org/",
+        "note": "AI-RAN Alliance site does not reference the O-RAN Alliance",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "nvidia-ai-aerial--ai-ran-alliance",
+      "source": "nvidia-ai-aerial",
+      "target": "ai-ran-alliance",
+      "relationship": "enabled",
+      "status": "rejected",
+      "evidence": {
+        "url": "https://ai-ran.org/",
+        "note": "NVIDIA is a founding member, but no source ties the AI Aerial product to the alliance",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "ai-ran-alliance--ai-ran-alliance-joins-3gpp",
+      "source": "ai-ran-alliance",
+      "target": "ai-ran-alliance-joins-3gpp",
+      "relationship": "standardizes",
+      "status": "verified",
+      "evidence": {
+        "url": "https://www.3gpp.org/news-events/partner-news/ai-ran-mrp",
+        "note": "AI-RAN Alliance joins 3GPP as a Market Representation Partner",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "3gpp-release-18-ai-ml--3gpp-release-20-6g-study",
+      "source": "3gpp-release-18-ai-ml",
+      "target": "3gpp-release-20-6g-study",
+      "relationship": "successor",
+      "status": "rejected",
+      "evidence": {
+        "url": "https://www.3gpp.org/specifications-technologies/releases/release-20",
+        "note": "Release 20 page does not name Release 18 as predecessor",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "mmlu--helm",
+      "source": "mmlu",
+      "target": "helm",
+      "relationship": "benchmark",
+      "status": "rejected",
+      "evidence": {
+        "url": "https://crfm.stanford.edu/helm/",
+        "note": "HELM page does not mention MMLU",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "eu-ai-act--eu-gpai-code-of-practice",
+      "source": "eu-ai-act",
+      "target": "eu-gpai-code-of-practice",
+      "relationship": "implements",
+      "status": "verified",
+      "evidence": {
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+        "note": "Helps industry comply with the AI Act obligations for GPAI models",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "bletchley-declaration--uk-ai-security-institute",
+      "source": "bletchley-declaration",
+      "target": "uk-ai-security-institute",
+      "relationship": "enabled",
+      "status": "verified",
+      "evidence": {
+        "url": "https://www.gov.uk/government/publications/ai-safety-institute-overview/introducing-the-ai-safety-institute",
+        "note": "Introduced as the next step after the UK-hosted AI Safety Summit",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "chatgpt--chatgpt-agent",
+      "source": "chatgpt",
+      "target": "chatgpt-agent",
+      "relationship": "successor",
+      "status": "verified",
+      "evidence": {
+        "url": "https://openai.com/index/introducing-chatgpt-agent/",
+        "note": "ChatGPT can now do work for you using its own computer",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "word2vec--bert",
+      "source": "word2vec",
+      "target": "bert",
+      "relationship": "method",
+      "status": "verified",
+      "evidence": {
+        "url": "https://arxiv.org/pdf/1810.04805",
+        "note": "Related work: pre-trained word embeddings (word2vec, Mikolov et al.)",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "glue--bert",
+      "source": "glue",
+      "target": "bert",
+      "relationship": "benchmark",
+      "status": "verified",
+      "evidence": {
+        "url": "https://arxiv.org/abs/1810.04805",
+        "note": "Reports pushing the GLUE score to 80.5%",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "alphafold-2--nobel-prizes-for-ai",
+      "source": "alphafold-2",
+      "target": "nobel-prizes-for-ai",
+      "relationship": "recognized-by",
+      "status": "verified",
+      "evidence": {
+        "url": "https://deepmind.google/discover/blog/demis-hassabis-john-jumper-awarded-nobel-prize-in-chemistry/",
+        "note": "Nobel Prize in Chemistry awarded for their work developing AlphaFold",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "transformer--whisper",
+      "source": "transformer",
+      "target": "whisper",
+      "relationship": "architecture",
+      "status": "verified",
+      "evidence": {
+        "url": "https://openai.com/index/whisper/",
+        "note": "Implemented as an encoder-decoder Transformer",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "mmlu--humanity-s-last-exam",
+      "source": "mmlu",
+      "target": "humanity-s-last-exam",
+      "relationship": "benchmark",
+      "status": "verified",
+      "evidence": {
+        "url": "https://lastexam.ai/",
+        "note": "Motivated by LLMs exceeding 90% on popular benchmarks like MMLU",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "claude-3--scaling-monosemanticity",
+      "source": "claude-3",
+      "target": "scaling-monosemanticity",
+      "relationship": "enabled",
+      "status": "verified",
+      "evidence": {
+        "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/",
+        "note": "Extracting high-quality features from Claude 3 Sonnet",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "oecd-ai-principles--nist-ai-rmf",
+      "source": "oecd-ai-principles",
+      "target": "nist-ai-rmf",
+      "relationship": "method",
+      "status": "verified",
+      "evidence": {
+        "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+        "note": "AI system definition adapted from OECD Recommendation on AI:2019",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "nist-ai-rmf--america-s-ai-action-plan",
+      "source": "nist-ai-rmf",
+      "target": "america-s-ai-action-plan",
+      "relationship": "enabled",
+      "status": "verified",
+      "evidence": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2025/07/Americas-AI-Action-Plan.pdf",
+        "note": "Directs NIST to revise the AI Risk Management Framework",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "tensorflow--google-tpu",
+      "source": "tensorflow",
+      "target": "google-tpu",
+      "relationship": "enabled",
+      "status": "verified",
+      "evidence": {
+        "url": "https://cloud.google.com/tpu",
+        "note": "Cloud TPUs support primarily TensorFlow, PyTorch and JAX",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "llama-2--ollama",
+      "source": "llama-2",
+      "target": "ollama",
+      "relationship": "enabled",
+      "status": "rejected",
+      "evidence": {
+        "url": "https://github.com/ollama/ollama",
+        "note": "README does not name Llama models",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "faiss--milvus",
+      "source": "faiss",
+      "target": "milvus",
+      "relationship": "enabled",
+      "status": "rejected",
+      "evidence": {
+        "url": "https://github.com/milvus-io/milvus",
+        "note": "README does not reference FAISS-based indexes",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "gpt-3--bloom",
+      "source": "gpt-3",
+      "target": "bloom",
+      "relationship": "method",
+      "status": "rejected",
+      "evidence": {
+        "url": "https://bigscience.huggingface.co/blog/bloom",
+        "note": "BLOOM announcement does not mention GPT-3",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "openai-o3--gpt-oss",
+      "source": "openai-o3",
+      "target": "gpt-oss",
+      "relationship": "method",
+      "status": "verified",
+      "evidence": {
+        "url": "https://openai.com/index/introducing-gpt-oss/",
+        "note": "Trained with techniques informed by o3 and other frontier systems",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "qwq-32b--qwen3",
+      "source": "qwq-32b",
+      "target": "qwen3",
+      "relationship": "successor",
+      "status": "verified",
+      "evidence": {
+        "url": "https://qwenlm.github.io/blog/qwen3/",
+        "note": "Qwen3 positioned against its predecessor QwQ-32B",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "alphaproof--gemini-deep-think-imo-gold",
+      "source": "alphaproof",
+      "target": "gemini-deep-think-imo-gold",
+      "relationship": "successor",
+      "status": "verified",
+      "evidence": {
+        "url": "https://deepmind.google/discover/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/",
+        "note": "Follows last year's AlphaProof + AlphaGeometry 2 silver medal",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "veo-3--genie-3",
+      "source": "veo-3",
+      "target": "genie-3",
+      "relationship": "method",
+      "status": "rejected",
+      "evidence": {
+        "url": "https://deepmind.google/discover/blog/genie-3-a-new-frontier-for-world-models/",
+        "note": "Veo described as separate progress, not Genie 3's foundation",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "mcp--gemini-cli",
+      "source": "mcp",
+      "target": "gemini-cli",
+      "relationship": "implements",
+      "status": "verified",
+      "evidence": {
+        "url": "https://github.com/google-gemini/gemini-cli",
+        "note": "Use MCP servers to connect new capabilities",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "mcp--kiro",
+      "source": "mcp",
+      "target": "kiro",
+      "relationship": "implements",
+      "status": "verified",
+      "evidence": {
+        "url": "https://kiro.dev/",
+        "note": "Built on open standards: AGENTS.md, Skills, MCP",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "mcp--google-adk",
+      "source": "mcp",
+      "target": "google-adk",
+      "relationship": "implements",
+      "status": "verified",
+      "evidence": {
+        "url": "https://adk.dev/",
+        "note": "Docs: MCP tools and Agent as MCP server",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "a2a--google-adk",
+      "source": "a2a",
+      "target": "google-adk",
+      "relationship": "implements",
+      "status": "verified",
+      "evidence": {
+        "url": "https://adk.dev/",
+        "note": "Docs: A2A Protocol section and A2A extension",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "mcp--strands-agents",
+      "source": "mcp",
+      "target": "strands-agents",
+      "relationship": "implements",
+      "status": "verified",
+      "evidence": {
+        "url": "https://strandsagents.com/",
+        "note": "Docs: Connect MCP servers",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "mcp--pydantic-ai",
+      "source": "mcp",
+      "target": "pydantic-ai",
+      "relationship": "implements",
+      "status": "verified",
+      "evidence": {
+        "url": "https://pydantic.dev/docs/ai/overview/",
+        "note": "Core ships fundamentals like MCP and web search",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    },
+    {
+      "id": "mcp--claude-code",
+      "source": "mcp",
+      "target": "claude-code",
+      "relationship": "implements",
+      "status": "verified",
+      "evidence": {
+        "url": "https://code.claude.com/docs/en/mcp",
+        "note": "Connects to external tools and data sources through MCP",
+        "checked": "2026-12-01",
+        "method": "design-phase"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1423 @@
+{
+  "schemaVersion": 1,
+  "about": "The lineage-data block of the approved reference pages (design package, 2026-12-01): the chain builder's fixed input for the golden test.",
+  "pageSha256": "d4037b30188ea3d8a8592b9c9ed6e325b555dda4666dce21b4ea1957fa3b970d",
+  "dataSha256": "1c3c54b1192756c2eac019562650b3da386b3475b786df7bea4a34d28d0183d7",
+  "nodes": [
+    {
+      "name": "AlexNet",
+      "year": 2012
+    },
+    {
+      "name": "Word2Vec",
+      "year": 2013
+    },
+    {
+      "name": "GANs",
+      "year": 2014
+    },
+    {
+      "name": "AlphaGo",
+      "year": 2016
+    },
+    {
+      "name": "Transformer",
+      "year": 2017
+    },
+    {
+      "name": "BERT",
+      "year": 2018
+    },
+    {
+      "name": "T5",
+      "year": 2019
+    },
+    {
+      "name": "Scaling Laws",
+      "year": 2020
+    },
+    {
+      "name": "Diffusion Models (DDPM)",
+      "year": 2020
+    },
+    {
+      "name": "AlphaFold 2",
+      "year": 2020
+    },
+    {
+      "name": "Chinchilla",
+      "year": 2022
+    },
+    {
+      "name": "Chain-of-Thought",
+      "year": 2022
+    },
+    {
+      "name": "InstructGPT / RLHF",
+      "year": 2022
+    },
+    {
+      "name": "ReAct",
+      "year": 2022
+    },
+    {
+      "name": "Nobel Prizes for AI",
+      "year": 2024
+    },
+    {
+      "name": "TensorFlow",
+      "year": 2015
+    },
+    {
+      "name": "PyTorch",
+      "year": 2016
+    },
+    {
+      "name": "Google TPU",
+      "year": 2016
+    },
+    {
+      "name": "Hugging Face Transformers",
+      "year": 2018
+    },
+    {
+      "name": "NVIDIA A100",
+      "year": 2020
+    },
+    {
+      "name": "NVIDIA H100",
+      "year": 2022
+    },
+    {
+      "name": "vLLM",
+      "year": 2023
+    },
+    {
+      "name": "Ollama",
+      "year": 2023
+    },
+    {
+      "name": "NVIDIA Blackwell",
+      "year": 2024
+    },
+    {
+      "name": "AWS Trainium2",
+      "year": 2024
+    },
+    {
+      "name": "Stargate",
+      "year": 2025
+    },
+    {
+      "name": "NVIDIA Rubin",
+      "year": 2026
+    },
+    {
+      "name": "FAISS",
+      "year": 2017
+    },
+    {
+      "name": "Milvus",
+      "year": 2019
+    },
+    {
+      "name": "Weaviate",
+      "year": 2019
+    },
+    {
+      "name": "RAG (paper)",
+      "year": 2020
+    },
+    {
+      "name": "Pinecone",
+      "year": 2021
+    },
+    {
+      "name": "pgvector",
+      "year": 2021
+    },
+    {
+      "name": "Qdrant",
+      "year": 2021
+    },
+    {
+      "name": "LlamaIndex",
+      "year": 2022
+    },
+    {
+      "name": "Chroma",
+      "year": 2023
+    },
+    {
+      "name": "GraphRAG",
+      "year": 2024
+    },
+    {
+      "name": "Contextual Retrieval",
+      "year": 2024
+    },
+    {
+      "name": "Amazon S3 Vectors",
+      "year": 2025
+    },
+    {
+      "name": "GPT-2",
+      "year": 2019
+    },
+    {
+      "name": "GPT-3",
+      "year": 2020
+    },
+    {
+      "name": "PaLM",
+      "year": 2022
+    },
+    {
+      "name": "GPT-4",
+      "year": 2023
+    },
+    {
+      "name": "Claude 2",
+      "year": 2023
+    },
+    {
+      "name": "Gemini 1.0",
+      "year": 2023
+    },
+    {
+      "name": "Claude 3",
+      "year": 2024
+    },
+    {
+      "name": "GPT-4o",
+      "year": 2024
+    },
+    {
+      "name": "Claude 4",
+      "year": 2025
+    },
+    {
+      "name": "Grok 4",
+      "year": 2025
+    },
+    {
+      "name": "GPT-5",
+      "year": 2025
+    },
+    {
+      "name": "Gemini 3",
+      "year": 2025
+    },
+    {
+      "name": "Gemini 3.5 Flash",
+      "year": 2026
+    },
+    {
+      "name": "Gemini 4 Argon",
+      "year": 2026
+    },
+    {
+      "name": "Claude Mythos Preview",
+      "year": 2026
+    },
+    {
+      "name": "Claude Opus 5.5",
+      "year": 2026
+    },
+    {
+      "name": "GPT-6",
+      "year": 2026
+    },
+    {
+      "name": "GPT-6.2 Astra",
+      "year": 2026
+    },
+    {
+      "name": "STaR",
+      "year": 2022
+    },
+    {
+      "name": "Let's Verify Step by Step",
+      "year": 2023
+    },
+    {
+      "name": "AlphaProof",
+      "year": 2024
+    },
+    {
+      "name": "OpenAI o1",
+      "year": 2024
+    },
+    {
+      "name": "DeepSeek-R1",
+      "year": 2025
+    },
+    {
+      "name": "Claude 3.7 Sonnet",
+      "year": 2025
+    },
+    {
+      "name": "QwQ-32B",
+      "year": 2025
+    },
+    {
+      "name": "OpenAI o3",
+      "year": 2025
+    },
+    {
+      "name": "Gemini Deep Think (IMO gold)",
+      "year": 2025
+    },
+    {
+      "name": "GPT-J",
+      "year": 2021
+    },
+    {
+      "name": "BLOOM",
+      "year": 2022
+    },
+    {
+      "name": "LLaMA",
+      "year": 2023
+    },
+    {
+      "name": "Llama 2",
+      "year": 2023
+    },
+    {
+      "name": "Mistral 7B",
+      "year": 2023
+    },
+    {
+      "name": "Mixtral 8x7B",
+      "year": 2023
+    },
+    {
+      "name": "Gemma",
+      "year": 2024
+    },
+    {
+      "name": "Llama 3",
+      "year": 2024
+    },
+    {
+      "name": "DeepSeek-V3",
+      "year": 2024
+    },
+    {
+      "name": "Llama 4",
+      "year": 2025
+    },
+    {
+      "name": "Qwen3",
+      "year": 2025
+    },
+    {
+      "name": "gpt-oss",
+      "year": 2025
+    },
+    {
+      "name": "Kimi K2.5",
+      "year": 2026
+    },
+    {
+      "name": "Qwen 3.6",
+      "year": 2026
+    },
+    {
+      "name": "DeepSeek V4",
+      "year": 2026
+    },
+    {
+      "name": "WaveNet",
+      "year": 2016
+    },
+    {
+      "name": "StyleGAN",
+      "year": 2018
+    },
+    {
+      "name": "CLIP",
+      "year": 2021
+    },
+    {
+      "name": "DALL-E 2",
+      "year": 2022
+    },
+    {
+      "name": "Midjourney",
+      "year": 2022
+    },
+    {
+      "name": "Stable Diffusion",
+      "year": 2022
+    },
+    {
+      "name": "Whisper",
+      "year": 2022
+    },
+    {
+      "name": "ElevenLabs",
+      "year": 2023
+    },
+    {
+      "name": "Sora",
+      "year": 2024
+    },
+    {
+      "name": "Suno",
+      "year": 2024
+    },
+    {
+      "name": "Veo 3",
+      "year": 2025
+    },
+    {
+      "name": "Nano Banana",
+      "year": 2025
+    },
+    {
+      "name": "Sora 2",
+      "year": 2025
+    },
+    {
+      "name": "Gemini Omni",
+      "year": 2026
+    },
+    {
+      "name": "Lyria 3.5",
+      "year": 2026
+    },
+    {
+      "name": "LangChain",
+      "year": 2022
+    },
+    {
+      "name": "Semantic Kernel",
+      "year": 2023
+    },
+    {
+      "name": "AutoGPT",
+      "year": 2023
+    },
+    {
+      "name": "MetaGPT",
+      "year": 2023
+    },
+    {
+      "name": "AutoGen",
+      "year": 2023
+    },
+    {
+      "name": "LangGraph",
+      "year": 2024
+    },
+    {
+      "name": "CrewAI",
+      "year": 2024
+    },
+    {
+      "name": "Pydantic AI",
+      "year": 2024
+    },
+    {
+      "name": "OpenAI Agents SDK",
+      "year": 2025
+    },
+    {
+      "name": "Google ADK",
+      "year": 2025
+    },
+    {
+      "name": "Strands Agents",
+      "year": 2025
+    },
+    {
+      "name": "Claude Agent SDK",
+      "year": 2025
+    },
+    {
+      "name": "Microsoft Agent Framework",
+      "year": 2025
+    },
+    {
+      "name": "OpenAI Agents API",
+      "year": 2026
+    },
+    {
+      "name": "ONNX",
+      "year": 2017
+    },
+    {
+      "name": "Function Calling",
+      "year": 2023
+    },
+    {
+      "name": "MCP",
+      "year": 2024
+    },
+    {
+      "name": "ACP (Agent Communication)",
+      "year": 2025
+    },
+    {
+      "name": "A2A",
+      "year": 2025
+    },
+    {
+      "name": "AGENTS.md",
+      "year": 2025
+    },
+    {
+      "name": "AP2 (Agent Payments)",
+      "year": 2025
+    },
+    {
+      "name": "Agentic Commerce Protocol",
+      "year": 2025
+    },
+    {
+      "name": "Agent Skills",
+      "year": 2025
+    },
+    {
+      "name": "Agentic AI Foundation",
+      "year": 2025
+    },
+    {
+      "name": "A2A joins AAIF",
+      "year": 2026
+    },
+    {
+      "name": "Jupyter",
+      "year": 2014
+    },
+    {
+      "name": "Tabnine",
+      "year": 2018
+    },
+    {
+      "name": "OpenAI Codex (model)",
+      "year": 2021
+    },
+    {
+      "name": "GitHub Copilot",
+      "year": 2021
+    },
+    {
+      "name": "Cursor",
+      "year": 2023
+    },
+    {
+      "name": "Aider",
+      "year": 2023
+    },
+    {
+      "name": "Devin",
+      "year": 2024
+    },
+    {
+      "name": "Windsurf",
+      "year": 2024
+    },
+    {
+      "name": "Claude Code",
+      "year": 2025
+    },
+    {
+      "name": "OpenAI Codex (agent)",
+      "year": 2025
+    },
+    {
+      "name": "Gemini CLI",
+      "year": 2025
+    },
+    {
+      "name": "Kiro",
+      "year": 2025
+    },
+    {
+      "name": "Google Antigravity",
+      "year": 2025
+    },
+    {
+      "name": "Dactyl (Rubik's Cube)",
+      "year": 2019
+    },
+    {
+      "name": "Waymo Driverless Service",
+      "year": 2020
+    },
+    {
+      "name": "RT-1",
+      "year": 2022
+    },
+    {
+      "name": "PaLM-E",
+      "year": 2023
+    },
+    {
+      "name": "RT-2",
+      "year": 2023
+    },
+    {
+      "name": "Open X-Embodiment",
+      "year": 2023
+    },
+    {
+      "name": "Figure AI humanoid",
+      "year": 2024
+    },
+    {
+      "name": "pi-zero (π0)",
+      "year": 2024
+    },
+    {
+      "name": "Gemini Robotics",
+      "year": 2025
+    },
+    {
+      "name": "NVIDIA Isaac GR00T",
+      "year": 2025
+    },
+    {
+      "name": "Genie 3",
+      "year": 2025
+    },
+    {
+      "name": "Genie 4",
+      "year": 2026
+    },
+    {
+      "name": "Gemini Robotics-ER 2",
+      "year": 2026
+    },
+    {
+      "name": "ETSI ENI",
+      "year": 2017
+    },
+    {
+      "name": "O-RAN Alliance",
+      "year": 2018
+    },
+    {
+      "name": "TM Forum Autonomous Networks",
+      "year": 2019
+    },
+    {
+      "name": "FDA AI-Enabled Device List",
+      "year": 2021
+    },
+    {
+      "name": "Med-PaLM",
+      "year": 2022
+    },
+    {
+      "name": "BloombergGPT",
+      "year": 2023
+    },
+    {
+      "name": "AI-RAN Alliance",
+      "year": 2024
+    },
+    {
+      "name": "NVIDIA AI Aerial",
+      "year": 2024
+    },
+    {
+      "name": "3GPP Release 18 (AI/ML)",
+      "year": 2024
+    },
+    {
+      "name": "3GPP Release 20 (6G study)",
+      "year": 2025
+    },
+    {
+      "name": "AI-RAN Alliance joins 3GPP",
+      "year": 2026
+    },
+    {
+      "name": "Siri",
+      "year": 2011
+    },
+    {
+      "name": "Amazon Alexa",
+      "year": 2014
+    },
+    {
+      "name": "ChatGPT",
+      "year": 2022
+    },
+    {
+      "name": "Perplexity",
+      "year": 2022
+    },
+    {
+      "name": "Claude (app)",
+      "year": 2023
+    },
+    {
+      "name": "IBM watsonx",
+      "year": 2023
+    },
+    {
+      "name": "NotebookLM",
+      "year": 2023
+    },
+    {
+      "name": "Microsoft 365 Copilot",
+      "year": 2023
+    },
+    {
+      "name": "Amazon Q",
+      "year": 2023
+    },
+    {
+      "name": "Gemini (app)",
+      "year": 2024
+    },
+    {
+      "name": "Coze",
+      "year": 2024
+    },
+    {
+      "name": "Salesforce Agentforce",
+      "year": 2024
+    },
+    {
+      "name": "Manus",
+      "year": 2025
+    },
+    {
+      "name": "ChatGPT agent",
+      "year": 2025
+    },
+    {
+      "name": "ImageNet",
+      "year": 2009
+    },
+    {
+      "name": "GLUE",
+      "year": 2018
+    },
+    {
+      "name": "MMLU",
+      "year": 2020
+    },
+    {
+      "name": "HELM",
+      "year": 2022
+    },
+    {
+      "name": "Constitutional AI",
+      "year": 2022
+    },
+    {
+      "name": "Chatbot Arena / LMArena",
+      "year": 2023
+    },
+    {
+      "name": "Responsible Scaling Policy",
+      "year": 2023
+    },
+    {
+      "name": "SWE-bench",
+      "year": 2023
+    },
+    {
+      "name": "LangSmith",
+      "year": 2023
+    },
+    {
+      "name": "Scaling Monosemanticity",
+      "year": 2024
+    },
+    {
+      "name": "OpenTelemetry GenAI Conventions",
+      "year": 2024
+    },
+    {
+      "name": "Humanity's Last Exam",
+      "year": 2025
+    },
+    {
+      "name": "METR Time Horizons",
+      "year": 2025
+    },
+    {
+      "name": "ARC-AGI-2",
+      "year": 2025
+    },
+    {
+      "name": "Asilomar AI Principles",
+      "year": 2017
+    },
+    {
+      "name": "OECD AI Principles",
+      "year": 2019
+    },
+    {
+      "name": "NIST AI RMF",
+      "year": 2023
+    },
+    {
+      "name": "Bletchley Declaration",
+      "year": 2023
+    },
+    {
+      "name": "UK AI Security Institute",
+      "year": 2023
+    },
+    {
+      "name": "ISO/IEC 42001",
+      "year": 2023
+    },
+    {
+      "name": "EU AI Act",
+      "year": 2024
+    },
+    {
+      "name": "Council of Europe AI Convention",
+      "year": 2024
+    },
+    {
+      "name": "EU GPAI Code of Practice",
+      "year": 2025
+    },
+    {
+      "name": "America's AI Action Plan",
+      "year": 2025
+    },
+    {
+      "name": "California SB 53",
+      "year": 2025
+    }
+  ],
+  "edges": [
+    [
+      "ImageNet",
+      "AlexNet",
+      "Verified"
+    ],
+    [
+      "GANs",
+      "StyleGAN",
+      "Verified"
+    ],
+    [
+      "AlphaGo",
+      "AlphaProof",
+      "Verified"
+    ],
+    [
+      "Transformer",
+      "BERT",
+      "Verified"
+    ],
+    [
+      "Transformer",
+      "T5",
+      "Verified"
+    ],
+    [
+      "Transformer",
+      "GPT-2",
+      "Verified"
+    ],
+    [
+      "Transformer",
+      "Hugging Face Transformers",
+      "Verified"
+    ],
+    [
+      "PyTorch",
+      "Hugging Face Transformers",
+      "Verified"
+    ],
+    [
+      "Transformer",
+      "RT-1",
+      "Verified"
+    ],
+    [
+      "Transformer",
+      "Sora",
+      "Verified"
+    ],
+    [
+      "Scaling Laws",
+      "GPT-3",
+      "Verified"
+    ],
+    [
+      "Scaling Laws",
+      "Chinchilla",
+      "Verified"
+    ],
+    [
+      "Chinchilla",
+      "LLaMA",
+      "Verified"
+    ],
+    [
+      "Chinchilla",
+      "BloombergGPT",
+      "Verified"
+    ],
+    [
+      "Chain-of-Thought",
+      "STaR",
+      "Verified"
+    ],
+    [
+      "Chain-of-Thought",
+      "Let's Verify Step by Step",
+      "Verified"
+    ],
+    [
+      "Chain-of-Thought",
+      "OpenAI o1",
+      "Verified"
+    ],
+    [
+      "Let's Verify Step by Step",
+      "OpenAI o1",
+      "Rejected"
+    ],
+    [
+      "InstructGPT / RLHF",
+      "ChatGPT",
+      "Verified"
+    ],
+    [
+      "InstructGPT / RLHF",
+      "Constitutional AI",
+      "Verified"
+    ],
+    [
+      "Constitutional AI",
+      "Claude (app)",
+      "Verified"
+    ],
+    [
+      "ReAct",
+      "LangChain",
+      "Verified"
+    ],
+    [
+      "ReAct",
+      "AutoGPT",
+      "Rejected"
+    ],
+    [
+      "NVIDIA A100",
+      "NVIDIA H100",
+      "Verified"
+    ],
+    [
+      "NVIDIA H100",
+      "NVIDIA Blackwell",
+      "Verified"
+    ],
+    [
+      "NVIDIA Blackwell",
+      "NVIDIA Rubin",
+      "Verified"
+    ],
+    [
+      "Google TPU",
+      "PaLM",
+      "Verified"
+    ],
+    [
+      "FAISS",
+      "RAG (paper)",
+      "Verified"
+    ],
+    [
+      "RAG (paper)",
+      "LlamaIndex",
+      "Verified"
+    ],
+    [
+      "RAG (paper)",
+      "GraphRAG",
+      "Verified"
+    ],
+    [
+      "RAG (paper)",
+      "Contextual Retrieval",
+      "Verified"
+    ],
+    [
+      "GPT-2",
+      "GPT-3",
+      "Verified"
+    ],
+    [
+      "GPT-3",
+      "InstructGPT / RLHF",
+      "Verified"
+    ],
+    [
+      "GPT-3",
+      "OpenAI Codex (model)",
+      "Verified"
+    ],
+    [
+      "GPT-3",
+      "GPT-J",
+      "Rejected"
+    ],
+    [
+      "GPT-3",
+      "GPT-4",
+      "Verified"
+    ],
+    [
+      "GPT-4",
+      "GPT-4o",
+      "Verified"
+    ],
+    [
+      "GPT-4",
+      "Microsoft 365 Copilot",
+      "Verified"
+    ],
+    [
+      "GPT-4o",
+      "GPT-5",
+      "Verified"
+    ],
+    [
+      "GPT-5",
+      "GPT-6",
+      "Verified"
+    ],
+    [
+      "GPT-6",
+      "GPT-6.2 Astra",
+      "Verified"
+    ],
+    [
+      "Claude 2",
+      "Claude 3",
+      "Verified"
+    ],
+    [
+      "Claude 3",
+      "Claude 3.7 Sonnet",
+      "Verified"
+    ],
+    [
+      "Claude 3.7 Sonnet",
+      "Claude 4",
+      "Verified"
+    ],
+    [
+      "Claude 4",
+      "Claude Opus 5.5",
+      "Verified"
+    ],
+    [
+      "Gemini 1.0",
+      "Gemini 3",
+      "Verified"
+    ],
+    [
+      "Gemini 3",
+      "Gemini 3.5 Flash",
+      "Rejected"
+    ],
+    [
+      "Gemini 1.0",
+      "Gemma",
+      "Verified"
+    ],
+    [
+      "Gemini 1.0",
+      "Gemini (app)",
+      "Verified"
+    ],
+    [
+      "Gemini 3",
+      "Google Antigravity",
+      "Verified"
+    ],
+    [
+      "PaLM",
+      "PaLM-E",
+      "Verified"
+    ],
+    [
+      "PaLM",
+      "Med-PaLM",
+      "Verified"
+    ],
+    [
+      "OpenAI o1",
+      "OpenAI o3",
+      "Verified"
+    ],
+    [
+      "OpenAI o1",
+      "DeepSeek-R1",
+      "Rejected"
+    ],
+    [
+      "OpenAI o1",
+      "Claude 3.7 Sonnet",
+      "Rejected"
+    ],
+    [
+      "OpenAI o3",
+      "OpenAI Codex (agent)",
+      "Verified"
+    ],
+    [
+      "DeepSeek-V3",
+      "DeepSeek-R1",
+      "Verified"
+    ],
+    [
+      "LLaMA",
+      "Llama 2",
+      "Verified"
+    ],
+    [
+      "Llama 2",
+      "Llama 3",
+      "Verified"
+    ],
+    [
+      "Llama 3",
+      "Llama 4",
+      "Verified"
+    ],
+    [
+      "Mistral 7B",
+      "Mixtral 8x7B",
+      "Verified"
+    ],
+    [
+      "DeepSeek-V3",
+      "DeepSeek V4",
+      "Verified"
+    ],
+    [
+      "Qwen3",
+      "Qwen 3.6",
+      "Verified"
+    ],
+    [
+      "Diffusion Models (DDPM)",
+      "DALL-E 2",
+      "Verified"
+    ],
+    [
+      "Diffusion Models (DDPM)",
+      "Stable Diffusion",
+      "Verified"
+    ],
+    [
+      "Diffusion Models (DDPM)",
+      "Sora",
+      "Verified"
+    ],
+    [
+      "CLIP",
+      "DALL-E 2",
+      "Verified"
+    ],
+    [
+      "CLIP",
+      "Stable Diffusion",
+      "Verified"
+    ],
+    [
+      "Sora",
+      "Sora 2",
+      "Verified"
+    ],
+    [
+      "LangChain",
+      "LangGraph",
+      "Verified"
+    ],
+    [
+      "LangChain",
+      "LangSmith",
+      "Verified"
+    ],
+    [
+      "AutoGen",
+      "Microsoft Agent Framework",
+      "Verified"
+    ],
+    [
+      "Semantic Kernel",
+      "Microsoft Agent Framework",
+      "Verified"
+    ],
+    [
+      "Function Calling",
+      "MCP",
+      "Rejected"
+    ],
+    [
+      "Function Calling",
+      "OpenAI Agents SDK",
+      "Verified"
+    ],
+    [
+      "OpenAI Agents SDK",
+      "OpenAI Agents API",
+      "Rejected"
+    ],
+    [
+      "MCP",
+      "Claude Agent SDK",
+      "Verified"
+    ],
+    [
+      "MCP",
+      "Agentic AI Foundation",
+      "Verified"
+    ],
+    [
+      "AGENTS.md",
+      "Agentic AI Foundation",
+      "Verified"
+    ],
+    [
+      "ACP (Agent Communication)",
+      "A2A",
+      "Verified"
+    ],
+    [
+      "A2A",
+      "AP2 (Agent Payments)",
+      "Verified"
+    ],
+    [
+      "A2A",
+      "A2A joins AAIF",
+      "Verified"
+    ],
+    [
+      "Agentic AI Foundation",
+      "A2A joins AAIF",
+      "Verified"
+    ],
+    [
+      "OpenAI Codex (model)",
+      "GitHub Copilot",
+      "Verified"
+    ],
+    [
+      "Claude 3.7 Sonnet",
+      "Claude Code",
+      "Verified"
+    ],
+    [
+      "Claude Code",
+      "Claude Agent SDK",
+      "Verified"
+    ],
+    [
+      "Claude Code",
+      "Agent Skills",
+      "Rejected"
+    ],
+    [
+      "SWE-bench",
+      "Devin",
+      "Verified"
+    ],
+    [
+      "RT-1",
+      "RT-2",
+      "Verified"
+    ],
+    [
+      "PaLM-E",
+      "RT-2",
+      "Verified"
+    ],
+    [
+      "RT-2",
+      "Open X-Embodiment",
+      "Verified"
+    ],
+    [
+      "Open X-Embodiment",
+      "pi-zero (π0)",
+      "Verified"
+    ],
+    [
+      "RT-2",
+      "Gemini Robotics",
+      "Rejected"
+    ],
+    [
+      "Gemini Robotics",
+      "Gemini Robotics-ER 2",
+      "Verified"
+    ],
+    [
+      "O-RAN Alliance",
+      "AI-RAN Alliance",
+      "Rejected"
+    ],
+    [
+      "NVIDIA AI Aerial",
+      "AI-RAN Alliance",
+      "Rejected"
+    ],
+    [
+      "AI-RAN Alliance",
+      "AI-RAN Alliance joins 3GPP",
+      "Verified"
+    ],
+    [
+      "3GPP Release 18 (AI/ML)",
+      "3GPP Release 20 (6G study)",
+      "Rejected"
+    ],
+    [
+      "MMLU",
+      "HELM",
+      "Rejected"
+    ],
+    [
+      "EU AI Act",
+      "EU GPAI Code of Practice",
+      "Verified"
+    ],
+    [
+      "Bletchley Declaration",
+      "UK AI Security Institute",
+      "Verified"
+    ],
+    [
+      "ChatGPT",
+      "ChatGPT agent",
+      "Verified"
+    ],
+    [
+      "Word2Vec",
+      "BERT",
+      "Verified"
+    ],
+    [
+      "GLUE",
+      "BERT",
+      "Verified"
+    ],
+    [
+      "AlphaFold 2",
+      "Nobel Prizes for AI",
+      "Verified"
+    ],
+    [
+      "Transformer",
+      "Whisper",
+      "Verified"
+    ],
+    [
+      "MMLU",
+      "Humanity's Last Exam",
+      "Verified"
+    ],
+    [
+      "Claude 3",
+      "Scaling Monosemanticity",
+      "Verified"
+    ],
+    [
+      "OECD AI Principles",
+      "NIST AI RMF",
+      "Verified"
+    ],
+    [
+      "NIST AI RMF",
+      "America's AI Action Plan",
+      "Verified"
+    ],
+    [
+      "TensorFlow",
+      "Google TPU",
+      "Verified"
+    ],
+    [
+      "Llama 2",
+      "Ollama",
+      "Rejected"
+    ],
+    [
+      "FAISS",
+      "Milvus",
+      "Rejected"
+    ],
+    [
+      "GPT-3",
+      "BLOOM",
+      "Rejected"
+    ],
+    [
+      "OpenAI o3",
+      "gpt-oss",
+      "Verified"
+    ],
+    [
+      "QwQ-32B",
+      "Qwen3",
+      "Verified"
+    ],
+    [
+      "AlphaProof",
+      "Gemini Deep Think (IMO gold)",
+      "Verified"
+    ],
+    [
+      "Veo 3",
+      "Genie 3",
+      "Rejected"
+    ],
+    [
+      "MCP",
+      "Gemini CLI",
+      "Verified"
+    ],
+    [
+      "MCP",
+      "Kiro",
+      "Verified"
+    ],
+    [
+      "MCP",
+      "Google ADK",
+      "Verified"
+    ],
+    [
+      "A2A",
+      "Google ADK",
+      "Verified"
+    ],
+    [
+      "MCP",
+      "Strands Agents",
+      "Verified"
+    ],
+    [
+      "MCP",
+      "Pydantic AI",
+      "Verified"
+    ],
+    [
+      "MCP",
+      "Claude Code",
+      "Verified"
+    ]
+  ]
+}

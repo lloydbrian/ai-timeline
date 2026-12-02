@@ -1,0 +1,694 @@
+{
+  "schemaVersion": 1,
+  "hosts": [
+    {
+      "host": "a2a-protocol.org",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "aaif.io",
+      "why": [
+        "card",
+        "evidence"
+      ]
+    },
+    {
+      "host": "adk.dev",
+      "why": [
+        "card",
+        "evidence"
+      ]
+    },
+    {
+      "host": "agentcommunicationprotocol.dev",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "agents.md",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "ai-ran.org",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "ai.meta.com",
+      "why": [
+        "card",
+        "evidence"
+      ]
+    },
+    {
+      "host": "aider.chat",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "antigravity.google",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "arcprize.org",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "arxiv.org",
+      "why": [
+        "card",
+        "evidence"
+      ]
+    },
+    {
+      "host": "aws.amazon.com",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "bigscience.huggingface.co",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "blog.google",
+      "why": [
+        "card",
+        "evidence"
+      ]
+    },
+    {
+      "host": "blogs.microsoft.com",
+      "why": [
+        "evidence"
+      ]
+    },
+    {
+      "host": "claude.com",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "cloud.google.com",
+      "why": [
+        "card",
+        "evidence"
+      ]
+    },
+    {
+      "host": "code.claude.com",
+      "why": [
+        "card",
+        "evidence"
+      ]
+    },
+    {
+      "host": "cognition.com",
+      "why": [
+        "evidence"
+      ]
+    },
+    {
+      "host": "crfm.stanford.edu",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "cursor.com",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "deepmind.google",
+      "why": [
+        "card",
+        "evidence"
+      ]
+    },
+    {
+      "host": "dev.meta.ai",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "developer.amazon.com",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "developer.nvidia.com",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "developers.googleblog.com",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "developers.llamaindex.ai",
+      "why": [
+        "evidence"
+      ]
+    },
+    {
+      "host": "developers.openai.com",
+      "why": [
+        "card",
+        "evidence"
+      ]
+    },
+    {
+      "host": "devin.ai",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "digital-strategy.ec.europa.eu",
+      "why": [
+        "card",
+        "evidence"
+      ]
+    },
+    {
+      "host": "docs.vllm.ai",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "elevenlabs.io",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "futureoflife.org",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "gemini.google.com",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "github.com",
+      "why": [
+        "card",
+        "evidence"
+      ]
+    },
+    {
+      "host": "gluebenchmark.com",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "huggingface.co",
+      "why": [
+        "card",
+        "evidence"
+      ]
+    },
+    {
+      "host": "jupyter.org",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "kiro.dev",
+      "why": [
+        "card",
+        "evidence"
+      ]
+    },
+    {
+      "host": "lastexam.ai",
+      "why": [
+        "card",
+        "evidence"
+      ]
+    },
+    {
+      "host": "learn.microsoft.com",
+      "why": [
+        "card",
+        "evidence"
+      ]
+    },
+    {
+      "host": "leginfo.legislature.ca.gov",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "linuxfoundation.org",
+      "why": [
+        "evidence"
+      ]
+    },
+    {
+      "host": "lmarena.ai",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "manus.im",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "metr.org",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "microsoft.github.io",
+      "why": [
+        "card",
+        "evidence"
+      ]
+    },
+    {
+      "host": "milvus.io",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "mistral.ai",
+      "why": [
+        "card",
+        "evidence"
+      ]
+    },
+    {
+      "host": "modelcontextprotocol.io",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "notebook.google",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "nvlpubs.nist.gov",
+      "why": [
+        "evidence"
+      ]
+    },
+    {
+      "host": "oecd.ai",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "ollama.com",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "onnx.ai",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "openai.com",
+      "why": [
+        "card",
+        "evidence"
+      ]
+    },
+    {
+      "host": "openai.github.io",
+      "why": [
+        "card",
+        "evidence"
+      ]
+    },
+    {
+      "host": "palm-e.github.io",
+      "why": [
+        "card",
+        "evidence"
+      ]
+    },
+    {
+      "host": "proceedings.neurips.cc",
+      "why": [
+        "card",
+        "evidence"
+      ]
+    },
+    {
+      "host": "pydantic.dev",
+      "why": [
+        "card",
+        "evidence"
+      ]
+    },
+    {
+      "host": "pytorch.org",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "qdrant.tech",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "qwenlm.github.io",
+      "why": [
+        "card",
+        "evidence"
+      ]
+    },
+    {
+      "host": "reference.langchain.com",
+      "why": [
+        "evidence"
+      ]
+    },
+    {
+      "host": "research.google",
+      "why": [
+        "card",
+        "evidence"
+      ]
+    },
+    {
+      "host": "research.ibm.com",
+      "why": [
+        "evidence"
+      ]
+    },
+    {
+      "host": "robotics-transformer-x.github.io",
+      "why": [
+        "card",
+        "evidence"
+      ]
+    },
+    {
+      "host": "robotics-transformer1.github.io",
+      "why": [
+        "card",
+        "evidence"
+      ]
+    },
+    {
+      "host": "sites.research.google",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "spacexsi.com",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "stability.ai",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "strandsagents.com",
+      "why": [
+        "card",
+        "evidence"
+      ]
+    },
+    {
+      "host": "suno.com",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "transformer-circuits.pub",
+      "why": [
+        "card",
+        "evidence"
+      ]
+    },
+    {
+      "host": "waymo.com",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "weaviate.io",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "www.3gpp.org",
+      "why": [
+        "card",
+        "evidence"
+      ]
+    },
+    {
+      "host": "www.agenticcommerce.dev",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "www.aisi.gov.uk",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "www.anthropic.com",
+      "why": [
+        "card",
+        "evidence"
+      ]
+    },
+    {
+      "host": "www.apple.com",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "www.coe.int",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "www.coze.com",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "www.crewai.com",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "www.etsi.org",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "www.fda.gov",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "www.figure.ai",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "www.gov.uk",
+      "why": [
+        "card",
+        "evidence"
+      ]
+    },
+    {
+      "host": "www.ibm.com",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "www.image-net.org",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "www.iso.org",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "www.langchain.com",
+      "why": [
+        "card",
+        "evidence"
+      ]
+    },
+    {
+      "host": "www.llamaindex.ai",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "www.microsoft.com",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "www.midjourney.com",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "www.nist.gov",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "www.nobelprize.org",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "www.nvidia.com",
+      "why": [
+        "card",
+        "evidence"
+      ]
+    },
+    {
+      "host": "www.o-ran.org",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "www.perplexity.ai",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "www.pi.website",
+      "why": [
+        "card",
+        "evidence"
+      ]
+    },
+    {
+      "host": "www.pinecone.io",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "www.salesforce.com",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "www.swebench.com",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "www.tabnine.com",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "www.tensorflow.org",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "www.tmforum.org",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "www.trychroma.com",
+      "why": [
+        "card"
+      ]
+    },
+    {
+      "host": "www.whitehouse.gov",
+      "why": [
+        "card",
+        "evidence"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+ai-timeline
+
+Copyright (c) 2026 lloydbriantech
+
+The code and the data files in this repository are dual-licensed under
+either of:
+
+  - Apache License, Version 2.0
+    (see LICENSE-APACHE or http://www.apache.org/licenses/LICENSE-2.0)
+
+  - MIT License
+    (see LICENSE-MIT or http://opensource.org/licenses/MIT)
+
+at your option.
+
+WHAT THIS LICENCE DOES NOT COVER
+
+  - Quoted evidence (the short passages quoted from third-party pages in
+    data/connections.json) remains the property of its owners. It is quoted
+    to show where each connection is stated; follow the linked source.
+
+  - Third-party names, product names and trademarks belong to their owners.
+    Naming them does not imply endorsement.
+
+  - The lloydbriantech name, brand mark and favicon are not licensed for
+    reuse.
+
+CONTRIBUTION
+
+Unless you explicitly state otherwise, any contribution intentionally
+submitted for inclusion in the work by you, as defined in the Apache-2.0
+license, shall be dual-licensed as above, without any additional terms or
+conditions.
+
+See docs/decisions/ADR-001-public-astro-site-with-one-svelte-board.md for
+the decision (open item O5, closed 2026-12-01).

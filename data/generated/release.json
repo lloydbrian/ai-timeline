@@ -1,0 +1,1634 @@
+{
+  "schemaVersion": 1,
+  "milestones": [
+    {
+      "slug": "alexnet",
+      "name": "AlexNet",
+      "year": 2012
+    },
+    {
+      "slug": "word2vec",
+      "name": "Word2Vec",
+      "year": 2013
+    },
+    {
+      "slug": "gans",
+      "name": "GANs",
+      "year": 2014
+    },
+    {
+      "slug": "alphago",
+      "name": "AlphaGo",
+      "year": 2016
+    },
+    {
+      "slug": "transformer",
+      "name": "Transformer",
+      "year": 2017
+    },
+    {
+      "slug": "bert",
+      "name": "BERT",
+      "year": 2018
+    },
+    {
+      "slug": "t5",
+      "name": "T5",
+      "year": 2019
+    },
+    {
+      "slug": "scaling-laws",
+      "name": "Scaling Laws",
+      "year": 2020
+    },
+    {
+      "slug": "diffusion-models-ddpm",
+      "name": "Diffusion Models (DDPM)",
+      "year": 2020
+    },
+    {
+      "slug": "alphafold-2",
+      "name": "AlphaFold 2",
+      "year": 2020
+    },
+    {
+      "slug": "chinchilla",
+      "name": "Chinchilla",
+      "year": 2022
+    },
+    {
+      "slug": "chain-of-thought",
+      "name": "Chain-of-Thought",
+      "year": 2022
+    },
+    {
+      "slug": "instructgpt-rlhf",
+      "name": "InstructGPT / RLHF",
+      "year": 2022
+    },
+    {
+      "slug": "react",
+      "name": "ReAct",
+      "year": 2022
+    },
+    {
+      "slug": "nobel-prizes-for-ai",
+      "name": "Nobel Prizes for AI",
+      "year": 2024
+    },
+    {
+      "slug": "tensorflow",
+      "name": "TensorFlow",
+      "year": 2015
+    },
+    {
+      "slug": "pytorch",
+      "name": "PyTorch",
+      "year": 2016
+    },
+    {
+      "slug": "google-tpu",
+      "name": "Google TPU",
+      "year": 2016
+    },
+    {
+      "slug": "hugging-face-transformers",
+      "name": "Hugging Face Transformers",
+      "year": 2018
+    },
+    {
+      "slug": "nvidia-a100",
+      "name": "NVIDIA A100",
+      "year": 2020
+    },
+    {
+      "slug": "nvidia-h100",
+      "name": "NVIDIA H100",
+      "year": 2022
+    },
+    {
+      "slug": "vllm",
+      "name": "vLLM",
+      "year": 2023
+    },
+    {
+      "slug": "ollama",
+      "name": "Ollama",
+      "year": 2023
+    },
+    {
+      "slug": "nvidia-blackwell",
+      "name": "NVIDIA Blackwell",
+      "year": 2024
+    },
+    {
+      "slug": "aws-trainium2",
+      "name": "AWS Trainium2",
+      "year": 2024
+    },
+    {
+      "slug": "stargate",
+      "name": "Stargate",
+      "year": 2025
+    },
+    {
+      "slug": "nvidia-rubin",
+      "name": "NVIDIA Rubin",
+      "year": 2026
+    },
+    {
+      "slug": "faiss",
+      "name": "FAISS",
+      "year": 2017
+    },
+    {
+      "slug": "milvus",
+      "name": "Milvus",
+      "year": 2019
+    },
+    {
+      "slug": "weaviate",
+      "name": "Weaviate",
+      "year": 2019
+    },
+    {
+      "slug": "rag-paper",
+      "name": "RAG (paper)",
+      "year": 2020
+    },
+    {
+      "slug": "pinecone",
+      "name": "Pinecone",
+      "year": 2021
+    },
+    {
+      "slug": "pgvector",
+      "name": "pgvector",
+      "year": 2021
+    },
+    {
+      "slug": "qdrant",
+      "name": "Qdrant",
+      "year": 2021
+    },
+    {
+      "slug": "llamaindex",
+      "name": "LlamaIndex",
+      "year": 2022
+    },
+    {
+      "slug": "chroma",
+      "name": "Chroma",
+      "year": 2023
+    },
+    {
+      "slug": "graphrag",
+      "name": "GraphRAG",
+      "year": 2024
+    },
+    {
+      "slug": "contextual-retrieval",
+      "name": "Contextual Retrieval",
+      "year": 2024
+    },
+    {
+      "slug": "amazon-s3-vectors",
+      "name": "Amazon S3 Vectors",
+      "year": 2025
+    },
+    {
+      "slug": "gpt-2",
+      "name": "GPT-2",
+      "year": 2019
+    },
+    {
+      "slug": "gpt-3",
+      "name": "GPT-3",
+      "year": 2020
+    },
+    {
+      "slug": "palm",
+      "name": "PaLM",
+      "year": 2022
+    },
+    {
+      "slug": "gpt-4",
+      "name": "GPT-4",
+      "year": 2023
+    },
+    {
+      "slug": "claude-2",
+      "name": "Claude 2",
+      "year": 2023
+    },
+    {
+      "slug": "gemini-1-0",
+      "name": "Gemini 1.0",
+      "year": 2023
+    },
+    {
+      "slug": "claude-3",
+      "name": "Claude 3",
+      "year": 2024
+    },
+    {
+      "slug": "gpt-4o",
+      "name": "GPT-4o",
+      "year": 2024
+    },
+    {
+      "slug": "claude-4",
+      "name": "Claude 4",
+      "year": 2025
+    },
+    {
+      "slug": "grok-4",
+      "name": "Grok 4",
+      "year": 2025
+    },
+    {
+      "slug": "gpt-5",
+      "name": "GPT-5",
+      "year": 2025
+    },
+    {
+      "slug": "gemini-3",
+      "name": "Gemini 3",
+      "year": 2025
+    },
+    {
+      "slug": "gemini-3-5-flash",
+      "name": "Gemini 3.5 Flash",
+      "year": 2026
+    },
+    {
+      "slug": "gemini-4-argon",
+      "name": "Gemini 4 Argon",
+      "year": 2026
+    },
+    {
+      "slug": "claude-mythos-preview",
+      "name": "Claude Mythos Preview",
+      "year": 2026
+    },
+    {
+      "slug": "claude-opus-5-5",
+      "name": "Claude Opus 5.5",
+      "year": 2026
+    },
+    {
+      "slug": "gpt-6",
+      "name": "GPT-6",
+      "year": 2026
+    },
+    {
+      "slug": "gpt-6-2-astra",
+      "name": "GPT-6.2 Astra",
+      "year": 2026
+    },
+    {
+      "slug": "star",
+      "name": "STaR",
+      "year": 2022
+    },
+    {
+      "slug": "let-s-verify-step-by-step",
+      "name": "Let's Verify Step by Step",
+      "year": 2023
+    },
+    {
+      "slug": "alphaproof",
+      "name": "AlphaProof",
+      "year": 2024
+    },
+    {
+      "slug": "openai-o1",
+      "name": "OpenAI o1",
+      "year": 2024
+    },
+    {
+      "slug": "deepseek-r1",
+      "name": "DeepSeek-R1",
+      "year": 2025
+    },
+    {
+      "slug": "claude-3-7-sonnet",
+      "name": "Claude 3.7 Sonnet",
+      "year": 2025
+    },
+    {
+      "slug": "qwq-32b",
+      "name": "QwQ-32B",
+      "year": 2025
+    },
+    {
+      "slug": "openai-o3",
+      "name": "OpenAI o3",
+      "year": 2025
+    },
+    {
+      "slug": "gemini-deep-think-imo-gold",
+      "name": "Gemini Deep Think (IMO gold)",
+      "year": 2025
+    },
+    {
+      "slug": "gpt-j",
+      "name": "GPT-J",
+      "year": 2021
+    },
+    {
+      "slug": "bloom",
+      "name": "BLOOM",
+      "year": 2022
+    },
+    {
+      "slug": "llama",
+      "name": "LLaMA",
+      "year": 2023
+    },
+    {
+      "slug": "llama-2",
+      "name": "Llama 2",
+      "year": 2023
+    },
+    {
+      "slug": "mistral-7b",
+      "name": "Mistral 7B",
+      "year": 2023
+    },
+    {
+      "slug": "mixtral-8x7b",
+      "name": "Mixtral 8x7B",
+      "year": 2023
+    },
+    {
+      "slug": "gemma",
+      "name": "Gemma",
+      "year": 2024
+    },
+    {
+      "slug": "llama-3",
+      "name": "Llama 3",
+      "year": 2024
+    },
+    {
+      "slug": "deepseek-v3",
+      "name": "DeepSeek-V3",
+      "year": 2024
+    },
+    {
+      "slug": "llama-4",
+      "name": "Llama 4",
+      "year": 2025
+    },
+    {
+      "slug": "qwen3",
+      "name": "Qwen3",
+      "year": 2025
+    },
+    {
+      "slug": "gpt-oss",
+      "name": "gpt-oss",
+      "year": 2025
+    },
+    {
+      "slug": "kimi-k2-5",
+      "name": "Kimi K2.5",
+      "year": 2026
+    },
+    {
+      "slug": "qwen-3-6",
+      "name": "Qwen 3.6",
+      "year": 2026
+    },
+    {
+      "slug": "deepseek-v4",
+      "name": "DeepSeek V4",
+      "year": 2026
+    },
+    {
+      "slug": "wavenet",
+      "name": "WaveNet",
+      "year": 2016
+    },
+    {
+      "slug": "stylegan",
+      "name": "StyleGAN",
+      "year": 2018
+    },
+    {
+      "slug": "clip",
+      "name": "CLIP",
+      "year": 2021
+    },
+    {
+      "slug": "dall-e-2",
+      "name": "DALL-E 2",
+      "year": 2022
+    },
+    {
+      "slug": "midjourney",
+      "name": "Midjourney",
+      "year": 2022
+    },
+    {
+      "slug": "stable-diffusion",
+      "name": "Stable Diffusion",
+      "year": 2022
+    },
+    {
+      "slug": "whisper",
+      "name": "Whisper",
+      "year": 2022
+    },
+    {
+      "slug": "elevenlabs",
+      "name": "ElevenLabs",
+      "year": 2023
+    },
+    {
+      "slug": "sora",
+      "name": "Sora",
+      "year": 2024
+    },
+    {
+      "slug": "suno",
+      "name": "Suno",
+      "year": 2024
+    },
+    {
+      "slug": "veo-3",
+      "name": "Veo 3",
+      "year": 2025
+    },
+    {
+      "slug": "nano-banana",
+      "name": "Nano Banana",
+      "year": 2025
+    },
+    {
+      "slug": "sora-2",
+      "name": "Sora 2",
+      "year": 2025
+    },
+    {
+      "slug": "gemini-omni",
+      "name": "Gemini Omni",
+      "year": 2026
+    },
+    {
+      "slug": "lyria-3-5",
+      "name": "Lyria 3.5",
+      "year": 2026
+    },
+    {
+      "slug": "langchain",
+      "name": "LangChain",
+      "year": 2022
+    },
+    {
+      "slug": "semantic-kernel",
+      "name": "Semantic Kernel",
+      "year": 2023
+    },
+    {
+      "slug": "autogpt",
+      "name": "AutoGPT",
+      "year": 2023
+    },
+    {
+      "slug": "metagpt",
+      "name": "MetaGPT",
+      "year": 2023
+    },
+    {
+      "slug": "autogen",
+      "name": "AutoGen",
+      "year": 2023
+    },
+    {
+      "slug": "langgraph",
+      "name": "LangGraph",
+      "year": 2024
+    },
+    {
+      "slug": "crewai",
+      "name": "CrewAI",
+      "year": 2024
+    },
+    {
+      "slug": "pydantic-ai",
+      "name": "Pydantic AI",
+      "year": 2024
+    },
+    {
+      "slug": "openai-agents-sdk",
+      "name": "OpenAI Agents SDK",
+      "year": 2025
+    },
+    {
+      "slug": "google-adk",
+      "name": "Google ADK",
+      "year": 2025
+    },
+    {
+      "slug": "strands-agents",
+      "name": "Strands Agents",
+      "year": 2025
+    },
+    {
+      "slug": "claude-agent-sdk",
+      "name": "Claude Agent SDK",
+      "year": 2025
+    },
+    {
+      "slug": "microsoft-agent-framework",
+      "name": "Microsoft Agent Framework",
+      "year": 2025
+    },
+    {
+      "slug": "openai-agents-api",
+      "name": "OpenAI Agents API",
+      "year": 2026
+    },
+    {
+      "slug": "onnx",
+      "name": "ONNX",
+      "year": 2017
+    },
+    {
+      "slug": "function-calling",
+      "name": "Function Calling",
+      "year": 2023
+    },
+    {
+      "slug": "mcp",
+      "name": "MCP",
+      "year": 2024
+    },
+    {
+      "slug": "acp-agent-communication",
+      "name": "ACP (Agent Communication)",
+      "year": 2025
+    },
+    {
+      "slug": "a2a",
+      "name": "A2A",
+      "year": 2025
+    },
+    {
+      "slug": "agents-md",
+      "name": "AGENTS.md",
+      "year": 2025
+    },
+    {
+      "slug": "ap2-agent-payments",
+      "name": "AP2 (Agent Payments)",
+      "year": 2025
+    },
+    {
+      "slug": "agentic-commerce-protocol",
+      "name": "Agentic Commerce Protocol",
+      "year": 2025
+    },
+    {
+      "slug": "agent-skills",
+      "name": "Agent Skills",
+      "year": 2025
+    },
+    {
+      "slug": "agentic-ai-foundation",
+      "name": "Agentic AI Foundation",
+      "year": 2025
+    },
+    {
+      "slug": "a2a-joins-aaif",
+      "name": "A2A joins AAIF",
+      "year": 2026
+    },
+    {
+      "slug": "jupyter",
+      "name": "Jupyter",
+      "year": 2014
+    },
+    {
+      "slug": "tabnine",
+      "name": "Tabnine",
+      "year": 2018
+    },
+    {
+      "slug": "openai-codex-model",
+      "name": "OpenAI Codex (model)",
+      "year": 2021
+    },
+    {
+      "slug": "github-copilot",
+      "name": "GitHub Copilot",
+      "year": 2021
+    },
+    {
+      "slug": "cursor",
+      "name": "Cursor",
+      "year": 2023
+    },
+    {
+      "slug": "aider",
+      "name": "Aider",
+      "year": 2023
+    },
+    {
+      "slug": "devin",
+      "name": "Devin",
+      "year": 2024
+    },
+    {
+      "slug": "windsurf",
+      "name": "Windsurf",
+      "year": 2024
+    },
+    {
+      "slug": "claude-code",
+      "name": "Claude Code",
+      "year": 2025
+    },
+    {
+      "slug": "openai-codex-agent",
+      "name": "OpenAI Codex (agent)",
+      "year": 2025
+    },
+    {
+      "slug": "gemini-cli",
+      "name": "Gemini CLI",
+      "year": 2025
+    },
+    {
+      "slug": "kiro",
+      "name": "Kiro",
+      "year": 2025
+    },
+    {
+      "slug": "google-antigravity",
+      "name": "Google Antigravity",
+      "year": 2025
+    },
+    {
+      "slug": "dactyl-rubik-s-cube",
+      "name": "Dactyl (Rubik's Cube)",
+      "year": 2019
+    },
+    {
+      "slug": "waymo-driverless-service",
+      "name": "Waymo Driverless Service",
+      "year": 2020
+    },
+    {
+      "slug": "rt-1",
+      "name": "RT-1",
+      "year": 2022
+    },
+    {
+      "slug": "palm-e",
+      "name": "PaLM-E",
+      "year": 2023
+    },
+    {
+      "slug": "rt-2",
+      "name": "RT-2",
+      "year": 2023
+    },
+    {
+      "slug": "open-x-embodiment",
+      "name": "Open X-Embodiment",
+      "year": 2023
+    },
+    {
+      "slug": "figure-ai-humanoid",
+      "name": "Figure AI humanoid",
+      "year": 2024
+    },
+    {
+      "slug": "pi-zero-0",
+      "name": "pi-zero (π0)",
+      "year": 2024
+    },
+    {
+      "slug": "gemini-robotics",
+      "name": "Gemini Robotics",
+      "year": 2025
+    },
+    {
+      "slug": "nvidia-isaac-gr00t",
+      "name": "NVIDIA Isaac GR00T",
+      "year": 2025
+    },
+    {
+      "slug": "genie-3",
+      "name": "Genie 3",
+      "year": 2025
+    },
+    {
+      "slug": "genie-4",
+      "name": "Genie 4",
+      "year": 2026
+    },
+    {
+      "slug": "gemini-robotics-er-2",
+      "name": "Gemini Robotics-ER 2",
+      "year": 2026
+    },
+    {
+      "slug": "etsi-eni",
+      "name": "ETSI ENI",
+      "year": 2017
+    },
+    {
+      "slug": "o-ran-alliance",
+      "name": "O-RAN Alliance",
+      "year": 2018
+    },
+    {
+      "slug": "tm-forum-autonomous-networks",
+      "name": "TM Forum Autonomous Networks",
+      "year": 2019
+    },
+    {
+      "slug": "fda-ai-enabled-device-list",
+      "name": "FDA AI-Enabled Device List",
+      "year": 2021
+    },
+    {
+      "slug": "med-palm",
+      "name": "Med-PaLM",
+      "year": 2022
+    },
+    {
+      "slug": "bloomberggpt",
+      "name": "BloombergGPT",
+      "year": 2023
+    },
+    {
+      "slug": "ai-ran-alliance",
+      "name": "AI-RAN Alliance",
+      "year": 2024
+    },
+    {
+      "slug": "nvidia-ai-aerial",
+      "name": "NVIDIA AI Aerial",
+      "year": 2024
+    },
+    {
+      "slug": "3gpp-release-18-ai-ml",
+      "name": "3GPP Release 18 (AI/ML)",
+      "year": 2024
+    },
+    {
+      "slug": "3gpp-release-20-6g-study",
+      "name": "3GPP Release 20 (6G study)",
+      "year": 2025
+    },
+    {
+      "slug": "ai-ran-alliance-joins-3gpp",
+      "name": "AI-RAN Alliance joins 3GPP",
+      "year": 2026
+    },
+    {
+      "slug": "siri",
+      "name": "Siri",
+      "year": 2011
+    },
+    {
+      "slug": "amazon-alexa",
+      "name": "Amazon Alexa",
+      "year": 2014
+    },
+    {
+      "slug": "chatgpt",
+      "name": "ChatGPT",
+      "year": 2022
+    },
+    {
+      "slug": "perplexity",
+      "name": "Perplexity",
+      "year": 2022
+    },
+    {
+      "slug": "claude-app",
+      "name": "Claude (app)",
+      "year": 2023
+    },
+    {
+      "slug": "ibm-watsonx",
+      "name": "IBM watsonx",
+      "year": 2023
+    },
+    {
+      "slug": "notebooklm",
+      "name": "NotebookLM",
+      "year": 2023
+    },
+    {
+      "slug": "microsoft-365-copilot",
+      "name": "Microsoft 365 Copilot",
+      "year": 2023
+    },
+    {
+      "slug": "amazon-q",
+      "name": "Amazon Q",
+      "year": 2023
+    },
+    {
+      "slug": "gemini-app",
+      "name": "Gemini (app)",
+      "year": 2024
+    },
+    {
+      "slug": "coze",
+      "name": "Coze",
+      "year": 2024
+    },
+    {
+      "slug": "salesforce-agentforce",
+      "name": "Salesforce Agentforce",
+      "year": 2024
+    },
+    {
+      "slug": "manus",
+      "name": "Manus",
+      "year": 2025
+    },
+    {
+      "slug": "chatgpt-agent",
+      "name": "ChatGPT agent",
+      "year": 2025
+    },
+    {
+      "slug": "imagenet",
+      "name": "ImageNet",
+      "year": 2009
+    },
+    {
+      "slug": "glue",
+      "name": "GLUE",
+      "year": 2018
+    },
+    {
+      "slug": "mmlu",
+      "name": "MMLU",
+      "year": 2020
+    },
+    {
+      "slug": "helm",
+      "name": "HELM",
+      "year": 2022
+    },
+    {
+      "slug": "constitutional-ai",
+      "name": "Constitutional AI",
+      "year": 2022
+    },
+    {
+      "slug": "chatbot-arena-lmarena",
+      "name": "Chatbot Arena / LMArena",
+      "year": 2023
+    },
+    {
+      "slug": "responsible-scaling-policy",
+      "name": "Responsible Scaling Policy",
+      "year": 2023
+    },
+    {
+      "slug": "swe-bench",
+      "name": "SWE-bench",
+      "year": 2023
+    },
+    {
+      "slug": "langsmith",
+      "name": "LangSmith",
+      "year": 2023
+    },
+    {
+      "slug": "scaling-monosemanticity",
+      "name": "Scaling Monosemanticity",
+      "year": 2024
+    },
+    {
+      "slug": "opentelemetry-genai-conventions",
+      "name": "OpenTelemetry GenAI Conventions",
+      "year": 2024
+    },
+    {
+      "slug": "humanity-s-last-exam",
+      "name": "Humanity's Last Exam",
+      "year": 2025
+    },
+    {
+      "slug": "metr-time-horizons",
+      "name": "METR Time Horizons",
+      "year": 2025
+    },
+    {
+      "slug": "arc-agi-2",
+      "name": "ARC-AGI-2",
+      "year": 2025
+    },
+    {
+      "slug": "asilomar-ai-principles",
+      "name": "Asilomar AI Principles",
+      "year": 2017
+    },
+    {
+      "slug": "oecd-ai-principles",
+      "name": "OECD AI Principles",
+      "year": 2019
+    },
+    {
+      "slug": "nist-ai-rmf",
+      "name": "NIST AI RMF",
+      "year": 2023
+    },
+    {
+      "slug": "bletchley-declaration",
+      "name": "Bletchley Declaration",
+      "year": 2023
+    },
+    {
+      "slug": "uk-ai-security-institute",
+      "name": "UK AI Security Institute",
+      "year": 2023
+    },
+    {
+      "slug": "iso-iec-42001",
+      "name": "ISO/IEC 42001",
+      "year": 2023
+    },
+    {
+      "slug": "eu-ai-act",
+      "name": "EU AI Act",
+      "year": 2024
+    },
+    {
+      "slug": "council-of-europe-ai-convention",
+      "name": "Council of Europe AI Convention",
+      "year": 2024
+    },
+    {
+      "slug": "eu-gpai-code-of-practice",
+      "name": "EU GPAI Code of Practice",
+      "year": 2025
+    },
+    {
+      "slug": "america-s-ai-action-plan",
+      "name": "America's AI Action Plan",
+      "year": 2025
+    },
+    {
+      "slug": "california-sb-53",
+      "name": "California SB 53",
+      "year": 2025
+    }
+  ],
+  "connections": [
+    {
+      "id": "imagenet--alexnet",
+      "source": "imagenet",
+      "target": "alexnet",
+      "relationship": "benchmark"
+    },
+    {
+      "id": "gans--stylegan",
+      "source": "gans",
+      "target": "stylegan",
+      "relationship": "method"
+    },
+    {
+      "id": "alphago--alphaproof",
+      "source": "alphago",
+      "target": "alphaproof",
+      "relationship": "method"
+    },
+    {
+      "id": "transformer--bert",
+      "source": "transformer",
+      "target": "bert",
+      "relationship": "architecture"
+    },
+    {
+      "id": "transformer--t5",
+      "source": "transformer",
+      "target": "t5",
+      "relationship": "architecture"
+    },
+    {
+      "id": "transformer--gpt-2",
+      "source": "transformer",
+      "target": "gpt-2",
+      "relationship": "architecture"
+    },
+    {
+      "id": "transformer--hugging-face-transformers",
+      "source": "transformer",
+      "target": "hugging-face-transformers",
+      "relationship": "implements"
+    },
+    {
+      "id": "pytorch--hugging-face-transformers",
+      "source": "pytorch",
+      "target": "hugging-face-transformers",
+      "relationship": "enabled"
+    },
+    {
+      "id": "transformer--rt-1",
+      "source": "transformer",
+      "target": "rt-1",
+      "relationship": "architecture"
+    },
+    {
+      "id": "transformer--sora",
+      "source": "transformer",
+      "target": "sora",
+      "relationship": "architecture"
+    },
+    {
+      "id": "scaling-laws--gpt-3",
+      "source": "scaling-laws",
+      "target": "gpt-3",
+      "relationship": "method"
+    },
+    {
+      "id": "scaling-laws--chinchilla",
+      "source": "scaling-laws",
+      "target": "chinchilla",
+      "relationship": "method"
+    },
+    {
+      "id": "chinchilla--llama",
+      "source": "chinchilla",
+      "target": "llama",
+      "relationship": "method"
+    },
+    {
+      "id": "chinchilla--bloomberggpt",
+      "source": "chinchilla",
+      "target": "bloomberggpt",
+      "relationship": "method"
+    },
+    {
+      "id": "chain-of-thought--star",
+      "source": "chain-of-thought",
+      "target": "star",
+      "relationship": "method"
+    },
+    {
+      "id": "chain-of-thought--let-s-verify-step-by-step",
+      "source": "chain-of-thought",
+      "target": "let-s-verify-step-by-step",
+      "relationship": "method"
+    },
+    {
+      "id": "chain-of-thought--openai-o1",
+      "source": "chain-of-thought",
+      "target": "openai-o1",
+      "relationship": "method"
+    },
+    {
+      "id": "instructgpt-rlhf--chatgpt",
+      "source": "instructgpt-rlhf",
+      "target": "chatgpt",
+      "relationship": "method"
+    },
+    {
+      "id": "instructgpt-rlhf--constitutional-ai",
+      "source": "instructgpt-rlhf",
+      "target": "constitutional-ai",
+      "relationship": "method"
+    },
+    {
+      "id": "constitutional-ai--claude-app",
+      "source": "constitutional-ai",
+      "target": "claude-app",
+      "relationship": "method"
+    },
+    {
+      "id": "react--langchain",
+      "source": "react",
+      "target": "langchain",
+      "relationship": "method"
+    },
+    {
+      "id": "nvidia-a100--nvidia-h100",
+      "source": "nvidia-a100",
+      "target": "nvidia-h100",
+      "relationship": "successor"
+    },
+    {
+      "id": "nvidia-h100--nvidia-blackwell",
+      "source": "nvidia-h100",
+      "target": "nvidia-blackwell",
+      "relationship": "successor"
+    },
+    {
+      "id": "nvidia-blackwell--nvidia-rubin",
+      "source": "nvidia-blackwell",
+      "target": "nvidia-rubin",
+      "relationship": "successor"
+    },
+    {
+      "id": "google-tpu--palm",
+      "source": "google-tpu",
+      "target": "palm",
+      "relationship": "enabled"
+    },
+    {
+      "id": "faiss--rag-paper",
+      "source": "faiss",
+      "target": "rag-paper",
+      "relationship": "enabled"
+    },
+    {
+      "id": "rag-paper--llamaindex",
+      "source": "rag-paper",
+      "target": "llamaindex",
+      "relationship": "method"
+    },
+    {
+      "id": "rag-paper--graphrag",
+      "source": "rag-paper",
+      "target": "graphrag",
+      "relationship": "method"
+    },
+    {
+      "id": "rag-paper--contextual-retrieval",
+      "source": "rag-paper",
+      "target": "contextual-retrieval",
+      "relationship": "method"
+    },
+    {
+      "id": "gpt-2--gpt-3",
+      "source": "gpt-2",
+      "target": "gpt-3",
+      "relationship": "successor"
+    },
+    {
+      "id": "gpt-3--instructgpt-rlhf",
+      "source": "gpt-3",
+      "target": "instructgpt-rlhf",
+      "relationship": "base-model"
+    },
+    {
+      "id": "gpt-3--openai-codex-model",
+      "source": "gpt-3",
+      "target": "openai-codex-model",
+      "relationship": "base-model"
+    },
+    {
+      "id": "gpt-3--gpt-4",
+      "source": "gpt-3",
+      "target": "gpt-4",
+      "relationship": "successor"
+    },
+    {
+      "id": "gpt-4--gpt-4o",
+      "source": "gpt-4",
+      "target": "gpt-4o",
+      "relationship": "successor"
+    },
+    {
+      "id": "gpt-4--microsoft-365-copilot",
+      "source": "gpt-4",
+      "target": "microsoft-365-copilot",
+      "relationship": "base-model"
+    },
+    {
+      "id": "gpt-4o--gpt-5",
+      "source": "gpt-4o",
+      "target": "gpt-5",
+      "relationship": "successor"
+    },
+    {
+      "id": "gpt-5--gpt-6",
+      "source": "gpt-5",
+      "target": "gpt-6",
+      "relationship": "successor"
+    },
+    {
+      "id": "gpt-6--gpt-6-2-astra",
+      "source": "gpt-6",
+      "target": "gpt-6-2-astra",
+      "relationship": "successor"
+    },
+    {
+      "id": "claude-2--claude-3",
+      "source": "claude-2",
+      "target": "claude-3",
+      "relationship": "successor"
+    },
+    {
+      "id": "claude-3--claude-3-7-sonnet",
+      "source": "claude-3",
+      "target": "claude-3-7-sonnet",
+      "relationship": "successor"
+    },
+    {
+      "id": "claude-3-7-sonnet--claude-4",
+      "source": "claude-3-7-sonnet",
+      "target": "claude-4",
+      "relationship": "successor"
+    },
+    {
+      "id": "claude-4--claude-opus-5-5",
+      "source": "claude-4",
+      "target": "claude-opus-5-5",
+      "relationship": "successor"
+    },
+    {
+      "id": "gemini-1-0--gemini-3",
+      "source": "gemini-1-0",
+      "target": "gemini-3",
+      "relationship": "successor"
+    },
+    {
+      "id": "gemini-1-0--gemma",
+      "source": "gemini-1-0",
+      "target": "gemma",
+      "relationship": "architecture"
+    },
+    {
+      "id": "gemini-1-0--gemini-app",
+      "source": "gemini-1-0",
+      "target": "gemini-app",
+      "relationship": "base-model"
+    },
+    {
+      "id": "gemini-3--google-antigravity",
+      "source": "gemini-3",
+      "target": "google-antigravity",
+      "relationship": "base-model"
+    },
+    {
+      "id": "palm--palm-e",
+      "source": "palm",
+      "target": "palm-e",
+      "relationship": "base-model"
+    },
+    {
+      "id": "palm--med-palm",
+      "source": "palm",
+      "target": "med-palm",
+      "relationship": "base-model"
+    },
+    {
+      "id": "openai-o1--openai-o3",
+      "source": "openai-o1",
+      "target": "openai-o3",
+      "relationship": "successor"
+    },
+    {
+      "id": "openai-o3--openai-codex-agent",
+      "source": "openai-o3",
+      "target": "openai-codex-agent",
+      "relationship": "base-model"
+    },
+    {
+      "id": "deepseek-v3--deepseek-r1",
+      "source": "deepseek-v3",
+      "target": "deepseek-r1",
+      "relationship": "base-model"
+    },
+    {
+      "id": "llama--llama-2",
+      "source": "llama",
+      "target": "llama-2",
+      "relationship": "successor"
+    },
+    {
+      "id": "llama-2--llama-3",
+      "source": "llama-2",
+      "target": "llama-3",
+      "relationship": "successor"
+    },
+    {
+      "id": "llama-3--llama-4",
+      "source": "llama-3",
+      "target": "llama-4",
+      "relationship": "successor"
+    },
+    {
+      "id": "mistral-7b--mixtral-8x7b",
+      "source": "mistral-7b",
+      "target": "mixtral-8x7b",
+      "relationship": "successor"
+    },
+    {
+      "id": "deepseek-v3--deepseek-v4",
+      "source": "deepseek-v3",
+      "target": "deepseek-v4",
+      "relationship": "successor"
+    },
+    {
+      "id": "qwen3--qwen-3-6",
+      "source": "qwen3",
+      "target": "qwen-3-6",
+      "relationship": "successor"
+    },
+    {
+      "id": "diffusion-models-ddpm--dall-e-2",
+      "source": "diffusion-models-ddpm",
+      "target": "dall-e-2",
+      "relationship": "method"
+    },
+    {
+      "id": "diffusion-models-ddpm--stable-diffusion",
+      "source": "diffusion-models-ddpm",
+      "target": "stable-diffusion",
+      "relationship": "method"
+    },
+    {
+      "id": "diffusion-models-ddpm--sora",
+      "source": "diffusion-models-ddpm",
+      "target": "sora",
+      "relationship": "method"
+    },
+    {
+      "id": "clip--dall-e-2",
+      "source": "clip",
+      "target": "dall-e-2",
+      "relationship": "architecture"
+    },
+    {
+      "id": "clip--stable-diffusion",
+      "source": "clip",
+      "target": "stable-diffusion",
+      "relationship": "architecture"
+    },
+    {
+      "id": "sora--sora-2",
+      "source": "sora",
+      "target": "sora-2",
+      "relationship": "successor"
+    },
+    {
+      "id": "langchain--langgraph",
+      "source": "langchain",
+      "target": "langgraph",
+      "relationship": "successor"
+    },
+    {
+      "id": "langchain--langsmith",
+      "source": "langchain",
+      "target": "langsmith",
+      "relationship": "enabled"
+    },
+    {
+      "id": "autogen--microsoft-agent-framework",
+      "source": "autogen",
+      "target": "microsoft-agent-framework",
+      "relationship": "merged-into"
+    },
+    {
+      "id": "semantic-kernel--microsoft-agent-framework",
+      "source": "semantic-kernel",
+      "target": "microsoft-agent-framework",
+      "relationship": "merged-into"
+    },
+    {
+      "id": "function-calling--openai-agents-sdk",
+      "source": "function-calling",
+      "target": "openai-agents-sdk",
+      "relationship": "method"
+    },
+    {
+      "id": "mcp--claude-agent-sdk",
+      "source": "mcp",
+      "target": "claude-agent-sdk",
+      "relationship": "implements"
+    },
+    {
+      "id": "mcp--agentic-ai-foundation",
+      "source": "mcp",
+      "target": "agentic-ai-foundation",
+      "relationship": "standardizes"
+    },
+    {
+      "id": "agents-md--agentic-ai-foundation",
+      "source": "agents-md",
+      "target": "agentic-ai-foundation",
+      "relationship": "standardizes"
+    },
+    {
+      "id": "acp-agent-communication--a2a",
+      "source": "acp-agent-communication",
+      "target": "a2a",
+      "relationship": "merged-into"
+    },
+    {
+      "id": "a2a--ap2-agent-payments",
+      "source": "a2a",
+      "target": "ap2-agent-payments",
+      "relationship": "method"
+    },
+    {
+      "id": "a2a--a2a-joins-aaif",
+      "source": "a2a",
+      "target": "a2a-joins-aaif",
+      "relationship": "standardizes"
+    },
+    {
+      "id": "agentic-ai-foundation--a2a-joins-aaif",
+      "source": "agentic-ai-foundation",
+      "target": "a2a-joins-aaif",
+      "relationship": "standardizes"
+    },
+    {
+      "id": "openai-codex-model--github-copilot",
+      "source": "openai-codex-model",
+      "target": "github-copilot",
+      "relationship": "base-model"
+    },
+    {
+      "id": "claude-3-7-sonnet--claude-code",
+      "source": "claude-3-7-sonnet",
+      "target": "claude-code",
+      "relationship": "base-model"
+    },
+    {
+      "id": "claude-code--claude-agent-sdk",
+      "source": "claude-code",
+      "target": "claude-agent-sdk",
+      "relationship": "enabled"
+    },
+    {
+      "id": "swe-bench--devin",
+      "source": "swe-bench",
+      "target": "devin",
+      "relationship": "benchmark"
+    },
+    {
+      "id": "rt-1--rt-2",
+      "source": "rt-1",
+      "target": "rt-2",
+      "relationship": "successor"
+    },
+    {
+      "id": "palm-e--rt-2",
+      "source": "palm-e",
+      "target": "rt-2",
+      "relationship": "base-model"
+    },
+    {
+      "id": "rt-2--open-x-embodiment",
+      "source": "rt-2",
+      "target": "open-x-embodiment",
+      "relationship": "method"
+    },
+    {
+      "id": "open-x-embodiment--pi-zero-0",
+      "source": "open-x-embodiment",
+      "target": "pi-zero-0",
+      "relationship": "enabled"
+    },
+    {
+      "id": "gemini-robotics--gemini-robotics-er-2",
+      "source": "gemini-robotics",
+      "target": "gemini-robotics-er-2",
+      "relationship": "successor"
+    },
+    {
+      "id": "ai-ran-alliance--ai-ran-alliance-joins-3gpp",
+      "source": "ai-ran-alliance",
+      "target": "ai-ran-alliance-joins-3gpp",
+      "relationship": "standardizes"
+    },
+    {
+      "id": "eu-ai-act--eu-gpai-code-of-practice",
+      "source": "eu-ai-act",
+      "target": "eu-gpai-code-of-practice",
+      "relationship": "implements"
+    },
+    {
+      "id": "bletchley-declaration--uk-ai-security-institute",
+      "source": "bletchley-declaration",
+      "target": "uk-ai-security-institute",
+      "relationship": "enabled"
+    },
+    {
+      "id": "chatgpt--chatgpt-agent",
+      "source": "chatgpt",
+      "target": "chatgpt-agent",
+      "relationship": "successor"
+    },
+    {
+      "id": "word2vec--bert",
+      "source": "word2vec",
+      "target": "bert",
+      "relationship": "method"
+    },
+    {
+      "id": "glue--bert",
+      "source": "glue",
+      "target": "bert",
+      "relationship": "benchmark"
+    },
+    {
+      "id": "alphafold-2--nobel-prizes-for-ai",
+      "source": "alphafold-2",
+      "target": "nobel-prizes-for-ai",
+      "relationship": "recognized-by"
+    },
+    {
+      "id": "transformer--whisper",
+      "source": "transformer",
+      "target": "whisper",
+      "relationship": "architecture"
+    },
+    {
+      "id": "mmlu--humanity-s-last-exam",
+      "source": "mmlu",
+      "target": "humanity-s-last-exam",
+      "relationship": "benchmark"
+    },
+    {
+      "id": "claude-3--scaling-monosemanticity",
+      "source": "claude-3",
+      "target": "scaling-monosemanticity",
+      "relationship": "enabled"
+    },
+    {
+      "id": "oecd-ai-principles--nist-ai-rmf",
+      "source": "oecd-ai-principles",
+      "target": "nist-ai-rmf",
+      "relationship": "method"
+    },
+    {
+      "id": "nist-ai-rmf--america-s-ai-action-plan",
+      "source": "nist-ai-rmf",
+      "target": "america-s-ai-action-plan",
+      "relationship": "enabled"
+    },
+    {
+      "id": "tensorflow--google-tpu",
+      "source": "tensorflow",
+      "target": "google-tpu",
+      "relationship": "enabled"
+    },
+    {
+      "id": "openai-o3--gpt-oss",
+      "source": "openai-o3",
+      "target": "gpt-oss",
+      "relationship": "method"
+    },
+    {
+      "id": "qwq-32b--qwen3",
+      "source": "qwq-32b",
+      "target": "qwen3",
+      "relationship": "successor"
+    },
+    {
+      "id": "alphaproof--gemini-deep-think-imo-gold",
+      "source": "alphaproof",
+      "target": "gemini-deep-think-imo-gold",
+      "relationship": "successor"
+    },
+    {
+      "id": "mcp--gemini-cli",
+      "source": "mcp",
+      "target": "gemini-cli",
+      "relationship": "implements"
+    },
+    {
+      "id": "mcp--kiro",
+      "source": "mcp",
+      "target": "kiro",
+      "relationship": "implements"
+    },
+    {
+      "id": "mcp--google-adk",
+      "source": "mcp",
+      "target": "google-adk",
+      "relationship": "implements"
+    },
+    {
+      "id": "a2a--google-adk",
+      "source": "a2a",
+      "target": "google-adk",
+      "relationship": "implements"
+    },
+    {
+      "id": "mcp--strands-agents",
+      "source": "mcp",
+      "target": "strands-agents",
+      "relationship": "implements"
+    },
+    {
+      "id": "mcp--pydantic-ai",
+      "source": "mcp",
+      "target": "pydantic-ai",
+      "relationship": "implements"
+    },
+    {
+      "id": "mcp--claude-code",
+      "source": "mcp",
+      "target": "claude-code",
+      "relationship": "implements"
+    }
+  ]
+}

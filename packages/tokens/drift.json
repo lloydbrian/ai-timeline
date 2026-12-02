@@ -1,0 +1,6 @@
+{
+  "enabled": false,
+  "why": "The showcase has not published its light and dark tokens yet (ADR-005). Switching this on takes a new ADR naming the URL.",
+  "url": "",
+  "sha256": ""
+}
